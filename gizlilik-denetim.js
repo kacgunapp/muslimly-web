@@ -5,6 +5,7 @@
      - p[1]: anonim kurulum numarası notu ("IDFA" ve "IDFV" adlarıyla)
      - p[2]: App Store beyanında Yaklaşık Konum (Overpass, Apple) ve Aygıt Kimliği
      - iCloud bölümü: 1.0.2'den itibaren notlar, K-d silme, yer imleri (nur docs/app-privacy-1.0.2.md, Görev 144)
+     - p[1]: satın alma adımları + ürün kimliği satırı (Purchase History → Analytics, nur Görev 179)
      - Expo güncelleme isteği (u.expo.dev, EAS-Client-ID) ve RevenueCat yedek adresi (api.rc-backup.com) (Görev 168)
    Kullanım: node gizlilik-denetim.js   (uret.js'ten sonra; çıkış 1 = hata)
    ============================================================ */
@@ -30,6 +31,7 @@ for (const kod of ACIK) {
   const p3 = d.gizlilik.bolumler[3].p[1];
   if (!html.includes(kacis(p3)) && !html.includes(p3)) h.push("iCloud notu sayfada yok");
   if (!/1\.0\.2/.test(p3)) h.push("iCloud notu: 1.0.2 yok (notlar, K-d, yer imleri)");
+  for (const z of ["muslimly_aylik", "muslimly_yillik", "muslimly_omur", "App Stor"]) if (!p1.includes(z)) h.push(`p[1]: satın alma analitiği satırında ${z} yok (Purchase History → Analytics, nur Görev 179)`);
   for (const z of ["u.expo.dev", "EAS-Client-ID", "expo.dev/privacy", "api.rc-backup.com", "api.revenuecat.com"]) if (!html.includes(z)) h.push(`${z} yok (Expo güncelleme / RevenueCat yedek adres, nur Görev 168)`);
   if (h.length) { hata++; console.log(`  ✗ ${kod}: ${h.join("; ")}`); }
 }
