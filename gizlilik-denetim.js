@@ -7,6 +7,7 @@
      - iCloud bölümü: 1.0.2'den itibaren notlar, K-d silme, yer imleri (nur docs/app-privacy-1.0.2.md, Görev 144)
      - p[1]: satın alma adımları + ürün kimliği satırı (Purchase History → Analytics, nur Görev 179)
      - Expo güncelleme isteği (u.expo.dev, EAS-Client-ID) ve RevenueCat yedek adresi (api.rc-backup.com) (Görev 168)
+     - p[1]: 1.0.4 geniş kullanım ölçümü cümlesi (bölüm/düğme, kurulum, izin yanıtı, plan/destek kademesi, değerlendirme kartı; dil/gizlilik-ek-104.json, nur G214)
    Kullanım: node gizlilik-denetim.js   (uret.js'ten sonra; çıkış 1 = hata)
    ============================================================ */
 const fs = require("fs");
@@ -33,6 +34,8 @@ for (const kod of ACIK) {
   if (!/1\.0\.2/.test(p3)) h.push("iCloud notu: 1.0.2 yok (notlar, K-d, yer imleri)");
   for (const z of ["muslimly_aylik", "muslimly_yillik", "muslimly_omur", "App Stor"]) if (!p1.includes(z)) h.push(`p[1]: satın alma analitiği satırında ${z} yok (Purchase History → Analytics, nur Görev 179)`);
   for (const z of ["u.expo.dev", "EAS-Client-ID", "expo.dev/privacy", "api.rc-backup.com", "api.revenuecat.com"]) if (!html.includes(z)) h.push(`${z} yok (Expo güncelleme / RevenueCat yedek adres, nur Görev 168)`);
+  const ek104 = JSON.parse(fs.readFileSync(path.join(KOK, "dil", "gizlilik-ek-104.json"), "utf8"))[kod];
+  if (!ek104 || !p1.includes(ek104) || !(html.includes(kacis(ek104)) || html.includes(ek104))) h.push("p[1]: 1.0.4 geniş kullanım ölçümü cümlesi yok (nur G214, docs/gizlilik/104-analitik.md §3)");
   if (h.length) { hata++; console.log(`  ✗ ${kod}: ${h.join("; ")}`); }
 }
 console.log(hata ? `  ✗ ${hata} / ${ACIK.length} gizlilik sayfasında hata` : `  ✓ ${ACIK.length} gizlilik sayfası: lang/dir doğru, Yaklaşık Konum ve anonim kurulum numarası notu var`);
