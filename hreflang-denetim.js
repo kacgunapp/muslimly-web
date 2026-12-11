@@ -4,9 +4,10 @@
    Sitemap: her <loc> bir dosya; canonical'ı olan her sayfa sitemap'te. Kullanım: node hreflang-denetim.js — çıkış 1 = hata */
 const fs = require("fs"), path = require("path");
 const KOK = __dirname, SITE = "https://kacgunapp.github.io/muslimly-web/";
+// Search Console doğrulama dosyası (google<hex>.html) sayfa değil; hreflang/sitemap denetimine girmez.
 const ATLA = new Set([".git", "motor", "_nur-web-yonlendirme", "ek", "dil", "basin", "node_modules"]);
 const dosyalar = [];
-(function gez(d) { for (const f of fs.readdirSync(d, { withFileTypes: true })) { if (ATLA.has(f.name)) continue; const p = path.join(d, f.name); if (f.isDirectory()) gez(p); else if (f.name.endsWith(".html")) dosyalar.push(p); } })(KOK);
+(function gez(d) { for (const f of fs.readdirSync(d, { withFileTypes: true })) { if (ATLA.has(f.name)) continue; const p = path.join(d, f.name); if (f.isDirectory()) gez(p); else if (f.name.endsWith(".html") && !/^google[0-9a-f]+\.html$/.test(f.name)) dosyalar.push(p); } })(KOK);
 const urlDen = (u) => { if (!u.startsWith(SITE)) return null; let r = u.slice(SITE.length); if (r === "" || r.endsWith("/")) r += "index.html"; return path.join(KOK, r); };
 const dosyaUrl = (p) => SITE + path.relative(KOK, p).split(path.sep).join("/").replace(/(^|\/)index\.html$/, "$1");
 const bilgi = new Map();
