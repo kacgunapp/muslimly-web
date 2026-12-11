@@ -3,7 +3,7 @@
   "ad": "Deutsch",
   "yon": "ltr",
   "baslik": "Muslimly: Gebetszeiten & Koran",
-  "metaAciklama": "Gebetszeiten, 3D-Gebetsanleitung, Koran lesen, Qibla, Dhikr-Zähler. Kein Konto, keine Werbung, keine Erhebung personenbezogener Daten.",
+  "metaAciklama": "Gebetszeiten, 3D-Gebetsanleitung, Koran lesen, Qibla, Dhikr-Zähler. Keine Werbung und kein Tracking; nur anonyme Nutzungsmessung (PostHog, EU-Server) und Absturzberichte.",
   "nav": {
     "tanitim": "Überblick",
     "destek": "Support",
@@ -12,7 +12,7 @@
   },
   "kahraman": {
     "simgeAlt": "App-Symbol von Muslimly",
-    "giris": "Ein schlichter Begleiter, der es leichter macht, deine Gottesdienste regelmäßig zu verrichten. Mit Kinder- und Erwachsenenmodus; ohne Konto, ohne Werbung, ohne Erhebung personenbezogener Daten.",
+    "giris": "Ein schlichter Begleiter, der es leichter macht, deine Gottesdienste regelmäßig zu verrichten. Keine Werbung und kein Tracking; nur anonyme Nutzungsmessung (PostHog, EU-Server) und Absturzberichte.",
     "rozet": "Laden im App Store"
   },
   "nelerVar": "Was ist drin?",
@@ -118,7 +118,7 @@
   "gizlilik": {
     "h1": "Datenschutzerklärung",
     "tarih": "Gültig ab: 11. November 2026",
-    "giris": "Diese Erklärung beschreibt, welche Informationen die iOS-App Muslimly: Gebetszeiten & Koran („Muslimly“) verwendet und wie. Kurz gesagt: Muslimly hat keinen Server und erhebt keine personenbezogenen Daten von dir. Einige Funktionen senden für ihren Betrieb Anfragen an die unten einzeln aufgeführten Dienste Dritter.",
+    "giris": "Diese Erklärung beschreibt, welche Informationen die iOS-App Muslimly: Gebetszeiten & Koran („Muslimly“) verwendet und wie. Keine Werbung und kein Tracking; nur anonyme Nutzungsmessung (PostHog, EU-Server) und Absturzberichte. Einige Funktionen senden für ihren Betrieb Anfragen an die unten einzeln aufgeführten Dienste Dritter.",
     "bolumler": [
       {
         "h2": "Kein Konto",

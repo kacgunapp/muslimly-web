@@ -3,7 +3,7 @@
   "ad": "Italiano",
   "yon": "ltr",
   "baslik": "Muslimly: Orari di preghiera",
-  "metaAciklama": "Orari di preghiera, lezioni di preghiera in 3D, lettura del Corano, Qibla, contatore di dhikr. Nessun account, nessuna pubblicità, nessuna raccolta di dati personali.",
+  "metaAciklama": "Orari di preghiera, lezioni di preghiera in 3D, lettura del Corano, Qibla, contatore di dhikr. Nessuna pubblicità e nessun tracciamento; solo misurazione anonima dell'utilizzo (PostHog, server nell'UE) e rapporti sugli arresti anomali.",
   "nav": {
     "tanitim": "Presentazione",
     "destek": "Assistenza",
@@ -12,7 +12,7 @@
   },
   "kahraman": {
     "simgeAlt": "Icona dell'app Muslimly",
-    "giris": "Un compagno semplice che ti aiuta a mantenere regolari i tuoi atti di adorazione. Ha una modalità bambini e una modalità adulti; non richiede un account, non mostra pubblicità e non raccoglie dati personali.",
+    "giris": "Un compagno semplice che ti aiuta a mantenere regolari i tuoi atti di adorazione. Nessuna pubblicità e nessun tracciamento; solo misurazione anonima dell'utilizzo (PostHog, server nell'UE) e rapporti sugli arresti anomali.",
     "rozet": "Scarica su App Store"
   },
   "nelerVar": "Cosa contiene?",
@@ -118,7 +118,7 @@
   "gizlilik": {
     "h1": "Informativa sulla privacy",
     "tarih": "Data di entrata in vigore: 11 novembre 2026",
-    "giris": "Questa informativa spiega quali informazioni usa l'app per iOS Muslimly: Orari di preghiera (“Muslimly”) e come. In breve: Muslimly non ha un server e non raccoglie dati personali che ti riguardano. Per funzionare, alcune funzioni inviano richieste ai servizi di terze parti elencati uno per uno qui sotto.",
+    "giris": "Questa informativa spiega quali informazioni usa l'app per iOS Muslimly: Orari di preghiera (“Muslimly”) e come. Nessuna pubblicità e nessun tracciamento; solo misurazione anonima dell'utilizzo (PostHog, server nell'UE) e rapporti sugli arresti anomali. Per funzionare, alcune funzioni inviano richieste ai servizi di terze parti elencati uno per uno qui sotto.",
     "bolumler": [
       {
         "h2": "Nessun account",

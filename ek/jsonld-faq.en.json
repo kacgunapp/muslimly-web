@@ -1,0 +1,271 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "en",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is Muslimly?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Muslimly is an iPhone and iPad app that brings prayer times, adhan time notifications, a Qibla finder, the Qur'an and a dhikr counter together in one app. It also teaches salah (prayer) and wudu step by step with a 3D figure (Muslimly Premium). It has no ads and needs no account."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which devices does Muslimly run on?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Muslimly is available on the App Store for iPhone and iPad and requires iOS 17 or later. There is currently no Android version."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Muslimly free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The download is free. New installs begin with a Muslimly Premium trial or a purchase: the monthly and yearly subscriptions start with a 7-day free trial, and the lifetime plan is a one-time payment. Prices are shown in the App Store for your country."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Muslimly show ads?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Muslimly has no ads and no tracking."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need to create an account?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. There is no account or sign-in. Your progress and settings stay on your device and, if you like, sync with your own iCloud account."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What data does Muslimly send?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Anonymous crash reports and anonymous usage analytics (PostHog, EU servers) are sent; they aren't linked to you and aren't used for ads or tracking. Purchases go through Apple and Premium status is verified with an anonymous ID (RevenueCat)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does Muslimly use my location?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your location is used on your device to calculate prayer times and the Qibla direction. For the nearby mosque search only an approximate location rounded to about 1 km is sent. The app still works if you decline the permission."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How are prayer times calculated?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Muslimly offers 12 calculation methods with a regional default, high-latitude rules, and Asr time by school (earlier Asr or later Asr)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Muslimly send prayer time notifications?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. It sends prayer time notifications and optional reminders 5 to 45 minutes before each prayer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a monthly prayer timetable?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, Muslimly includes a monthly prayer timetable."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which other reminders are there?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Optional reminders for suhoor, iftar, tahajjud, the Friday khutbah, blessed days, and the Monday and Thursday fasts."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does the Qibla finder work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A compass and a map together show the direction of the Kaaba and the straight-line distance. There is also a Qibla arrow on the camera view."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can Muslimly find nearby mosques?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. It lists nearby mosques using OpenStreetMap data and offers directions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does the Qur'an section include?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "All 114 surahs, 6236 verses and 604 pages, with page-by-page reading of the Arabic text in a Qur'an typeface and adjustable Arabic text size."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where does the Arabic Qur'an text come from?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Arabic text is taken unchanged from the Tanzil Project."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I bookmark verses and track a khatm?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. You can add bookmarks and notes on verses, follow a khatm plan, and share a verse as an image card with its reference."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does Muslimly teach salah and wudu in 3D?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "With Muslimly Premium, 3D figures show the 15 positions of the prayer and the 12 steps of wudu at their real pace. Front and side views appear side by side, you can rotate and zoom with your finger, choose Slow, Normal or Fast, and compare correct and incorrect posture."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Muslimly suitable for children?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There are 3D figures for men, women, girls and boys. On first launch you choose a profile (child girl or boy, adult man or adult woman) and the figure follows it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does the dhikr counter offer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A dhikr counter with 24 different tasbih beads in 7 materials, each with its own sound and haptics, stopping at 33, 66 and 99."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I track missed (qada) prayers and fasts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Muslimly has counters for each missed prayer with bulk adding, and a missed fast counter."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does Muslimly offer in Ramadan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "An iftar countdown, fasting and tarawih check-ins, and optional suhoor and iftar reminders."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is prayer mat mode?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "During prayer the screen dims and in-app notifications go silent."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Muslimly calculate zakat?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. It includes zakat, fitra and qurbani share calculators."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a Hijri calendar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. A Hijri calendar with blessed days and a Hijri-Gregorian date converter."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Muslimly have widgets?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Home Screen widgets in 3 sizes and Lock Screen widgets show the next prayer, the Hijri date and today's tasks (Premium). There is also a countdown to the next prayer on the Lock Screen and in the Dynamic Island, and a Focus filter."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is excused days mode?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In women's and girls' profiles, prayer tasks are paused on excused days and your streak isn't broken. This information stays on your device."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Muslimly help with consistency?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Daily, weekly and monthly tasks, 36 badges (Premium), week, month and year charts, and a streak and good deed counter."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which languages does Muslimly support?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The app is available in 48 languages and opens in your iPhone's language."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Muslimly have a dark mode?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There are 8 themes, with dark and light options that follow your phone's appearance."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Muslimly accessible?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It supports VoiceOver labels and large text."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I cancel a subscription?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Subscriptions renew automatically unless cancelled at least 24 hours before the end of the period. You can cancel anytime in your App Store settings."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does Muslimly Premium include?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "3D prayer and wudu learning, extra themes, badges and widgets."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can Muslimly give religious rulings?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Muslimly is for learning purposes; for detailed rulings, consult a reliable source or a scholar."
+      }
+    }
+  ]
+}

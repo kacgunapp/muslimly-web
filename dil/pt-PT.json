@@ -3,7 +3,7 @@
   "ad": "Português (Portugal)",
   "yon": "ltr",
   "baslik": "Muslimly: Horários de Oração",
-  "metaAciklama": "Horários de oração, aulas de oração em 3D, leitura do Alcorão, Qibla, contador de dhikr. Sem conta, sem anúncios, sem recolha de dados pessoais.",
+  "metaAciklama": "Horários de oração, aulas de oração em 3D, leitura do Alcorão, Qibla, contador de dhikr. Sem anúncios nem rastreio; apenas medição de utilização anónima (PostHog, servidores na UE) e relatórios de falhas.",
   "nav": {
     "tanitim": "Apresentação",
     "destek": "Suporte",
@@ -12,7 +12,7 @@
   },
   "kahraman": {
     "simgeAlt": "Ícone da app Muslimly",
-    "giris": "Um companheiro simples que te ajuda a manter a regularidade nos teus atos de adoração. Tem modo infantil e modo adulto; não pede conta, não mostra anúncios e não recolhe dados pessoais.",
+    "giris": "Um companheiro simples que te ajuda a manter a regularidade nos teus atos de adoração. Sem anúncios nem rastreio; apenas medição de utilização anónima (PostHog, servidores na UE) e relatórios de falhas.",
     "rozet": "Descarregar na App Store"
   },
   "nelerVar": "O que inclui?",
@@ -118,7 +118,7 @@
   "gizlilik": {
     "h1": "Política de Privacidade",
     "tarih": "Data de entrada em vigor: 11 de novembro de 2026",
-    "giris": "Esta política explica que informações a app para iOS Muslimly: Horários de Oração (“Muslimly”) utiliza e de que forma. Em resumo: o Muslimly não tem servidor e não recolhe dados pessoais teus. Para funcionar, algumas funcionalidades enviam pedidos aos serviços de terceiros indicados um a um em baixo.",
+    "giris": "Esta política explica que informações a app para iOS Muslimly: Horários de Oração (“Muslimly”) utiliza e de que forma. Sem anúncios nem rastreio; apenas medição de utilização anónima (PostHog, servidores na UE) e relatórios de falhas. Para funcionar, algumas funcionalidades enviam pedidos aos serviços de terceiros indicados um a um em baixo.",
     "bolumler": [
       {
         "h2": "Sem conta",

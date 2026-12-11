@@ -3,7 +3,7 @@
   "ad": "Azərbaycanca",
   "yon": "ltr",
   "baslik": "Muslimly: Namaz vaxtı, Quran",
-  "metaAciklama": "Namaz vaxtları, 3D namaz təlimi, Quran oxuma, qiblə, təsbeh sayğacı. Hesab yoxdur, reklam yoxdur, şəxsi məlumat toplamır.",
+  "metaAciklama": "Namaz vaxtları, 3D namaz təlimi, Quran oxuma, qiblə, təsbeh sayğacı. Reklam və izləmə yoxdur; yalnız anonim istifadə ölçümü (PostHog, AB serverləri) və çökmə hesabatı.",
   "nav": {
     "tanitim": "Tanıtım",
     "destek": "Dəstək",
@@ -12,7 +12,7 @@
   },
   "kahraman": {
     "simgeAlt": "Muslimly tətbiq nişanı",
-    "giris": "İbadəti müntəzəm etməyi asanlaşdıran sadə köməkçi. Uşaq və böyük rejimi var; hesab istəmir, reklam göstərmir, şəxsi məlumat toplamır.",
+    "giris": "İbadəti müntəzəm etməyi asanlaşdıran sadə köməkçi. Reklam və izləmə yoxdur; yalnız anonim istifadə ölçümü (PostHog, AB serverləri) və çökmə hesabatı.",
     "rozet": "App Store-dan yüklə"
   },
   "nelerVar": "Nələr var?",
@@ -118,7 +118,7 @@
   "gizlilik": {
     "h1": "Məxfilik Siyasəti",
     "tarih": "Qüvvəyə minmə tarixi: 11 noyabr 2026",
-    "giris": "Bu siyasət iOS üçün Muslimly: Namaz vaxtı, Quran tətbiqinin (“Muslimly”) hansı məlumatları necə istifadə etdiyini izah edir. Qısaca: Muslimly-nin serveri yoxdur və səndən şəxsi məlumat toplamır. Bəzi funksiyalar işləmək üçün aşağıda bir-bir yazılmış üçüncü tərəf xidmətlərinə sorğu göndərir.",
+    "giris": "Bu siyasət iOS üçün Muslimly: Namaz vaxtı, Quran tətbiqinin (“Muslimly”) hansı məlumatları necə istifadə etdiyini izah edir. Reklam və izləmə yoxdur; yalnız anonim istifadə ölçümü (PostHog, AB serverləri) və çökmə hesabatı. Bəzi funksiyalar işləmək üçün aşağıda bir-bir yazılmış üçüncü tərəf xidmətlərinə sorğu göndərir.",
     "bolumler": [
       {
         "h2": "Hesab yoxdur",

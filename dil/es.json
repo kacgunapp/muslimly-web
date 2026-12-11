@@ -3,7 +3,7 @@
   "ad": "Español",
   "yon": "ltr",
   "baslik": "Muslimly: Oración y Corán",
-  "metaAciklama": "Horarios de oración, lecciones de oración en 3D, lectura del Corán, Qibla, contador de dhikr. Sin cuenta, sin anuncios, sin recopilación de datos personales.",
+  "metaAciklama": "Horarios de oración, lecciones de oración en 3D, lectura del Corán, Qibla, contador de dhikr. Sin anuncios ni rastreo; solo medición de uso anónima (PostHog, servidores en la UE) e informes de fallos.",
   "nav": {
     "tanitim": "Presentación",
     "destek": "Soporte",
@@ -12,7 +12,7 @@
   },
   "kahraman": {
     "simgeAlt": "Icono de la app Muslimly",
-    "giris": "Un compañero sencillo que te ayuda a mantener la regularidad en tus actos de adoración. Tiene modo infantil y modo adulto; no pide cuenta, no muestra anuncios y no recopila datos personales.",
+    "giris": "Un compañero sencillo que te ayuda a mantener la regularidad en tus actos de adoración. Sin anuncios ni rastreo; solo medición de uso anónima (PostHog, servidores en la UE) e informes de fallos.",
     "rozet": "Descárgalo en el App Store"
   },
   "nelerVar": "¿Qué incluye?",
@@ -118,7 +118,7 @@
   "gizlilik": {
     "h1": "Política de privacidad",
     "tarih": "Fecha de entrada en vigor: 11 de noviembre de 2026",
-    "giris": "Esta política explica qué información usa la app para iOS Muslimly: Oración y Corán (“Muslimly”) y cómo. En resumen: Muslimly no tiene servidor y no recopila datos personales tuyos. Para funcionar, algunas funciones envían solicitudes a los servicios de terceros que se indican uno por uno a continuación.",
+    "giris": "Esta política explica qué información usa la app para iOS Muslimly: Oración y Corán (“Muslimly”) y cómo. Sin anuncios ni rastreo; solo medición de uso anónima (PostHog, servidores en la UE) e informes de fallos. Para funcionar, algunas funciones envían solicitudes a los servicios de terceros que se indican uno por uno a continuación.",
     "bolumler": [
       {
         "h2": "Sin cuenta",

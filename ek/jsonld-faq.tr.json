@@ -1,0 +1,271 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "tr",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Muslimly nedir?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Muslimly; namaz vakitleri, ezan vakti bildirimleri, kıble pusulası, Kur'an-ı Kerim ve zikirmatiği tek uygulamada toplayan bir iPhone ve iPad uygulamasıdır. Namazı ve abdesti 3D figürle adım adım öğretir (Muslimly Premium). Reklam yoktur, hesap açmak gerekmez."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Muslimly hangi cihazlarda çalışır?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Muslimly App Store'da iPhone ve iPad için yayında ve iOS 17 ya da üstünü gerektirir. Şu an Android sürümü yoktur."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Muslimly ücretsiz mi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "İndirmek ücretsizdir. Yeni kurulum Muslimly Premium denemesi ya da satın almayla başlar: aylık ve yıllık abonelik 7 gün ücretsiz denemeyle başlar, ömür boyu paket tek seferlik ödemedir. Fiyatlar ülkene göre App Store'da gösterilir."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Muslimly reklam gösteriyor mu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hayır. Muslimly'de reklam ve izleme yoktur."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hesap açmam gerekiyor mu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hayır. Hesap ya da giriş yoktur. İlerlemen ve ayarların cihazında durur; istersen kendi iCloud hesabınla eşitlenir."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Muslimly hangi verileri gönderir?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Anonim çökme raporu ve anonim kullanım ölçümü (PostHog, AB sunucuları) gönderilir; kimliğine bağlanmaz, reklam ya da izleme için kullanılmaz. Satın alma Apple üzerinden yapılır, Premium durumu anonim bir kimlikle doğrulanır (RevenueCat)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Muslimly konumumu nasıl kullanır?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Konumun vakitleri ve kıble yönünü hesaplamak için cihazında kullanılır. Yakın cami aramasında yalnız yaklaşık 1 km'ye yuvarlanmış hâli gönderilir. İzni vermesen de uygulama çalışır."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Namaz vakitleri nasıl hesaplanıyor?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Muslimly 12 hesaplama yöntemi sunar, bölgeye göre varsayılan seçer; yüksek enlem kuralları ve mezhebe göre ikindi (Asr-ı evvel ya da Asr-ı sânî) ayarı vardır."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Muslimly vakit bildirimi gönderir mi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Evet. Vakit bildirimleri ve isteğe bağlı olarak vakitten 5-45 dakika önce hatırlatma gönderir."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Aylık imsakiye var mı?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Evet, Muslimly'de aylık imsakiye vardır."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Başka hangi hatırlatmalar var?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sahur, iftar, teheccüd, cuma hutbesi, mübarek günler ile pazartesi ve perşembe oruçları için isteğe bağlı hatırlatmalar."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kıble bulucu nasıl çalışır?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pusula ve harita birlikte Kâbe yönünü ve kuş uçuşu mesafeyi gösterir. Kamera görüntüsünde kıble oku da vardır."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Muslimly yakındaki camileri bulabilir mi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Evet. Yakındaki camileri OpenStreetMap verisiyle listeler ve yol tarifi verir."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kur'an bölümünde neler var?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "114 sûre, 6236 âyet ve 604 sayfa; Arapça metin Kur'an yazı tipiyle sayfa sayfa okunur, Arapça yazı boyutu ayarlanabilir."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Arapça Kur'an metni nereden alınıyor?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Arapça metin Tanzil Project'ten değiştirilmeden alınır."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Âyetlere yer imi koyup hatim takip edebilir miyim?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Evet. Yer imi ve âyete not ekleyebilir, hatim planı izleyebilir, âyeti künyesiyle görsel kart olarak paylaşabilirsin."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Muslimly namazı ve abdesti 3D olarak nasıl öğretir?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Muslimly Premium'da 3D figür namazın 15 hâlini ve abdestin 12 adımını gerçek temposunda gösterir. Önden ve yandan iki görünüm yan yanadır; parmakla döndürüp yakınlaştırabilir, Yavaş, Normal ya da Hızlı seçebilir, doğru ve yanlış duruşu yan yana görebilirsin."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Muslimly çocuklar için uygun mu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Erkek, kadın, kız ve erkek çocuk için 3D figür vardır. İlk açılışta profil seçilir (kız ya da erkek çocuk, yetişkin erkek ya da kadın) ve figür buna göre gelir."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Zikirmatikte neler var?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "7 malzemede 24 farklı tesbih taneli zikirmatik; her birinin kendi sesi ve titreşimi var, 33, 66 ve 99'da durur."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kaza namazı ve kaza orucu takibi var mı?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Evet. Her vakit için kaza namazı sayacı (toplu ekleme ile) ve kaza orucu sayacı vardır."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Muslimly Ramazan'da neler sunar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "İftar sayacı, oruç ve teravih işareti, isteğe bağlı sahur ve iftar hatırlatmaları."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Seccade modu nedir?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Namaz boyunca ekran kararır ve uygulama içi bildirimler susar."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Muslimly zekât hesaplar mı?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Evet. Zekât, fitre ve kurban payı hesabı vardır."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hicrî takvim var mı?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Evet. Mübarek günlerle hicrî takvim ve hicrî-miladî tarih çevirici vardır."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Muslimly'de widget var mı?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Evet. Ana ekran (3 boyut) ve kilit ekranı widget'ları sıradaki vakti, hicrî tarihi ve günün görevlerini gösterir (Premium). Kilit ekranında ve Dynamic Island'da vakte geri sayım ile Odak filtresi de vardır."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Özel gün modu nedir?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kadın ve kız profillerinde o günlerde namaz görevleri düşer ve seri kırılmaz. Bu bilgi yalnız cihazında kalır."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Muslimly düzenli olmaya yardım ediyor mu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Günün, haftanın ve ayın görevleri, 36 rozet (Premium), hafta, ay ve yıl grafikleri, seri ve sevap sayacı vardır."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Muslimly hangi dilleri destekliyor?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Uygulama 48 dilde kullanılabilir ve iPhone'unun diliyle açılır."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Koyu tema var mı?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "8 tema vardır; telefonun görünümüne uyan koyu ve aydınlık seçenekler içerir."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Muslimly erişilebilir mi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "VoiceOver etiketlerini ve büyük yazıyı destekler."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Aboneliği nasıl iptal ederim?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Abonelik, dönem bitmeden en az 24 saat önce iptal edilmezse otomatik yenilenir. App Store ayarlarından istediğin zaman iptal edebilirsin."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Muslimly Premium neleri içerir?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "3D namaz ve abdest öğrenme, ek temalar, rozetler ve widget'lar."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Muslimly fıkhî hüküm verir mi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hayır. Muslimly öğrenme amaçlıdır; fıkhî ayrıntılarda güvenilir bir kaynağa ya da hocaya danışılmalıdır."
+      }
+    }
+  ]
+}

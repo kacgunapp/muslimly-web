@@ -1,0 +1,11 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://kacgunapp.github.io/muslimly-web/#org",
+  "name": "Muslimly",
+  "url": "https://kacgunapp.github.io/muslimly-web/",
+  "logo": "https://kacgunapp.github.io/muslimly-web/icon.png",
+  "sameAs": [
+    "https://apps.apple.com/app/id6816156811"
+  ]
+}

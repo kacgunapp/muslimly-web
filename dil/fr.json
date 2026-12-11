@@ -3,7 +3,7 @@
   "ad": "Français",
   "yon": "ltr",
   "baslik": "Muslimly: Horaires de prière",
-  "metaAciklama": "Horaires de prière, apprentissage de la prière en 3D, lecture du Coran, Qibla, compteur de dhikr. Sans compte, sans publicité, sans collecte de données personnelles.",
+  "metaAciklama": "Horaires de prière, apprentissage de la prière en 3D, lecture du Coran, Qibla, compteur de dhikr. Ni publicité ni pistage ; seulement une mesure d'utilisation anonyme (PostHog, serveurs dans l'UE) et des rapports de plantage.",
   "nav": {
     "tanitim": "Présentation",
     "destek": "Assistance",
@@ -12,7 +12,7 @@
   },
   "kahraman": {
     "simgeAlt": "Icône de l'app Muslimly",
-    "giris": "Un compagnon simple qui t'aide à accomplir tes actes d'adoration avec régularité. Il propose un mode enfant et un mode adulte ; il ne demande pas de compte, n'affiche pas de publicité et ne collecte pas de données personnelles.",
+    "giris": "Un compagnon simple qui t'aide à accomplir tes actes d'adoration avec régularité. Ni publicité ni pistage ; seulement une mesure d'utilisation anonyme (PostHog, serveurs dans l'UE) et des rapports de plantage.",
     "rozet": "Télécharger dans l'App Store"
   },
   "nelerVar": "Que contient l'app ?",
@@ -118,7 +118,7 @@
   "gizlilik": {
     "h1": "Politique de confidentialité",
     "tarih": "Date d'entrée en vigueur : 11 novembre 2026",
-    "giris": "Cette politique explique quelles informations l'app iOS Muslimly: Horaires de prière (« Muslimly ») utilise et comment. En bref : Muslimly n'a pas de serveur et ne collecte pas de données personnelles te concernant. Pour fonctionner, certaines fonctionnalités envoient des requêtes aux services tiers listés un par un ci-dessous.",
+    "giris": "Cette politique explique quelles informations l'app iOS Muslimly: Horaires de prière (« Muslimly ») utilise et comment. Ni publicité ni pistage ; seulement une mesure d'utilisation anonyme (PostHog, serveurs dans l'UE) et des rapports de plantage. Pour fonctionner, certaines fonctionnalités envoient des requêtes aux services tiers listés un par un ci-dessous.",
     "bolumler": [
       {
         "h2": "Pas de compte",

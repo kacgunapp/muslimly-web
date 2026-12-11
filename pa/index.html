@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Muslimly: ਨਮਾਜ਼ ਵਕਤ ਤੇ ਕੁਰਆਨ</title>
-<meta name="description" content="ਨਮਾਜ਼ ਦੇ ਵਕਤ, 3D ਨਮਾਜ਼ ਸਿਖਲਾਈ, ਕੁਰਆਨ ਪੜ੍ਹਨਾ, ਕਿਬਲਾ, ਜ਼ਿਕਰ ਗਿਣਤੀ। ਕੋਈ ਖਾਤਾ ਨਹੀਂ, ਕੋਈ ਇਸ਼ਤਿਹਾਰ ਨਹੀਂ, ਕੋਈ ਨਿੱਜੀ ਡਾਟਾ ਇਕੱਠਾ ਨਹੀਂ ਕਰਦੀ।">
+<meta name="description" content="ਨਮਾਜ਼ ਦੇ ਵਕਤ, 3D ਨਮਾਜ਼ ਸਿਖਲਾਈ, ਕੁਰਆਨ ਪੜ੍ਹਨਾ, ਕਿਬਲਾ, ਜ਼ਿਕਰ ਗਿਣਤੀ। ਕੋਈ ਇਸ਼ਤਿਹਾਰ ਜਾਂ ਟ੍ਰੈਕਿੰਗ ਨਹੀਂ; ਸਿਰਫ਼ ਗੁਮਨਾਮ ਵਰਤੋਂ ਮਾਪ (PostHog, EU ਸਰਵਰ) ਅਤੇ ਕ੍ਰੈਸ਼ ਰਿਪੋਰਟ।">
 <meta name="theme-color" content="#2A1750">
 <link rel="canonical" href="https://kacgunapp.github.io/muslimly-web/pa/">
 <link rel="alternate" hreflang="tr" href="https://kacgunapp.github.io/muslimly-web/">
@@ -60,6 +60,110 @@
 <link rel="icon" href="../favicon.png" type="image/png" sizes="96x96">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "MobileApplication",
+   "@id": "https://kacgunapp.github.io/muslimly-web/#app",
+   "name": "Muslimly: Prayer Times & Quran",
+   "alternateName": "Muslimly",
+   "description": "ਨਮਾਜ਼ ਦੇ ਵਕਤ, ਅਜ਼ਾਨ ਦੇ ਵਕਤ ਦੀਆਂ ਸੂਚਨਾਵਾਂ, ਕਿਬਲਾ ਦੀ ਦਿਸ਼ਾ, ਕੁਰਆਨ ਅਤੇ ਜ਼ਿਕਰ ਗਿਣਤੀ ਇੱਕੋ ਐਪ ਵਿੱਚ। 3D ਸ਼ਕਲ ਨਾਲ ਨਮਾਜ਼ ਅਤੇ ਵੁਜ਼ੂ ਕਦਮ-ਦਰ-ਕਦਮ ਸਿੱਖੋ: Muslimly Premium, 7 ਦਿਨ ਦੀ ਮੁਫ਼ਤ ਅਜ਼ਮਾਇਸ਼। ਕੋਈ ਖਾਤਾ ਨਹੀਂ, ਕੋਈ ਇਸ਼ਤਿਹਾਰ ਨਹੀਂ।",
+   "operatingSystem": "iOS 17.0 or later (iPhone, iPad)",
+   "applicationCategory": "LifestyleApplication",
+   "applicationSubCategory": "Religion & Spirituality",
+   "url": "https://kacgunapp.github.io/muslimly-web/pa/",
+   "installUrl": "https://apps.apple.com/app/id6816156811",
+   "image": "https://kacgunapp.github.io/muslimly-web/icon.png",
+   "inLanguage": [
+    "tr",
+    "en",
+    "ar",
+    "de",
+    "fr",
+    "id",
+    "ms",
+    "ur",
+    "fa",
+    "ru",
+    "bs",
+    "az",
+    "es",
+    "it",
+    "pt-BR",
+    "pt-PT",
+    "nl",
+    "ca",
+    "ro",
+    "da",
+    "sv",
+    "nb",
+    "fi",
+    "pl",
+    "cs",
+    "sk",
+    "sl",
+    "hr",
+    "hu",
+    "el",
+    "uk",
+    "he",
+    "vi",
+    "th",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant",
+    "hi",
+    "bn",
+    "mr",
+    "gu",
+    "pa",
+    "or",
+    "ta",
+    "te",
+    "kn",
+    "ml"
+   ],
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "description": "Free download. New installs begin with a Muslimly Premium trial or a purchase; monthly and yearly subscriptions start with a 7-day free trial, the lifetime plan is a one-time payment."
+   },
+   "featureList": [
+    "Prayer times with 12 calculation methods, high-latitude rules and Asr by school",
+    "Prayer time notifications and reminders 5-45 minutes before",
+    "Monthly prayer timetable",
+    "Qibla compass and map with camera Qibla arrow",
+    "Nearby mosques (OpenStreetMap data) with directions",
+    "Qur'an: 114 surahs, 6236 verses, 604 pages; Arabic text from the Tanzil Project",
+    "3D salah and wudu learning for men, women, girls and boys (Premium)",
+    "Dhikr counter with 24 tasbih beads",
+    "Missed prayer and missed fast counters",
+    "Ramadan iftar countdown, fasting and tarawih check-ins",
+    "Zakat, fitra and qurbani calculators; Hijri calendar",
+    "Home Screen and Lock Screen widgets, Dynamic Island countdown (Premium widgets)",
+    "No ads, no account; available in 48 languages"
+   ],
+   "publisher": {
+    "@id": "https://kacgunapp.github.io/muslimly-web/#org"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://kacgunapp.github.io/muslimly-web/#org",
+   "name": "Muslimly",
+   "url": "https://kacgunapp.github.io/muslimly-web/",
+   "logo": "https://kacgunapp.github.io/muslimly-web/icon.png",
+   "sameAs": [
+    "https://apps.apple.com/app/id6816156811"
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <header class="ust">
@@ -130,8 +234,9 @@
   <section class="kahraman">
     <img src="../icon.png" alt="Muslimly ਐਪ ਦਾ ਆਈਕਨ" width="116" height="116">
     <h1>Muslimly: ਨਮਾਜ਼ ਵਕਤ ਤੇ ਕੁਰਆਨ</h1>
-    <p class="giris">ਇੱਕ ਸਾਦਾ ਸਾਥੀ ਜੋ ਇਬਾਦਤ ਨੂੰ ਨਿਯਮਿਤ ਰੱਖਣਾ ਸੌਖਾ ਬਣਾਉਂਦਾ ਹੈ। ਇਸ ਵਿੱਚ ਬੱਚਿਆਂ ਅਤੇ ਬਾਲਗਾਂ ਦਾ ਮੋਡ ਹੈ; ਇਹ ਖਾਤਾ ਨਹੀਂ ਮੰਗਦੀ, ਇਸ਼ਤਿਹਾਰ ਨਹੀਂ ਵਿਖਾਉਂਦੀ ਅਤੇ ਨਿੱਜੀ ਡਾਟਾ ਇਕੱਠਾ ਨਹੀਂ ਕਰਦੀ।</p>
+    <p class="giris">ਇੱਕ ਸਾਦਾ ਸਾਥੀ ਜੋ ਇਬਾਦਤ ਨੂੰ ਨਿਯਮਿਤ ਰੱਖਣਾ ਸੌਖਾ ਬਣਾਉਂਦਾ ਹੈ। ਕੋਈ ਇਸ਼ਤਿਹਾਰ ਜਾਂ ਟ੍ਰੈਕਿੰਗ ਨਹੀਂ; ਸਿਰਫ਼ ਗੁਮਨਾਮ ਵਰਤੋਂ ਮਾਪ (PostHog, EU ਸਰਵਰ) ਅਤੇ ਕ੍ਰੈਸ਼ ਰਿਪੋਰਟ।</p>
     <a class="rozet" href="https://apps.apple.com/app/id6816156811">App Store ਤੋਂ ਡਾਊਨਲੋਡ ਕਰੋ</a>
+    <p class="tanim">Muslimly: ਨਮਾਜ਼ ਵਕਤ ਤੇ ਕੁਰਆਨ — ਨਮਾਜ਼ ਦੇ ਵਕਤ, ਅਜ਼ਾਨ ਦੇ ਵਕਤ ਦੀਆਂ ਸੂਚਨਾਵਾਂ, ਕਿਬਲਾ ਦੀ ਦਿਸ਼ਾ, ਕੁਰਆਨ ਅਤੇ ਜ਼ਿਕਰ ਗਿਣਤੀ ਇੱਕੋ ਐਪ ਵਿੱਚ। 3D ਸ਼ਕਲ ਨਾਲ ਨਮਾਜ਼ ਅਤੇ ਵੁਜ਼ੂ ਕਦਮ-ਦਰ-ਕਦਮ ਸਿੱਖੋ: Muslimly Premium, 7 ਦਿਨ ਦੀ ਮੁਫ਼ਤ ਅਜ਼ਮਾਇਸ਼। ਕੋਈ ਖਾਤਾ ਨਹੀਂ, ਕੋਈ ਇਸ਼ਤਿਹਾਰ ਨਹੀਂ।</p>
   </section>
 
   <h2>ਇਸ ਵਿੱਚ ਕੀ ਹੈ?</h2>

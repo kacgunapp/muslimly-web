@@ -3,7 +3,7 @@
   "ad": "Català",
   "yon": "ltr",
   "baslik": "Muslimly: Pregària i Alcorà",
-  "metaAciklama": "Hores de pregària, aprenentatge de la pregària en 3D, lectura de l'Alcorà, qibla, comptador de dhikr. Sense compte, sense anuncis, no recull dades personals.",
+  "metaAciklama": "Hores de pregària, aprenentatge de la pregària en 3D, lectura de l'Alcorà, qibla, comptador de dhikr. Sense anuncis ni seguiment; només una mesura anònima de l'ús (PostHog, servidors a la UE) i informes d'errors.",
   "nav": {
     "tanitim": "Presentació",
     "destek": "Suport",
@@ -12,7 +12,7 @@
   },
   "kahraman": {
     "simgeAlt": "Icona de l'app Muslimly",
-    "giris": "Un ajudant senzill que fa més fàcil mantenir la pregària amb regularitat. Té mode per a infants i per a adults; no demana compte, no mostra anuncis i no recull dades personals.",
+    "giris": "Un ajudant senzill que fa més fàcil mantenir la pregària amb regularitat. Sense anuncis ni seguiment; només una mesura anònima de l'ús (PostHog, servidors a la UE) i informes d'errors.",
     "rozet": "Baixa-la a l'App Store"
   },
   "nelerVar": "Què hi trobaràs?",
@@ -118,7 +118,7 @@
   "gizlilik": {
     "h1": "Política de privacitat",
     "tarih": "Data d'entrada en vigor: 11 de novembre de 2026",
-    "giris": "Aquesta política explica quina informació utilitza l'app Muslimly: Pregària i Alcorà per a iOS («Muslimly») i com la utilitza. En resum: Muslimly no té cap servidor i no recull dades personals teves. Algunes funcions, per funcionar, envien sol·licituds als serveis de tercers que s'indiquen un per un a continuació.",
+    "giris": "Aquesta política explica quina informació utilitza l'app Muslimly: Pregària i Alcorà per a iOS («Muslimly») i com la utilitza. Sense anuncis ni seguiment; només una mesura anònima de l'ús (PostHog, servidors a la UE) i informes d'errors. Algunes funcions, per funcionar, envien sol·licituds als serveis de tercers que s'indiquen un per un a continuació.",
     "bolumler": [
       {
         "h2": "Sense compte",

@@ -112,3 +112,12 @@ footer a { color: var(--soluk); }
 .diller nav span[aria-current] { color: var(--metin); font-weight: 700; background: var(--bg2); }
 .ceviri-notu { color: var(--soluk); font-size: 14px; margin: 0 auto 18px; }
 [dir="rtl"] ol, [dir="rtl"] ul { padding-inline-start: 24px; }
+
+/* G282: ana sayfa tanım paragrafı, karşılaştırma tablosu */
+.tanim { font-size: 15.5px; color: var(--soluk); max-width: 640px; margin: 18px auto 0; }
+.tablo-kap { overflow-x: auto; border: 1px solid var(--cizgi); border-radius: 16px; background: var(--yuzey); margin: 18px 0; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+th, td { padding: 10px 12px; border-bottom: 1px solid var(--cizgi); text-align: start; vertical-align: top; min-width: 120px; }
+thead th { background: var(--bg2); }
+th small { font-weight: 400; color: var(--soluk); }
+a.kaynak { font-size: 12.5px; white-space: nowrap; }

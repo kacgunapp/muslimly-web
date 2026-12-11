@@ -3,7 +3,7 @@
   "ad": "English",
   "yon": "ltr",
   "baslik": "Muslimly: Prayer Times & Quran",
-  "metaAciklama": "Prayer times, 3D prayer lessons, Qur'an reading, Qibla, dhikr counter. No account, no ads, no personal data collection.",
+  "metaAciklama": "Prayer times, 3D prayer lessons, Qur'an reading, Qibla, dhikr counter. No ads and no tracking; only anonymous usage measurement (PostHog, EU servers) and crash reports.",
   "nav": {
     "tanitim": "Overview",
     "destek": "Support",
@@ -12,7 +12,7 @@
   },
   "kahraman": {
     "simgeAlt": "Muslimly app icon",
-    "giris": "A simple companion that makes it easier to keep your worship regular. It has a child mode and an adult mode; it asks for no account, shows no ads and collects no personal data.",
+    "giris": "A simple companion that makes it easier to keep your worship regular. No ads and no tracking; only anonymous usage measurement (PostHog, EU servers) and crash reports.",
     "rozet": "Download on the App Store"
   },
   "nelerVar": "What's inside?",
@@ -118,7 +118,7 @@
   "gizlilik": {
     "h1": "Privacy Policy",
     "tarih": "Effective date: 11 November 2026",
-    "giris": "This policy explains what information the Muslimly: Prayer Times & Quran app for iOS (“Muslimly”) uses and how. In short: Muslimly has no server and does not collect personal data from you. To work, some features send requests to the third-party services listed one by one below.",
+    "giris": "This policy explains what information the Muslimly: Prayer Times & Quran app for iOS (“Muslimly”) uses and how. No ads and no tracking; only anonymous usage measurement (PostHog, EU servers) and crash reports. To work, some features send requests to the third-party services listed one by one below.",
     "bolumler": [
       {
         "h2": "No account",

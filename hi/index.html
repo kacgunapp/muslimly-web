@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Muslimly: नमाज़ टाइम और क़ुरआन</title>
-<meta name="description" content="नमाज़ के वक़्त, 3D नमाज़ पाठ, क़ुरआन पढ़ना, क़िबला, ज़िक्र काउंटर। कोई अकाउंट नहीं, कोई विज्ञापन नहीं, कोई निजी डेटा संग्रह नहीं।">
+<meta name="description" content="नमाज़ के वक़्त, 3D नमाज़ पाठ, क़ुरआन पढ़ना, क़िबला, ज़िक्र काउंटर। कोई विज्ञापन और ट्रैकिंग नहीं; सिर्फ़ गुमनाम उपयोग माप (PostHog, EU सर्वर) और क्रैश रिपोर्ट।">
 <meta name="theme-color" content="#2A1750">
 <link rel="canonical" href="https://kacgunapp.github.io/muslimly-web/hi/">
 <link rel="alternate" hreflang="tr" href="https://kacgunapp.github.io/muslimly-web/">
@@ -60,6 +60,110 @@
 <link rel="icon" href="../favicon.png" type="image/png" sizes="96x96">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "MobileApplication",
+   "@id": "https://kacgunapp.github.io/muslimly-web/#app",
+   "name": "Muslimly: Prayer Times & Quran",
+   "alternateName": "Muslimly",
+   "description": "नमाज़ टाइम, अज़ान के वक़्त की सूचनाएँ, क़िबला कम्पास, क़ुरआन और ज़िक्र काउंटर एक ही ऐप में। 3D आकृति के साथ नमाज़ और वुज़ू क़दम-ब-क़दम सीखें: Muslimly Premium, 7 दिन का मुफ़्त ट्रायल। न खाता, न विज्ञापन।",
+   "operatingSystem": "iOS 17.0 or later (iPhone, iPad)",
+   "applicationCategory": "LifestyleApplication",
+   "applicationSubCategory": "Religion & Spirituality",
+   "url": "https://kacgunapp.github.io/muslimly-web/hi/",
+   "installUrl": "https://apps.apple.com/app/id6816156811",
+   "image": "https://kacgunapp.github.io/muslimly-web/icon.png",
+   "inLanguage": [
+    "tr",
+    "en",
+    "ar",
+    "de",
+    "fr",
+    "id",
+    "ms",
+    "ur",
+    "fa",
+    "ru",
+    "bs",
+    "az",
+    "es",
+    "it",
+    "pt-BR",
+    "pt-PT",
+    "nl",
+    "ca",
+    "ro",
+    "da",
+    "sv",
+    "nb",
+    "fi",
+    "pl",
+    "cs",
+    "sk",
+    "sl",
+    "hr",
+    "hu",
+    "el",
+    "uk",
+    "he",
+    "vi",
+    "th",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant",
+    "hi",
+    "bn",
+    "mr",
+    "gu",
+    "pa",
+    "or",
+    "ta",
+    "te",
+    "kn",
+    "ml"
+   ],
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "description": "Free download. New installs begin with a Muslimly Premium trial or a purchase; monthly and yearly subscriptions start with a 7-day free trial, the lifetime plan is a one-time payment."
+   },
+   "featureList": [
+    "Prayer times with 12 calculation methods, high-latitude rules and Asr by school",
+    "Prayer time notifications and reminders 5-45 minutes before",
+    "Monthly prayer timetable",
+    "Qibla compass and map with camera Qibla arrow",
+    "Nearby mosques (OpenStreetMap data) with directions",
+    "Qur'an: 114 surahs, 6236 verses, 604 pages; Arabic text from the Tanzil Project",
+    "3D salah and wudu learning for men, women, girls and boys (Premium)",
+    "Dhikr counter with 24 tasbih beads",
+    "Missed prayer and missed fast counters",
+    "Ramadan iftar countdown, fasting and tarawih check-ins",
+    "Zakat, fitra and qurbani calculators; Hijri calendar",
+    "Home Screen and Lock Screen widgets, Dynamic Island countdown (Premium widgets)",
+    "No ads, no account; available in 48 languages"
+   ],
+   "publisher": {
+    "@id": "https://kacgunapp.github.io/muslimly-web/#org"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://kacgunapp.github.io/muslimly-web/#org",
+   "name": "Muslimly",
+   "url": "https://kacgunapp.github.io/muslimly-web/",
+   "logo": "https://kacgunapp.github.io/muslimly-web/icon.png",
+   "sameAs": [
+    "https://apps.apple.com/app/id6816156811"
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <header class="ust">
@@ -130,8 +234,9 @@
   <section class="kahraman">
     <img src="../icon.png" alt="Muslimly ऐप का आइकन" width="116" height="116">
     <h1>Muslimly: नमाज़ टाइम और क़ुरआन</h1>
-    <p class="giris">एक सरल साथी, जो आपकी इबादत को नियमित रखना आसान बनाता है। इसमें बच्चों और वयस्कों के मोड हैं; यह कोई अकाउंट नहीं माँगता, विज्ञापन नहीं दिखाता और कोई निजी डेटा इकट्ठा नहीं करता।</p>
+    <p class="giris">एक सरल साथी, जो आपकी इबादत को नियमित रखना आसान बनाता है। कोई विज्ञापन और ट्रैकिंग नहीं; सिर्फ़ गुमनाम उपयोग माप (PostHog, EU सर्वर) और क्रैश रिपोर्ट।</p>
     <a class="rozet" href="https://apps.apple.com/app/id6816156811">App Store से डाउनलोड करें</a>
+    <p class="tanim">Muslimly: नमाज़ टाइम और क़ुरआन — नमाज़ टाइम, अज़ान के वक़्त की सूचनाएँ, क़िबला कम्पास, क़ुरआन और ज़िक्र काउंटर एक ही ऐप में। 3D आकृति के साथ नमाज़ और वुज़ू क़दम-ब-क़दम सीखें: Muslimly Premium, 7 दिन का मुफ़्त ट्रायल। न खाता, न विज्ञापन।</p>
   </section>
 
   <h2>इसमें क्या है?</h2>

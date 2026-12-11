@@ -1,0 +1,156 @@
+{
+  "_kaynak": "ABD App Store sayfası (iTunes lookup açıklaması, dil listesi, en düşük iOS, fiyat), erişim 2026-12-11; logo/görsel yok",
+  "ozellik": [
+    {
+      "k": "vakit",
+      "tr": "Namaz vakitleri",
+      "en": "Prayer times"
+    },
+    {
+      "k": "kible",
+      "tr": "Kıble yönü",
+      "en": "Qibla direction"
+    },
+    {
+      "k": "kuran",
+      "tr": "Kur'an metni",
+      "en": "Qur'an text"
+    },
+    {
+      "k": "ezber",
+      "tr": "Ezber / okuma geri bildirimi",
+      "en": "Memorization / recitation feedback"
+    },
+    {
+      "k": "zikir",
+      "tr": "Zikir sayacı",
+      "en": "Dhikr counter"
+    },
+    {
+      "k": "hicri",
+      "tr": "Hicrî takvim",
+      "en": "Hijri calendar"
+    },
+    {
+      "k": "widget",
+      "tr": "Ana ekran widget'ı",
+      "en": "Home Screen widget"
+    }
+  ],
+  "uygulamalar": [
+    {
+      "id": "6816156811",
+      "ad": "Muslimly",
+      "magazaAdi": "Muslimly: Prayer Times & Quran",
+      "kaynak": "https://apps.apple.com/us/app/id6816156811",
+      "tarih": "2026-12-11",
+      "hucre": {
+        "vakit": true,
+        "kible": true,
+        "kuran": true,
+        "ezber": false,
+        "zikir": true,
+        "hicri": true,
+        "widget": true,
+        "dil": 47,
+        "ios": "17.0",
+        "fiyat": true
+      }
+    },
+    {
+      "id": "388389451",
+      "ad": "Muslim Pro",
+      "magazaAdi": "Muslim Pro: Quran & Athan",
+      "kaynak": "https://apps.apple.com/us/app/id388389451",
+      "tarih": "2026-12-11",
+      "hucre": {
+        "vakit": true,
+        "kible": true,
+        "kuran": true,
+        "ezber": true,
+        "zikir": true,
+        "hicri": true,
+        "widget": true,
+        "dil": 22,
+        "ios": "15.0",
+        "fiyat": true
+      }
+    },
+    {
+      "id": "505858403",
+      "ad": "Athan (IslamicFinder)",
+      "magazaAdi": "Athan: Prayer Times, Dua Azkar",
+      "kaynak": "https://apps.apple.com/us/app/id505858403",
+      "tarih": "2026-12-11",
+      "hucre": {
+        "vakit": true,
+        "kible": true,
+        "kuran": true,
+        "ezber": false,
+        "zikir": true,
+        "hicri": true,
+        "widget": true,
+        "dil": 9,
+        "ios": "15.6",
+        "fiyat": true
+      }
+    },
+    {
+      "id": "1559086853",
+      "ad": "Pillars",
+      "magazaAdi": "Pillars: Prayer Times & Qibla",
+      "kaynak": "https://apps.apple.com/us/app/id1559086853",
+      "tarih": "2026-12-11",
+      "hucre": {
+        "vakit": true,
+        "kible": true,
+        "kuran": false,
+        "ezber": false,
+        "zikir": false,
+        "hicri": false,
+        "widget": true,
+        "dil": 8,
+        "ios": "15.0",
+        "fiyat": true
+      }
+    },
+    {
+      "id": "1391009396",
+      "ad": "Tarteel",
+      "magazaAdi": "Tarteel: AI Quran Memorization",
+      "kaynak": "https://apps.apple.com/us/app/id1391009396",
+      "tarih": "2026-12-11",
+      "hucre": {
+        "vakit": false,
+        "kible": false,
+        "kuran": true,
+        "ezber": true,
+        "zikir": false,
+        "hicri": false,
+        "widget": false,
+        "dil": 12,
+        "ios": "15.1",
+        "fiyat": true
+      }
+    },
+    {
+      "id": "1118663303",
+      "ad": "Quran.com",
+      "magazaAdi": "Quran - by Quran.com - قرآن",
+      "kaynak": "https://apps.apple.com/us/app/id1118663303",
+      "tarih": "2026-12-11",
+      "hucre": {
+        "vakit": false,
+        "kible": false,
+        "kuran": true,
+        "ezber": true,
+        "zikir": false,
+        "hicri": false,
+        "widget": false,
+        "dil": 16,
+        "ios": "15.4",
+        "fiyat": true
+      }
+    }
+  ]
+}

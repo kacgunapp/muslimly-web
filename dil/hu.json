@@ -3,7 +3,7 @@
   "ad": "Magyar",
   "yon": "ltr",
   "baslik": "Muslimly: Imaidők és Korán",
-  "metaAciklama": "Imaidők, 3D-s imatanítás, Korán-olvasás, kibla, dzikrszámláló. Fiók, reklám és személyes adatgyűjtés nélkül.",
+  "metaAciklama": "Imaidők, 3D-s imatanítás, Korán-olvasás, kibla, dzikrszámláló. Nincs reklám és követés; csak névtelen használatmérés (PostHog, EU-s szerverek) és összeomlási jelentés.",
   "nav": {
     "tanitim": "Bemutató",
     "destek": "Támogatás",
@@ -12,7 +12,7 @@
   },
   "kahraman": {
     "simgeAlt": "A Muslimly alkalmazás ikonja",
-    "giris": "Egyszerű segítő, amely megkönnyíti a rendszeres istenszolgálatot. Van gyermek és felnőtt mód; nem kér fiókot, nem jelenít meg reklámot, nem gyűjt személyes adatokat.",
+    "giris": "Egyszerű segítő, amely megkönnyíti a rendszeres istenszolgálatot. Nincs reklám és követés; csak névtelen használatmérés (PostHog, EU-s szerverek) és összeomlási jelentés.",
     "rozet": "Letöltés az App Store-ból"
   },
   "nelerVar": "Mit tartalmaz?",
@@ -118,7 +118,7 @@
   "gizlilik": {
     "h1": "Adatvédelmi szabályzat",
     "tarih": "Hatályba lépés: 2026. november 11.",
-    "giris": "Ez a szabályzat elmagyarázza, hogy az iOS-re készült Muslimly: Imaidők és Korán alkalmazás („Muslimly”) milyen adatokat és hogyan használ. Röviden: a Muslimly alkalmazásnak nincs szervere, és nem gyűjt rólad személyes adatokat. Egyes funkciók a működésükhöz kéréseket küldenek az alább egyenként felsorolt külső szolgáltatásoknak.",
+    "giris": "Ez a szabályzat elmagyarázza, hogy az iOS-re készült Muslimly: Imaidők és Korán alkalmazás („Muslimly”) milyen adatokat és hogyan használ. Nincs reklám és követés; csak névtelen használatmérés (PostHog, EU-s szerverek) és összeomlási jelentés. Egyes funkciók a működésükhöz kéréseket küldenek az alább egyenként felsorolt külső szolgáltatásoknak.",
     "bolumler": [
       {
         "h2": "Nincs fiók",

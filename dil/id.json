@@ -3,7 +3,7 @@
   "ad": "Bahasa Indonesia",
   "yon": "ltr",
   "baslik": "Muslimly: Jadwal Sholat, Quran",
-  "metaAciklama": "Waktu salat, panduan salat 3D, membaca Al-Qur'an, kiblat, penghitung zikir. Tanpa akun, tanpa iklan, tidak mengumpulkan data pribadi.",
+  "metaAciklama": "Waktu salat, panduan salat 3D, membaca Al-Qur'an, kiblat, penghitung zikir. Tanpa iklan dan pelacakan; hanya pengukuran penggunaan anonim (PostHog, server di UE) dan laporan kerusakan.",
   "nav": {
     "tanitim": "Beranda",
     "destek": "Dukungan",
@@ -12,7 +12,7 @@
   },
   "kahraman": {
     "simgeAlt": "Ikon aplikasi Muslimly",
-    "giris": "Pendamping sederhana yang memudahkanmu beribadah dengan teratur. Ada mode anak dan dewasa; tidak meminta akun, tidak menampilkan iklan, tidak mengumpulkan data pribadi.",
+    "giris": "Pendamping sederhana yang memudahkanmu beribadah dengan teratur. Tanpa iklan dan pelacakan; hanya pengukuran penggunaan anonim (PostHog, server di UE) dan laporan kerusakan.",
     "rozet": "Unduh di App Store"
   },
   "nelerVar": "Apa saja yang ada?",
@@ -118,7 +118,7 @@
   "gizlilik": {
     "h1": "Kebijakan Privasi",
     "tarih": "Berlaku sejak: 11 November 2026",
-    "giris": "Kebijakan ini menjelaskan informasi apa saja yang digunakan aplikasi Muslimly: Jadwal Sholat, Quran untuk iOS (“Muslimly”) dan bagaimana caranya. Singkatnya: Muslimly tidak memiliki server dan tidak mengumpulkan data pribadi darimu. Beberapa fitur, agar dapat berfungsi, mengirim permintaan ke layanan pihak ketiga yang dijelaskan satu per satu di bawah ini.",
+    "giris": "Kebijakan ini menjelaskan informasi apa saja yang digunakan aplikasi Muslimly: Jadwal Sholat, Quran untuk iOS (“Muslimly”) dan bagaimana caranya. Tanpa iklan dan pelacakan; hanya pengukuran penggunaan anonim (PostHog, server di UE) dan laporan kerusakan. Beberapa fitur, agar dapat berfungsi, mengirim permintaan ke layanan pihak ketiga yang dijelaskan satu per satu di bawah ini.",
     "bolumler": [
       {
         "h2": "Tanpa akun",

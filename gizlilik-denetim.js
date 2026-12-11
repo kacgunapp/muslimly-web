@@ -36,6 +36,15 @@ for (const kod of ACIK) {
   for (const z of ["u.expo.dev", "EAS-Client-ID", "expo.dev/privacy", "api.rc-backup.com", "api.revenuecat.com"]) if (!html.includes(z)) h.push(`${z} yok (Expo güncelleme / RevenueCat yedek adres, nur Görev 168)`);
   const ek104 = JSON.parse(fs.readFileSync(path.join(KOK, "dil", "gizlilik-ek-104.json"), "utf8"))[kod];
   if (!ek104 || !p1.includes(ek104) || !(html.includes(kacis(ek104)) || html.includes(ek104))) h.push("p[1]: 1.0.4 geniş kullanım ölçümü cümlesi yok (nur G214, docs/gizlilik/104-analitik.md §3)");
+  /* G282 (P-06): mağaza App Privacy beyanıyla çelişen eski özet cümleleri ("kişisel veri toplamaz" eşdeğerleri) hiçbir sayfada yok;
+     meta, giriş ve gizlilik girişi anonim kullanım ölçümü + çökme raporu özetini (gizlilikOzet.maddeler[1]) taşır */
+  const eskiOzet = JSON.parse(fs.readFileSync(path.join(KOK, "dil", "gizlilik-eski-ozet.json"), "utf8")).eski[kod] || [];
+  for (const s of ["index.html", "destek.html", "gizlilik.html"]) {
+    const sh = fs.readFileSync(path.join(KOK, kod === "tr" ? "" : kod, s), "utf8");
+    for (const x of eskiOzet) if (sh.includes(x) || sh.includes(kacis(x))) h.push(`${s}: eski "kişisel veri toplamaz" özet cümlesi duruyor`);
+  }
+  const m1 = d.gizlilikOzet.maddeler[1];
+  for (const [ad, v] of [["metaAciklama", d.metaAciklama], ["kahraman.giris", d.kahraman.giris], ["gizlilik.giris", d.gizlilik.giris]]) if (!v.includes(m1)) h.push(`${ad}: anonim ölçüm özeti (gizlilikOzet.maddeler[1]) yok`);
   if (h.length) { hata++; console.log(`  ✗ ${kod}: ${h.join("; ")}`); }
 }
 console.log(hata ? `  ✗ ${hata} / ${ACIK.length} gizlilik sayfasında hata` : `  ✓ ${ACIK.length} gizlilik sayfası: lang/dir doğru, Yaklaşık Konum ve anonim kurulum numarası notu var`);

@@ -1,0 +1,245 @@
+{
+ "_not": "G282 P-06: mağaza App Privacy beyanıyla çelişen eski özet cümleleri (meta, giriş, gizlilik 'Kısaca'). gizlilik-denetim.js bunların hiçbir sayfada geçmediğini denetler.",
+ "eski": {
+  "tr": [
+   "Hesap yok, reklam yok, kişisel veri toplamaz.",
+   "Çocuk ve yetişkin modu var; hesap istemez, reklam göstermez, kişisel veri toplamaz.",
+   "Kısaca: Muslimly'nin bir sunucusu yoktur ve senden kişisel veri toplamaz."
+  ],
+  "en": [
+   "No account, no ads, no personal data collection.",
+   "It has a child mode and an adult mode; it asks for no account, shows no ads and collects no personal data.",
+   "In short: Muslimly has no server and does not collect personal data from you."
+  ],
+  "ar": [
+   "بلا حساب، بلا إعلانات، ولا يجمع بيانات شخصية.",
+   "فيه وضع للأطفال ووضع للكبار؛ لا يطلب حسابًا، ولا يعرض إعلانات، ولا يجمع بيانات شخصية.",
+   "باختصار: ليس لـ Muslimly خادم، ولا يجمع منك بيانات شخصية."
+  ],
+  "de": [
+   "Kein Konto, keine Werbung, keine Erhebung personenbezogener Daten.",
+   "Mit Kinder- und Erwachsenenmodus; ohne Konto, ohne Werbung, ohne Erhebung personenbezogener Daten.",
+   "Kurz gesagt: Muslimly hat keinen Server und erhebt keine personenbezogenen Daten von dir."
+  ],
+  "fr": [
+   "Sans compte, sans publicité, sans collecte de données personnelles.",
+   "Il propose un mode enfant et un mode adulte ; il ne demande pas de compte, n'affiche pas de publicité et ne collecte pas de données personnelles.",
+   "En bref : Muslimly n'a pas de serveur et ne collecte pas de données personnelles te concernant."
+  ],
+  "id": [
+   "Tanpa akun, tanpa iklan, tidak mengumpulkan data pribadi.",
+   "Ada mode anak dan dewasa; tidak meminta akun, tidak menampilkan iklan, tidak mengumpulkan data pribadi.",
+   "Singkatnya: Muslimly tidak memiliki server dan tidak mengumpulkan data pribadi darimu."
+  ],
+  "ms": [
+   "Tanpa akaun, tanpa iklan, tidak mengumpul data peribadi.",
+   "Ada mod kanak-kanak dan dewasa; tidak meminta akaun, tidak memaparkan iklan, tidak mengumpul data peribadi.",
+   "Ringkasnya: Muslimly tidak mempunyai pelayan dan tidak mengumpul data peribadi daripada anda."
+  ],
+  "ur": [
+   "نہ اکاؤنٹ، نہ اشتہار، ذاتی ڈیٹا جمع نہیں کرتا۔",
+   "اس میں بچوں اور بڑوں کا موڈ ہے؛ اکاؤنٹ نہیں مانگتا، اشتہار نہیں دکھاتا، ذاتی ڈیٹا جمع نہیں کرتا۔",
+   "مختصراً: Muslimly کا کوئی سرور نہیں اور یہ آپ سے ذاتی ڈیٹا جمع نہیں کرتی۔"
+  ],
+  "fa": [
+   "بدون حساب کاربری، بدون تبلیغ، بدون جمع‌آوری دادهٔ شخصی.",
+   "حالت کودک و بزرگسال دارد؛ حساب کاربری نمی‌خواهد، تبلیغ نشان نمی‌دهد و دادهٔ شخصی جمع نمی‌کند.",
+   "به‌طور خلاصه: Muslimly سروری ندارد و از تو دادهٔ شخصی جمع نمی‌کند."
+  ],
+  "ru": [
+   "Без аккаунта, без рекламы, без сбора персональных данных.",
+   "Есть детский и взрослый режим; не требует аккаунта, не показывает рекламу, не собирает персональные данные.",
+   "Коротко: у Muslimly нет сервера, и оно не собирает твои персональные данные."
+  ],
+  "bs": [
+   "Bez računa, bez reklama, ne prikuplja lične podatke.",
+   "Ima dječiji način i način za odrasle; ne traži račun, ne prikazuje reklame, ne prikuplja lične podatke.",
+   "Ukratko: Muslimly nema server i od tebe ne prikuplja lične podatke."
+  ],
+  "az": [
+   "Hesab yoxdur, reklam yoxdur, şəxsi məlumat toplamır.",
+   "Uşaq və böyük rejimi var; hesab istəmir, reklam göstərmir, şəxsi məlumat toplamır.",
+   "Qısaca: Muslimly-nin serveri yoxdur və səndən şəxsi məlumat toplamır."
+  ],
+  "es": [
+   "Sin cuenta, sin anuncios, sin recopilación de datos personales.",
+   "Tiene modo infantil y modo adulto; no pide cuenta, no muestra anuncios y no recopila datos personales.",
+   "En resumen: Muslimly no tiene servidor y no recopila datos personales tuyos."
+  ],
+  "it": [
+   "Nessun account, nessuna pubblicità, nessuna raccolta di dati personali.",
+   "Ha una modalità bambini e una modalità adulti; non richiede un account, non mostra pubblicità e non raccoglie dati personali.",
+   "In breve: Muslimly non ha un server e non raccoglie dati personali che ti riguardano."
+  ],
+  "pt-BR": [
+   "Sem conta, sem anúncios, sem coleta de dados pessoais.",
+   "Tem modo infantil e modo adulto; não pede conta, não mostra anúncios e não coleta dados pessoais.",
+   "Em resumo: o Muslimly não tem servidor e não coleta dados pessoais seus."
+  ],
+  "pt-PT": [
+   "Sem conta, sem anúncios, sem recolha de dados pessoais.",
+   "Tem modo infantil e modo adulto; não pede conta, não mostra anúncios e não recolhe dados pessoais.",
+   "Em resumo: o Muslimly não tem servidor e não recolhe dados pessoais teus."
+  ],
+  "nl": [
+   "Geen account, geen advertenties, geen verzameling van persoonsgegevens.",
+   "Met een kindermodus en een volwassenenmodus; zonder account, zonder advertenties en zonder verzameling van persoonsgegevens.",
+   "Kort gezegd: Muslimly heeft geen server en verzamelt geen persoonsgegevens van je."
+  ],
+  "ca": [
+   "Sense compte, sense anuncis, no recull dades personals.",
+   "Té mode per a infants i per a adults; no demana compte, no mostra anuncis i no recull dades personals.",
+   "En resum: Muslimly no té cap servidor i no recull dades personals teves."
+  ],
+  "ro": [
+   "Fără cont, fără reclame, nu colectează date personale.",
+   "Are mod pentru copii și pentru adulți; nu cere cont, nu afișează reclame, nu colectează date personale.",
+   "Pe scurt: Muslimly nu are server și nu colectează date personale de la tine."
+  ],
+  "da": [
+   "Ingen konto, ingen reklamer, indsamler ingen personoplysninger.",
+   "Der er en børne- og en voksentilstand; den kræver ingen konto, viser ingen reklamer og indsamler ingen personoplysninger.",
+   "Kort sagt: Muslimly har ingen server og indsamler ingen personoplysninger om dig."
+  ],
+  "sv": [
+   "Inget konto, ingen reklam, samlar inte in personuppgifter.",
+   "Det finns ett barn- och ett vuxenläge; den kräver inget konto, visar ingen reklam och samlar inte in personuppgifter.",
+   "Kort sagt: Muslimly har ingen server och samlar inte in personuppgifter om dig."
+  ],
+  "nb": [
+   "Ingen konto, ingen reklame, samler ikke inn personopplysninger.",
+   "Det finnes en barne- og en voksenmodus; den krever ingen konto, viser ingen reklame og samler ikke inn personopplysninger.",
+   "Kort sagt: Muslimly har ingen server og samler ikke inn personopplysninger om deg."
+  ],
+  "fi": [
+   "Ei tiliä, ei mainoksia, ei kerää henkilötietoja.",
+   "Siinä on lasten ja aikuisten tila; se ei vaadi tiliä, ei näytä mainoksia eikä kerää henkilötietoja.",
+   "Lyhyesti: Muslimlylla ei ole palvelinta, eikä se kerää sinusta henkilötietoja."
+  ],
+  "pl": [
+   "Bez konta, bez reklam, bez zbierania danych osobowych.",
+   "Ma tryb dla dzieci i dla dorosłych; nie wymaga konta, nie wyświetla reklam, nie zbiera danych osobowych.",
+   "W skrócie: Muslimly nie ma serwera i nie zbiera od ciebie danych osobowych."
+  ],
+  "cs": [
+   "Bez účtu, bez reklam, bez sběru osobních údajů.",
+   "Má dětský režim i režim pro dospělé; nevyžaduje účet, nezobrazuje reklamy, nesbírá osobní údaje.",
+   "Stručně: Muslimly nemá server a nesbírá od tebe osobní údaje."
+  ],
+  "sk": [
+   "Bez účtu, bez reklám, bez zberu osobných údajov.",
+   "Má detský režim aj režim pre dospelých; nevyžaduje účet, nezobrazuje reklamy, nezbiera osobné údaje.",
+   "Stručne: Muslimly nemá server a nezbiera od teba osobné údaje."
+  ],
+  "sl": [
+   "Brez računa, brez oglasov, brez zbiranja osebnih podatkov.",
+   "Ima otroški način in način za odrasle; ne zahteva računa, ne prikazuje oglasov, ne zbira osebnih podatkov.",
+   "Na kratko: Muslimly nima strežnika in od tebe ne zbira osebnih podatkov."
+  ],
+  "hr": [
+   "Bez računa, bez oglasa, bez prikupljanja osobnih podataka.",
+   "Ima dječji način i način za odrasle; ne traži račun, ne prikazuje oglase, ne prikuplja osobne podatke.",
+   "Ukratko: Muslimly nema poslužitelj i od tebe ne prikuplja osobne podatke."
+  ],
+  "hu": [
+   "Fiók, reklám és személyes adatgyűjtés nélkül.",
+   "Van gyermek és felnőtt mód; nem kér fiókot, nem jelenít meg reklámot, nem gyűjt személyes adatokat.",
+   "Röviden: a Muslimly alkalmazásnak nincs szervere, és nem gyűjt rólad személyes adatokat."
+  ],
+  "el": [
+   "Χωρίς λογαριασμό, χωρίς διαφημίσεις, δεν συλλέγει προσωπικά δεδομένα.",
+   "Έχει λειτουργία για παιδιά και για ενήλικες· δεν ζητά λογαριασμό, δεν δείχνει διαφημίσεις, δεν συλλέγει προσωπικά δεδομένα.",
+   "Συνοπτικά: το Muslimly δεν έχει διακομιστή και δεν συλλέγει προσωπικά δεδομένα από σένα."
+  ],
+  "uk": [
+   "Без облікового запису, без реклами, без збору персональних даних.",
+   "Є дитячий і дорослий режим; не потребує облікового запису, не показує реклами, не збирає персональних даних.",
+   "Коротко: у Muslimly немає сервера, і він не збирає твоїх персональних даних."
+  ],
+  "he": [
+   "בלי חשבון, בלי פרסומות, לא אוסף מידע אישי.",
+   "יש בו מצב לילדים ומצב למבוגרים; הוא לא מבקש חשבון, לא מציג פרסומות ולא אוסף מידע אישי.",
+   "בקצרה: ל־Muslimly אין שרת והיא לא אוספת ממך מידע אישי."
+  ],
+  "vi": [
+   "Không tài khoản, không quảng cáo, không thu thập dữ liệu cá nhân.",
+   "Có chế độ cho trẻ em và người lớn; không yêu cầu tài khoản, không hiển thị quảng cáo, không thu thập dữ liệu cá nhân.",
+   "Tóm lại: Muslimly không có máy chủ và không thu thập dữ liệu cá nhân của bạn."
+  ],
+  "th": [
+   "ไม่ต้องมีบัญชี ไม่มีโฆษณา ไม่เก็บข้อมูลส่วนบุคคล",
+   "มีโหมดเด็กและโหมดผู้ใหญ่ ไม่ต้องมีบัญชี ไม่แสดงโฆษณา และไม่เก็บข้อมูลส่วนบุคคล",
+   "โดยสรุป: Muslimly ไม่มีเซิร์ฟเวอร์และไม่เก็บข้อมูลส่วนบุคคลจากคุณ"
+  ],
+  "ja": [
+   "アカウント不要、広告なし、個人データの収集なし。",
+   "子どもモードと大人モードがあり、アカウントは不要、広告は表示せず、個人データも収集しません。",
+   "要するに、Muslimlyにはサーバーがなく、あなたから個人データを収集しません。"
+  ],
+  "ko": [
+   "계정 없음, 광고 없음, 개인 데이터 수집 없음.",
+   "어린이 모드와 성인 모드가 있고, 계정이 필요 없으며, 광고를 보여 주지 않고, 개인 데이터를 수집하지 않아요.",
+   "간단히 말해, Muslimly에는 서버가 없으며 사용자로부터 개인 데이터를 수집하지 않아요."
+  ],
+  "zh-Hans": [
+   "无需账户，没有广告，不收集个人数据。",
+   "设有儿童模式和成人模式；无需账户，不显示广告，不收集个人数据。",
+   "简而言之：Muslimly 没有服务器，也不会向你收集个人数据。"
+  ],
+  "zh-Hant": [
+   "無需帳號、沒有廣告、不收集個人資料。",
+   "設有兒童模式和成人模式；不需要帳號、不顯示廣告，也不收集個人資料。",
+   "簡單來說：Muslimly 沒有伺服器，也不會向你收集個人資料。"
+  ],
+  "hi": [
+   "कोई अकाउंट नहीं, कोई विज्ञापन नहीं, कोई निजी डेटा संग्रह नहीं।",
+   "इसमें बच्चों और वयस्कों के मोड हैं; यह कोई अकाउंट नहीं माँगता, विज्ञापन नहीं दिखाता और कोई निजी डेटा इकट्ठा नहीं करता।",
+   "संक्षेप में: Muslimly का कोई सर्वर नहीं है और यह आपसे कोई निजी डेटा इकट्ठा नहीं करता।"
+  ],
+  "bn": [
+   "কোনো অ্যাকাউন্ট নেই, কোনো বিজ্ঞাপন নেই, কোনো ব্যক্তিগত তথ্য সংগ্রহ নেই।",
+   "এতে শিশু ও প্রাপ্তবয়স্ক মোড আছে; এটি কোনো অ্যাকাউন্ট চায় না, বিজ্ঞাপন দেখায় না এবং কোনো ব্যক্তিগত তথ্য সংগ্রহ করে না।",
+   "সংক্ষেপে: Muslimly-এর কোনো সার্ভার নেই এবং এটি আপনার কাছ থেকে কোনো ব্যক্তিগত তথ্য সংগ্রহ করে না।"
+  ],
+  "mr": [
+   "खाते नाही, जाहिराती नाहीत, वैयक्तिक डेटा गोळा केला जात नाही.",
+   "यात मुलांचा आणि प्रौढांचा मोड आहे; हे खाते मागत नाही, जाहिराती दाखवत नाही आणि वैयक्तिक डेटा गोळा करत नाही.",
+   "थोडक्यात: Muslimly चा कोणताही सर्व्हर नाही आणि ते तुमच्याकडून वैयक्तिक डेटा गोळा करत नाही."
+  ],
+  "gu": [
+   "કોઈ એકાઉન્ટ નહીં, કોઈ જાહેરાત નહીં, કોઈ વ્યક્તિગત ડેટા સંગ્રહ નહીં.",
+   "તેમાં બાળક અને પુખ્ત મોડ છે; તે એકાઉન્ટ માગતું નથી, જાહેરાતો બતાવતું નથી અને વ્યક્તિગત ડેટા એકત્ર કરતું નથી.",
+   "ટૂંકમાં: Muslimlyનું કોઈ સર્વર નથી અને તે તમારી પાસેથી વ્યક્તિગત ડેટા એકત્ર કરતું નથી."
+  ],
+  "pa": [
+   "ਕੋਈ ਖਾਤਾ ਨਹੀਂ, ਕੋਈ ਇਸ਼ਤਿਹਾਰ ਨਹੀਂ, ਕੋਈ ਨਿੱਜੀ ਡਾਟਾ ਇਕੱਠਾ ਨਹੀਂ ਕਰਦੀ।",
+   "ਇਸ ਵਿੱਚ ਬੱਚਿਆਂ ਅਤੇ ਬਾਲਗਾਂ ਦਾ ਮੋਡ ਹੈ; ਇਹ ਖਾਤਾ ਨਹੀਂ ਮੰਗਦੀ, ਇਸ਼ਤਿਹਾਰ ਨਹੀਂ ਵਿਖਾਉਂਦੀ ਅਤੇ ਨਿੱਜੀ ਡਾਟਾ ਇਕੱਠਾ ਨਹੀਂ ਕਰਦੀ।",
+   "ਸੰਖੇਪ ਵਿੱਚ: Muslimly ਦਾ ਕੋਈ ਸਰਵਰ ਨਹੀਂ ਹੈ ਅਤੇ ਇਹ ਤੁਹਾਡੇ ਤੋਂ ਨਿੱਜੀ ਡਾਟਾ ਇਕੱਠਾ ਨਹੀਂ ਕਰਦੀ।"
+  ],
+  "or": [
+   "କୌଣସି ଆକାଉଣ୍ଟ ନାହିଁ, ବିଜ୍ଞାପନ ନାହିଁ, ବ୍ୟକ୍ତିଗତ ତଥ୍ୟ ସଂଗ୍ରହ ନାହିଁ।",
+   "ଏଥିରେ ପିଲା ଓ ବୟସ୍କ ମୋଡ୍ ଅଛି; ଏହା ଆକାଉଣ୍ଟ ମାଗେ ନାହିଁ, ବିଜ୍ଞାପନ ଦେଖାଏ ନାହିଁ ଏବଂ ବ୍ୟକ୍ତିଗତ ତଥ୍ୟ ସଂଗ୍ରହ କରେ ନାହିଁ।",
+   "ସଂକ୍ଷେପରେ: Muslimlyର କୌଣସି ସର୍ଭର ନାହିଁ ଏବଂ ଏହା ତୁମଠାରୁ ବ୍ୟକ୍ତିଗତ ତଥ୍ୟ ସଂଗ୍ରହ କରେ ନାହିଁ।"
+  ],
+  "ta": [
+   "கணக்கு இல்லை, விளம்பரம் இல்லை, தனிப்பட்ட தரவு சேகரிப்பு இல்லை.",
+   "இதில் குழந்தை, பெரியவர் முறைகள் உள்ளன; இது கணக்கு கேட்காது, விளம்பரம் காட்டாது, தனிப்பட்ட தரவைச் சேகரிக்காது.",
+   "சுருக்கமாக: Muslimly-க்கு சர்வர் இல்லை, அது உங்களிடமிருந்து தனிப்பட்ட தரவைச் சேகரிக்காது."
+  ],
+  "te": [
+   "ఖాతా లేదు, ప్రకటనలు లేవు, వ్యక్తిగత డేటా సేకరణ లేదు.",
+   "ఇందులో పిల్లల, పెద్దల మోడ్‌లు ఉన్నాయి; ఇది ఖాతా అడగదు, ప్రకటనలు చూపదు, వ్యక్తిగత డేటాను సేకరించదు.",
+   "సంక్షిప్తంగా: Muslimlyకి సర్వర్ లేదు, అది మీ నుంచి వ్యక్తిగత డేటాను సేకరించదు."
+  ],
+  "kn": [
+   "ಖಾತೆ ಇಲ್ಲ, ಜಾಹೀರಾತು ಇಲ್ಲ, ವೈಯಕ್ತಿಕ ಡೇಟಾ ಸಂಗ್ರಹ ಇಲ್ಲ.",
+   "ಇದರಲ್ಲಿ ಮಕ್ಕಳ ಮತ್ತು ವಯಸ್ಕರ ಮೋಡ್ ಇದೆ; ಇದು ಖಾತೆ ಕೇಳುವುದಿಲ್ಲ, ಜಾಹೀರಾತು ತೋರಿಸುವುದಿಲ್ಲ ಮತ್ತು ವೈಯಕ್ತಿಕ ಡೇಟಾ ಸಂಗ್ರಹಿಸುವುದಿಲ್ಲ.",
+   "ಸಂಕ್ಷಿಪ್ತವಾಗಿ: Muslimly ಗೆ ಸರ್ವರ್ ಇಲ್ಲ ಮತ್ತು ಅದು ನಿಮ್ಮಿಂದ ವೈಯಕ್ತಿಕ ಡೇಟಾ ಸಂಗ್ರಹಿಸುವುದಿಲ್ಲ."
+  ],
+  "ml": [
+   "അക്കൗണ്ട് ഇല്ല, പരസ്യമില്ല, വ്യക്തിഗത ഡാറ്റ ശേഖരണമില്ല.",
+   "കുട്ടികൾക്കും മുതിർന്നവർക്കുമുള്ള മോഡുകളുണ്ട്; അക്കൗണ്ട് ചോദിക്കുന്നില്ല, പരസ്യം കാണിക്കുന്നില്ല, വ്യക്തിഗത ഡാറ്റ ശേഖരിക്കുന്നില്ല.",
+   "ചുരുക്കത്തിൽ: Muslimly-ക്ക് സെർവർ ഇല്ല, അത് നിങ്ങളിൽ നിന്ന് വ്യക്തിഗത ഡാറ്റ ശേഖരിക്കുന്നില്ല."
+  ]
+ }
+}

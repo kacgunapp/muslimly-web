@@ -3,7 +3,7 @@
   "ad": "Polski",
   "yon": "ltr",
   "baslik": "Muslimly: Pory modlitw i Koran",
-  "metaAciklama": "Pory modlitw, nauka modlitwy w 3D, czytanie Koranu, kibla, licznik zikrów. Bez konta, bez reklam, bez zbierania danych osobowych.",
+  "metaAciklama": "Pory modlitw, nauka modlitwy w 3D, czytanie Koranu, kibla, licznik zikrów. Bez reklam i śledzenia; tylko anonimowy pomiar użycia (PostHog, serwery w UE) i raporty awarii.",
   "nav": {
     "tanitim": "O aplikacji",
     "destek": "Pomoc",
@@ -12,7 +12,7 @@
   },
   "kahraman": {
     "simgeAlt": "Ikona aplikacji Muslimly",
-    "giris": "Prosty pomocnik, który ułatwia regularne praktykowanie modlitwy. Ma tryb dla dzieci i dla dorosłych; nie wymaga konta, nie wyświetla reklam, nie zbiera danych osobowych.",
+    "giris": "Prosty pomocnik, który ułatwia regularne praktykowanie modlitwy. Bez reklam i śledzenia; tylko anonimowy pomiar użycia (PostHog, serwery w UE) i raporty awarii.",
     "rozet": "Pobierz w App Store"
   },
   "nelerVar": "Co zawiera?",
@@ -118,7 +118,7 @@
   "gizlilik": {
     "h1": "Polityka prywatności",
     "tarih": "Data wejścia w życie: 11 listopada 2026 r.",
-    "giris": "Niniejsza polityka wyjaśnia, jakie informacje i w jaki sposób wykorzystuje aplikacja Muslimly: Pory modlitw i Koran na iOS („Muslimly”). W skrócie: Muslimly nie ma serwera i nie zbiera od ciebie danych osobowych. Niektóre funkcje, aby działać, wysyłają zapytania do usług zewnętrznych, wymienionych poniżej osobno.",
+    "giris": "Niniejsza polityka wyjaśnia, jakie informacje i w jaki sposób wykorzystuje aplikacja Muslimly: Pory modlitw i Koran na iOS („Muslimly”). Bez reklam i śledzenia; tylko anonimowy pomiar użycia (PostHog, serwery w UE) i raporty awarii. Niektóre funkcje, aby działać, wysyłają zapytania do usług zewnętrznych, wymienionych poniżej osobno.",
     "bolumler": [
       {
         "h2": "Bez konta",

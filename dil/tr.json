@@ -3,7 +3,7 @@
   "ad": "Türkçe",
   "yon": "ltr",
   "baslik": "Muslimly: Namaz Vakti & Kur'an",
-  "metaAciklama": "Namaz vakitleri, 3B namaz öğretimi, Kur'an okuma, kıble, zikirmatik. Hesap yok, reklam yok, kişisel veri toplamaz.",
+  "metaAciklama": "Namaz vakitleri, 3B namaz öğretimi, Kur'an okuma, kıble, zikirmatik. Reklam ve izleme yok; yalnız anonim kullanım ölçümü (PostHog, AB sunucuları) ve çökme raporu.",
   "nav": {
     "tanitim": "Tanıtım",
     "destek": "Destek",
@@ -12,7 +12,7 @@
   },
   "kahraman": {
     "simgeAlt": "Muslimly uygulama simgesi",
-    "giris": "İbadeti düzenli kılmayı kolaylaştıran sade bir yardımcı. Çocuk ve yetişkin modu var; hesap istemez, reklam göstermez, kişisel veri toplamaz.",
+    "giris": "İbadeti düzenli kılmayı kolaylaştıran sade bir yardımcı. Reklam ve izleme yok; yalnız anonim kullanım ölçümü (PostHog, AB sunucuları) ve çökme raporu.",
     "rozet": "App Store'dan indir"
   },
   "nelerVar": "Neler var?",
@@ -118,7 +118,7 @@
   "gizlilik": {
     "h1": "Gizlilik Politikası",
     "tarih": "Yürürlük tarihi: 11 Kasım 2026",
-    "giris": "Bu politika, iOS için Muslimly: Namaz Vakti & Kur'an uygulamasının (“Muslimly”) hangi bilgileri nasıl kullandığını açıklar. Kısaca: Muslimly'nin bir sunucusu yoktur ve senden kişisel veri toplamaz. Bazı özellikler çalışmak için aşağıda tek tek yazılı üçüncü taraf hizmetlere istek gönderir.",
+    "giris": "Bu politika, iOS için Muslimly: Namaz Vakti & Kur'an uygulamasının (“Muslimly”) hangi bilgileri nasıl kullandığını açıklar. Reklam ve izleme yok; yalnız anonim kullanım ölçümü (PostHog, AB sunucuları) ve çökme raporu. Bazı özellikler çalışmak için aşağıda tek tek yazılı üçüncü taraf hizmetlere istek gönderir.",
     "bolumler": [
       {
         "h2": "Hesap yok",

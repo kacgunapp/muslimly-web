@@ -1,0 +1,24 @@
+# Muslimly
+
+> Muslimly is an iPhone and iPad app (iOS 17+) that brings prayer times, adhan time notifications, a Qibla finder, the Qur'an and a dhikr counter together in one app, and teaches salah and wudu step by step with a 3D figure (Muslimly Premium, 7-day free trial). No ads, no account. Available in 48 languages.
+
+Key facts:
+- Platform: App Store, iPhone and iPad, iOS 17 or later. No Android version.
+- Price: free download; new installs begin with a Premium trial or a purchase (monthly/yearly with 7-day free trial, or a one-time lifetime plan).
+- Distinctive: 3D figures (man, woman, girl, boy) show the 15 positions of salah and the 12 steps of wudu at their real pace, front and side views.
+- Privacy: no account, no ads, no tracking; anonymous crash reports and anonymous usage analytics (PostHog, EU servers); location used on device.
+- Qur'an Arabic text: Tanzil Project, unchanged.
+- For learning purposes; not a source of religious rulings.
+
+## Pages
+- [Muslimly website (English)](https://kacgunapp.github.io/muslimly-web/en/): overview of features
+- [App Store page](https://apps.apple.com/app/id6816156811): download, screenshots, full description
+- [Support](https://kacgunapp.github.io/muslimly-web/en/destek.html): help and contact
+- [Privacy policy](https://kacgunapp.github.io/muslimly-web/en/gizlilik.html): what data is and isn't collected
+- [FAQ](https://kacgunapp.github.io/muslimly-web/en/sss.html): 33 questions and answers
+- [Feature comparison](https://kacgunapp.github.io/muslimly-web/en/karsilastirma.html): Muslimly and five Islamic apps, App Store sources with dates
+- [Press kit](https://kacgunapp.github.io/muslimly-web/en/basin.html): facts, app icon and screenshots
+
+## Optional
+- [Full facts and FAQ for language models](https://kacgunapp.github.io/muslimly-web/llms-full.txt)
+- [Website in Turkish](https://kacgunapp.github.io/muslimly-web/): other languages via the language menu

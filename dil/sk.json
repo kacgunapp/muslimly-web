@@ -3,7 +3,7 @@
   "ad": "Slovenčina",
   "yon": "ltr",
   "baslik": "Muslimly: Modlitby a Korán",
-  "metaAciklama": "Časy modlitieb, výučba modlitby v 3D, čítanie Koránu, kibla, počítadlo zikru. Bez účtu, bez reklám, bez zberu osobných údajov.",
+  "metaAciklama": "Časy modlitieb, výučba modlitby v 3D, čítanie Koránu, kibla, počítadlo zikru. Žiadne reklamy ani sledovanie; len anonymné meranie používania (PostHog, servery v EÚ) a hlásenia o pádoch.",
   "nav": {
     "tanitim": "Predstavenie",
     "destek": "Podpora",
@@ -12,7 +12,7 @@
   },
   "kahraman": {
     "simgeAlt": "Ikona aplikácie Muslimly",
-    "giris": "Jednoduchý pomocník, ktorý uľahčuje pravidelné uctievanie. Má detský režim aj režim pre dospelých; nevyžaduje účet, nezobrazuje reklamy, nezbiera osobné údaje.",
+    "giris": "Jednoduchý pomocník, ktorý uľahčuje pravidelné uctievanie. Žiadne reklamy ani sledovanie; len anonymné meranie používania (PostHog, servery v EÚ) a hlásenia o pádoch.",
     "rozet": "Stiahnuť v App Store"
   },
   "nelerVar": "Čo obsahuje?",
@@ -118,7 +118,7 @@
   "gizlilik": {
     "h1": "Zásady ochrany súkromia",
     "tarih": "Dátum účinnosti: 11. novembra 2026",
-    "giris": "Tieto zásady vysvetľujú, aké informácie a akým spôsobom používa aplikácia Muslimly: Modlitby a Korán pre iOS („Muslimly“). Stručne: Muslimly nemá server a nezbiera od teba osobné údaje. Niektoré funkcie kvôli svojmu fungovaniu odosielajú požiadavky na služby tretích strán, ktoré sú nižšie jednotlivo uvedené.",
+    "giris": "Tieto zásady vysvetľujú, aké informácie a akým spôsobom používa aplikácia Muslimly: Modlitby a Korán pre iOS („Muslimly“). Žiadne reklamy ani sledovanie; len anonymné meranie používania (PostHog, servery v EÚ) a hlásenia o pádoch. Niektoré funkcie kvôli svojmu fungovaniu odosielajú požiadavky na služby tretích strán, ktoré sú nižšie jednotlivo uvedené.",
     "bolumler": [
       {
         "h2": "Žiadny účet",

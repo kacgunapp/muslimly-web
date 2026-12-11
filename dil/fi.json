@@ -3,7 +3,7 @@
   "ad": "Suomi",
   "yon": "ltr",
   "baslik": "Muslimly: Rukousajat & Koraani",
-  "metaAciklama": "Rukousajat, rukouksen opetus 3D:nä, Koraanin lukeminen, qibla, dhikr-laskuri. Ei tiliä, ei mainoksia, ei kerää henkilötietoja.",
+  "metaAciklama": "Rukousajat, rukouksen opetus 3D:nä, Koraanin lukeminen, qibla, dhikr-laskuri. Ei mainoksia eikä seurantaa; vain anonyymi käytön mittaus (PostHog, palvelimet EU:ssa) ja kaatumisraportit.",
   "nav": {
     "tanitim": "Esittely",
     "destek": "Tuki",
@@ -12,7 +12,7 @@
   },
   "kahraman": {
     "simgeAlt": "Muslimly-sovelluksen kuvake",
-    "giris": "Yksinkertainen apuri, joka helpottaa säännöllistä palvontaa. Siinä on lasten ja aikuisten tila; se ei vaadi tiliä, ei näytä mainoksia eikä kerää henkilötietoja.",
+    "giris": "Yksinkertainen apuri, joka helpottaa säännöllistä palvontaa. Ei mainoksia eikä seurantaa; vain anonyymi käytön mittaus (PostHog, palvelimet EU:ssa) ja kaatumisraportit.",
     "rozet": "Lataa App Storesta"
   },
   "nelerVar": "Mitä siinä on?",
@@ -118,7 +118,7 @@
   "gizlilik": {
     "h1": "Tietosuojakäytäntö",
     "tarih": "Voimaantulopäivä: 11. marraskuuta 2026",
-    "giris": "Tämä käytäntö kertoo, mitä tietoja iOS:n Muslimly: Rukousajat & Koraani -sovellus (”Muslimly”) käyttää ja miten. Lyhyesti: Muslimlylla ei ole palvelinta, eikä se kerää sinusta henkilötietoja. Jotkin toiminnot lähettävät toimiakseen pyyntöjä alla yksitellen luetelluille kolmannen osapuolen palveluille.",
+    "giris": "Tämä käytäntö kertoo, mitä tietoja iOS:n Muslimly: Rukousajat & Koraani -sovellus (”Muslimly”) käyttää ja miten. Ei mainoksia eikä seurantaa; vain anonyymi käytön mittaus (PostHog, palvelimet EU:ssa) ja kaatumisraportit. Jotkin toiminnot lähettävät toimiakseen pyyntöjä alla yksitellen luetelluille kolmannen osapuolen palveluille.",
     "bolumler": [
       {
         "h2": "Ei tiliä",

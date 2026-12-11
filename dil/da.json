@@ -3,7 +3,7 @@
   "ad": "Dansk",
   "yon": "ltr",
   "baslik": "Muslimly: Bønnetider & Koran",
-  "metaAciklama": "Bønnetider, bønneundervisning i 3D, læsning af Koranen, qibla, dhikr-tæller. Ingen konto, ingen reklamer, indsamler ingen personoplysninger.",
+  "metaAciklama": "Bønnetider, bønneundervisning i 3D, læsning af Koranen, qibla, dhikr-tæller. Ingen reklamer og ingen sporing; kun anonym brugsmåling (PostHog, servere i EU) og nedbrudsrapporter.",
   "nav": {
     "tanitim": "Præsentation",
     "destek": "Support",
@@ -12,7 +12,7 @@
   },
   "kahraman": {
     "simgeAlt": "Muslimly-appens ikon",
-    "giris": "En enkel hjælper, der gør det lettere at holde tilbedelsen regelmæssig. Der er en børne- og en voksentilstand; den kræver ingen konto, viser ingen reklamer og indsamler ingen personoplysninger.",
+    "giris": "En enkel hjælper, der gør det lettere at holde tilbedelsen regelmæssig. Ingen reklamer og ingen sporing; kun anonym brugsmåling (PostHog, servere i EU) og nedbrudsrapporter.",
     "rozet": "Hent i App Store"
   },
   "nelerVar": "Hvad indeholder den?",
@@ -118,7 +118,7 @@
   "gizlilik": {
     "h1": "Privatlivspolitik",
     "tarih": "Ikrafttrædelsesdato: 11. november 2026",
-    "giris": "Denne politik forklarer, hvilke oplysninger appen Muslimly: Bønnetider & Koran til iOS (“Muslimly”) bruger, og hvordan. Kort sagt: Muslimly har ingen server og indsamler ingen personoplysninger om dig. Nogle funktioner sender for at virke forespørgsler til de tredjepartstjenester, der er nævnt én for én nedenfor.",
+    "giris": "Denne politik forklarer, hvilke oplysninger appen Muslimly: Bønnetider & Koran til iOS (“Muslimly”) bruger, og hvordan. Ingen reklamer og ingen sporing; kun anonym brugsmåling (PostHog, servere i EU) og nedbrudsrapporter. Nogle funktioner sender for at virke forespørgsler til de tredjepartstjenester, der er nævnt én for én nedenfor.",
     "bolumler": [
       {
         "h2": "Ingen konto",

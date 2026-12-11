@@ -3,7 +3,7 @@
   "ad": "Bosanski",
   "yon": "ltr",
   "baslik": "Muslimly: Vaktija i Kur'an",
-  "metaAciklama": "Vaktovi namaza, 3D učenje namaza, čitanje Kur'ana, kibla, brojač zikra. Bez računa, bez reklama, ne prikuplja lične podatke.",
+  "metaAciklama": "Vaktovi namaza, 3D učenje namaza, čitanje Kur'ana, kibla, brojač zikra. Nema reklama ni praćenja; samo anonimno mjerenje korištenja (PostHog, serveri u EU) i izvještaji o padovima.",
   "nav": {
     "tanitim": "O aplikaciji",
     "destek": "Podrška",
@@ -12,7 +12,7 @@
   },
   "kahraman": {
     "simgeAlt": "Ikona aplikacije Muslimly",
-    "giris": "Jednostavan pomoćnik koji olakšava redovno obavljanje ibadeta. Ima dječiji način i način za odrasle; ne traži račun, ne prikazuje reklame, ne prikuplja lične podatke.",
+    "giris": "Jednostavan pomoćnik koji olakšava redovno obavljanje ibadeta. Nema reklama ni praćenja; samo anonimno mjerenje korištenja (PostHog, serveri u EU) i izvještaji o padovima.",
     "rozet": "Preuzmi na App Storeu"
   },
   "nelerVar": "Šta nudi?",
@@ -118,7 +118,7 @@
   "gizlilik": {
     "h1": "Politika privatnosti",
     "tarih": "Datum stupanja na snagu: 11. novembar 2026.",
-    "giris": "Ova politika objašnjava koje informacije aplikacija Muslimly: Vaktija i Kur'an za iOS (“Muslimly”) koristi i na koji način. Ukratko: Muslimly nema server i od tebe ne prikuplja lične podatke. Neke funkcije, da bi radile, šalju zahtjeve uslugama trećih strana koje su pojedinačno navedene u nastavku.",
+    "giris": "Ova politika objašnjava koje informacije aplikacija Muslimly: Vaktija i Kur'an za iOS (“Muslimly”) koristi i na koji način. Nema reklama ni praćenja; samo anonimno mjerenje korištenja (PostHog, serveri u EU) i izvještaji o padovima. Neke funkcije, da bi radile, šalju zahtjeve uslugama trećih strana koje su pojedinačno navedene u nastavku.",
     "bolumler": [
       {
         "h2": "Nema računa",

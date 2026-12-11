@@ -3,7 +3,7 @@
   "ad": "Čeština",
   "yon": "ltr",
   "baslik": "Muslimly: Časy modliteb, Korán",
-  "metaAciklama": "Časy modliteb, výuka modlitby ve 3D, čtení Koránu, kibla, počítadlo dhikru. Bez účtu, bez reklam, bez sběru osobních údajů.",
+  "metaAciklama": "Časy modliteb, výuka modlitby ve 3D, čtení Koránu, kibla, počítadlo dhikru. Žádné reklamy ani sledování; jen anonymní měření používání (PostHog, servery v EU) a hlášení pádů.",
   "nav": {
     "tanitim": "Představení",
     "destek": "Podpora",
@@ -12,7 +12,7 @@
   },
   "kahraman": {
     "simgeAlt": "Ikona aplikace Muslimly",
-    "giris": "Jednoduchý pomocník, který usnadňuje pravidelné uctívání. Má dětský režim i režim pro dospělé; nevyžaduje účet, nezobrazuje reklamy, nesbírá osobní údaje.",
+    "giris": "Jednoduchý pomocník, který usnadňuje pravidelné uctívání. Žádné reklamy ani sledování; jen anonymní měření používání (PostHog, servery v EU) a hlášení pádů.",
     "rozet": "Stáhnout v App Storu"
   },
   "nelerVar": "Co obsahuje?",
@@ -118,7 +118,7 @@
   "gizlilik": {
     "h1": "Zásady ochrany soukromí",
     "tarih": "Datum účinnosti: 11. listopadu 2026",
-    "giris": "Tyto zásady vysvětlují, jaké informace a jakým způsobem používá aplikace Muslimly: Časy modliteb, Korán pro iOS („Muslimly“). Stručně: Muslimly nemá server a nesbírá od tebe osobní údaje. Některé funkce kvůli svému fungování odesílají požadavky na služby třetích stran, které jsou níže jednotlivě uvedeny.",
+    "giris": "Tyto zásady vysvětlují, jaké informace a jakým způsobem používá aplikace Muslimly: Časy modliteb, Korán pro iOS („Muslimly“). Žádné reklamy ani sledování; jen anonymní měření používání (PostHog, servery v EU) a hlášení pádů. Některé funkce kvůli svému fungování odesílají požadavky na služby třetích stran, které jsou níže jednotlivě uvedeny.",
     "bolumler": [
       {
         "h2": "Žádný účet",

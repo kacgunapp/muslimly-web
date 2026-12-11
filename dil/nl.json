@@ -3,7 +3,7 @@
   "ad": "Nederlands",
   "yon": "ltr",
   "baslik": "Muslimly: Gebedstijden & Koran",
-  "metaAciklama": "Gebedstijden, 3D-gebedslessen, Koran lezen, Qibla, dhikr-teller. Geen account, geen advertenties, geen verzameling van persoonsgegevens.",
+  "metaAciklama": "Gebedstijden, 3D-gebedslessen, Koran lezen, Qibla, dhikr-teller. Geen advertenties en geen tracking; alleen anonieme gebruiksmeting (PostHog, EU-servers) en crashrapporten.",
   "nav": {
     "tanitim": "Overzicht",
     "destek": "Ondersteuning",
@@ -12,7 +12,7 @@
   },
   "kahraman": {
     "simgeAlt": "App-pictogram van Muslimly",
-    "giris": "Een eenvoudige metgezel die het makkelijker maakt om je aanbidding regelmatig te houden. Met een kindermodus en een volwassenenmodus; zonder account, zonder advertenties en zonder verzameling van persoonsgegevens.",
+    "giris": "Een eenvoudige metgezel die het makkelijker maakt om je aanbidding regelmatig te houden. Geen advertenties en geen tracking; alleen anonieme gebruiksmeting (PostHog, EU-servers) en crashrapporten.",
     "rozet": "Download in de App Store"
   },
   "nelerVar": "Wat zit erin?",
@@ -118,7 +118,7 @@
   "gizlilik": {
     "h1": "Privacybeleid",
     "tarih": "Ingangsdatum: 11 november 2026",
-    "giris": "Dit beleid legt uit welke informatie de iOS-app Muslimly: Gebedstijden & Koran („Muslimly”) gebruikt en hoe. Kort gezegd: Muslimly heeft geen server en verzamelt geen persoonsgegevens van je. Om te werken sturen sommige functies verzoeken naar de hieronder één voor één genoemde diensten van derden.",
+    "giris": "Dit beleid legt uit welke informatie de iOS-app Muslimly: Gebedstijden & Koran („Muslimly”) gebruikt en hoe. Geen advertenties en geen tracking; alleen anonieme gebruiksmeting (PostHog, EU-servers) en crashrapporten. Om te werken sturen sommige functies verzoeken naar de hieronder één voor één genoemde diensten van derden.",
     "bolumler": [
       {
         "h2": "Geen account",

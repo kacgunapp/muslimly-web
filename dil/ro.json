@@ -3,7 +3,7 @@
   "ad": "Română",
   "yon": "ltr",
   "baslik": "Muslimly: Ore de rugăciune",
-  "metaAciklama": "Ore de rugăciune, învățarea rugăciunii în 3D, citirea Coranului, qibla, contor de dhikr. Fără cont, fără reclame, nu colectează date personale.",
+  "metaAciklama": "Ore de rugăciune, învățarea rugăciunii în 3D, citirea Coranului, qibla, contor de dhikr. Fără reclame și fără urmărire; doar măsurare anonimă a utilizării (PostHog, servere în UE) și rapoarte de blocare.",
   "nav": {
     "tanitim": "Prezentare",
     "destek": "Asistență",
@@ -12,7 +12,7 @@
   },
   "kahraman": {
     "simgeAlt": "Pictograma aplicației Muslimly",
-    "giris": "Un ajutor simplu care face mai ușoară practicarea regulată a închinării. Are mod pentru copii și pentru adulți; nu cere cont, nu afișează reclame, nu colectează date personale.",
+    "giris": "Un ajutor simplu care face mai ușoară practicarea regulată a închinării. Fără reclame și fără urmărire; doar măsurare anonimă a utilizării (PostHog, servere în UE) și rapoarte de blocare.",
     "rozet": "Descarcă din App Store"
   },
   "nelerVar": "Ce conține?",
@@ -118,7 +118,7 @@
   "gizlilik": {
     "h1": "Politica de confidențialitate",
     "tarih": "Data intrării în vigoare: 11 noiembrie 2026",
-    "giris": "Această politică explică ce informații folosește aplicația Muslimly: Ore de rugăciune pentru iOS („Muslimly”) și cum le folosește. Pe scurt: Muslimly nu are server și nu colectează date personale de la tine. Unele funcții trimit, pentru a funcționa, cereri către servicii terțe enumerate una câte una mai jos.",
+    "giris": "Această politică explică ce informații folosește aplicația Muslimly: Ore de rugăciune pentru iOS („Muslimly”) și cum le folosește. Fără reclame și fără urmărire; doar măsurare anonimă a utilizării (PostHog, servere în UE) și rapoarte de blocare. Unele funcții trimit, pentru a funcționa, cereri către servicii terțe enumerate una câte una mai jos.",
     "bolumler": [
       {
         "h2": "Fără cont",
