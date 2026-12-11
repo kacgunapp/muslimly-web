@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Muslimly//Ramazan 2027//KN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ರಮಝಾನ್ 2027
+BEGIN:VEVENT
+UID:ramazan-1448-baslangic-kn@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:ರಮಝಾನ್ ಆರಂಭ
+DESCRIPTION:ಈ ದಿನಾಂಕಗಳನ್ನು ಮುಂಚಿತವ
+ ಾಗಿ ಲೆಕ್ಕ ಹಾಕಲಾಗಿದೆ. ಚಂದ್ರದ
+ ರ್ಶನ ಮತ್ತು ನಿಮ್ಮ ದೇಶದ ಘೋಷಣೆ
+ ಯನ್ನು ಅವಲಂಬಿಸಿ ರಮಝಾನ್‌ನ ಆರ
+ ಂಭ ಮತ್ತು ಅಂತ್ಯ ಒಂದು ದಿನ ಹಿಂದ
+ ೆ ಮುಂದೆ ಆಗಬಹುದು.\nhttps://kacgunapp.github.io/mu
+ slimly-web/kn/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/kn/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-kn@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270309
+SUMMARY:ರಮಝಾನ್ 1448
+DESCRIPTION:ಈ ದಿನಾಂಕಗಳನ್ನು ಮುಂಚಿತವ
+ ಾಗಿ ಲೆಕ್ಕ ಹಾಕಲಾಗಿದೆ. ಚಂದ್ರದ
+ ರ್ಶನ ಮತ್ತು ನಿಮ್ಮ ದೇಶದ ಘೋಷಣೆ
+ ಯನ್ನು ಅವಲಂಬಿಸಿ ರಮಝಾನ್‌ನ ಆರ
+ ಂಭ ಮತ್ತು ಅಂತ್ಯ ಒಂದು ದಿನ ಹಿಂದ
+ ೆ ಮುಂದೆ ಆಗಬಹುದು.\nhttps://kacgunapp.github.io/mu
+ slimly-web/kn/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/kn/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-bayram-kn@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:ಈದುಲ್ ಫಿತ್ರ್
+DESCRIPTION:ಈ ದಿನಾಂಕಗಳನ್ನು ಮುಂಚಿತವ
+ ಾಗಿ ಲೆಕ್ಕ ಹಾಕಲಾಗಿದೆ. ಚಂದ್ರದ
+ ರ್ಶನ ಮತ್ತು ನಿಮ್ಮ ದೇಶದ ಘೋಷಣೆ
+ ಯನ್ನು ಅವಲಂಬಿಸಿ ರಮಝಾನ್‌ನ ಆರ
+ ಂಭ ಮತ್ತು ಅಂತ್ಯ ಒಂದು ದಿನ ಹಿಂದ
+ ೆ ಮುಂದೆ ಆಗಬಹುದು.\nhttps://kacgunapp.github.io/mu
+ slimly-web/kn/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/kn/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

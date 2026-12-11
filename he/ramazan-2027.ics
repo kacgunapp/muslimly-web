@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Muslimly//Ramazan 2027//HE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:רמדאן 2027
+BEGIN:VEVENT
+UID:ramazan-1448-baslangic-he@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:תחילת הרמדאן
+DESCRIPTION:התאריכים האלה חושבו מראש. תחילת הר
+ מדאן וסופו עשויים לזוז ביום אחד בהתאם לר
+ איית הירח החדש ולהכרזה במדינה שלך.\nhttps://ka
+ cgunapp.github.io/muslimly-web/he/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/he/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-he@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270309
+SUMMARY:רמדאן 1448
+DESCRIPTION:התאריכים האלה חושבו מראש. תחילת הר
+ מדאן וסופו עשויים לזוז ביום אחד בהתאם לר
+ איית הירח החדש ולהכרזה במדינה שלך.\nhttps://ka
+ cgunapp.github.io/muslimly-web/he/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/he/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-bayram-he@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:עיד אל-פיטר
+DESCRIPTION:התאריכים האלה חושבו מראש. תחילת הר
+ מדאן וסופו עשויים לזוז ביום אחד בהתאם לר
+ איית הירח החדש ולהכרזה במדינה שלך.\nhttps://ka
+ cgunapp.github.io/muslimly-web/he/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/he/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

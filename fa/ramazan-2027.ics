@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Muslimly//Ramazan 2027//FA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:رمضان ۲۰۲۷
+BEGIN:VEVENT
+UID:ramazan-1448-baslangic-fa@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:آغاز رمضان
+DESCRIPTION:این تاریخ‌ها از پیش محاسبه شده‌ان
+ د. آغاز و پایان رمضان ممکن است بسته به رؤی
+ ت هلال و اعلام رسمی در کشور شما یک روز جاب
+ ه‌جا شود.\nhttps://kacgunapp.github.io/muslimly-web/fa/ramazan-202
+ 7.html
+URL:https://kacgunapp.github.io/muslimly-web/fa/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-fa@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270309
+SUMMARY:رمضان ۱۴۴۸
+DESCRIPTION:این تاریخ‌ها از پیش محاسبه شده‌ان
+ د. آغاز و پایان رمضان ممکن است بسته به رؤی
+ ت هلال و اعلام رسمی در کشور شما یک روز جاب
+ ه‌جا شود.\nhttps://kacgunapp.github.io/muslimly-web/fa/ramazan-202
+ 7.html
+URL:https://kacgunapp.github.io/muslimly-web/fa/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-bayram-fa@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:عید فطر
+DESCRIPTION:این تاریخ‌ها از پیش محاسبه شده‌ان
+ د. آغاز و پایان رمضان ممکن است بسته به رؤی
+ ت هلال و اعلام رسمی در کشور شما یک روز جاب
+ ه‌جا شود.\nhttps://kacgunapp.github.io/muslimly-web/fa/ramazan-202
+ 7.html
+URL:https://kacgunapp.github.io/muslimly-web/fa/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

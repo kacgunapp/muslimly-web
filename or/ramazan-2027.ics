@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Muslimly//Ramazan 2027//OR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ରମଜାନ 2027
+BEGIN:VEVENT
+UID:ramazan-1448-baslangic-or@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:ରମଜାନ ଆରମ୍ଭ
+DESCRIPTION:ଏହି ତାରିଖଗୁଡ଼ିକ ଆଗରୁ ଗଣ
+ ନା କରାଯାଇଛି। ଜହ୍ନ ଦେଖାଯିବା 
+ ଓ ଆପଣଙ୍କ ଦେଶର ଘୋଷଣା ଅନୁସାରେ 
+ ରମଜାନର ଆରମ୍ଭ ଓ ଶେଷ ଗୋଟିଏ ଦିନ
+  ଆଗପଛ ହୋଇପାରେ।\nhttps://kacgunapp.github.io/muslim
+ ly-web/or/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/or/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-or@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270309
+SUMMARY:ରମଜାନ 1448
+DESCRIPTION:ଏହି ତାରିଖଗୁଡ଼ିକ ଆଗରୁ ଗଣ
+ ନା କରାଯାଇଛି। ଜହ୍ନ ଦେଖାଯିବା 
+ ଓ ଆପଣଙ୍କ ଦେଶର ଘୋଷଣା ଅନୁସାରେ 
+ ରମଜାନର ଆରମ୍ଭ ଓ ଶେଷ ଗୋଟିଏ ଦିନ
+  ଆଗପଛ ହୋଇପାରେ।\nhttps://kacgunapp.github.io/muslim
+ ly-web/or/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/or/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-bayram-or@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:ଈଦ-ଉଲ-ଫିତର
+DESCRIPTION:ଏହି ତାରିଖଗୁଡ଼ିକ ଆଗରୁ ଗଣ
+ ନା କରାଯାଇଛି। ଜହ୍ନ ଦେଖାଯିବା 
+ ଓ ଆପଣଙ୍କ ଦେଶର ଘୋଷଣା ଅନୁସାରେ 
+ ରମଜାନର ଆରମ୍ଭ ଓ ଶେଷ ଗୋଟିଏ ଦିନ
+  ଆଗପଛ ହୋଇପାରେ।\nhttps://kacgunapp.github.io/muslim
+ ly-web/or/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/or/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

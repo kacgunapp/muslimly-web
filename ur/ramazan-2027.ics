@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Muslimly//Ramazan 2027//UR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:رمضان 2027
+BEGIN:VEVENT
+UID:ramazan-1448-baslangic-ur@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:رمضان کا آغاز
+DESCRIPTION:یہ تاریخیں پہلے سے حساب کی گئی ہیں۔
+  رمضان کا آغاز اور اختتام چاند نظر آنے او
+ ر آپ کے ملک کے اعلان کے مطابق ایک دن آگے پ
+ یچھے ہو سکتا ہے۔\nhttps://kacgunapp.github.io/muslimly-web/ur
+ /ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/ur/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-ur@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270309
+SUMMARY:رمضان 1448
+DESCRIPTION:یہ تاریخیں پہلے سے حساب کی گئی ہیں۔
+  رمضان کا آغاز اور اختتام چاند نظر آنے او
+ ر آپ کے ملک کے اعلان کے مطابق ایک دن آگے پ
+ یچھے ہو سکتا ہے۔\nhttps://kacgunapp.github.io/muslimly-web/ur
+ /ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/ur/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-bayram-ur@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:عید الفطر
+DESCRIPTION:یہ تاریخیں پہلے سے حساب کی گئی ہیں۔
+  رمضان کا آغاز اور اختتام چاند نظر آنے او
+ ر آپ کے ملک کے اعلان کے مطابق ایک دن آگے پ
+ یچھے ہو سکتا ہے۔\nhttps://kacgunapp.github.io/muslimly-web/ur
+ /ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/ur/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

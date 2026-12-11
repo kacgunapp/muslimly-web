@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Muslimly//Ramazan 2027//HI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:रमज़ान 2027
+BEGIN:VEVENT
+UID:ramazan-1448-baslangic-hi@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:रमज़ान की शुरुआत
+DESCRIPTION:ये तारीख़ें पहले से गणन
+ ा की गई हैं। चाँद दिखने और आप
+ के देश की घोषणा के अनुसार रम
+ ज़ान की शुरुआत और समाप्ति एक
+  दिन आगे-पीछे हो सकती है।\nhttps://k
+ acgunapp.github.io/muslimly-web/hi/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/hi/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-hi@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270309
+SUMMARY:रमज़ान 1448
+DESCRIPTION:ये तारीख़ें पहले से गणन
+ ा की गई हैं। चाँद दिखने और आप
+ के देश की घोषणा के अनुसार रम
+ ज़ान की शुरुआत और समाप्ति एक
+  दिन आगे-पीछे हो सकती है।\nhttps://k
+ acgunapp.github.io/muslimly-web/hi/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/hi/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-bayram-hi@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:ईद-उल-फ़ित्र
+DESCRIPTION:ये तारीख़ें पहले से गणन
+ ा की गई हैं। चाँद दिखने और आप
+ के देश की घोषणा के अनुसार रम
+ ज़ान की शुरुआत और समाप्ति एक
+  दिन आगे-पीछे हो सकती है।\nhttps://k
+ acgunapp.github.io/muslimly-web/hi/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/hi/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

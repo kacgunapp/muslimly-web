@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Muslimly//Ramazan 2027//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ramazan 2027
+BEGIN:VEVENT
+UID:ramazan-1448-baslangic-tr@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Ramazan başlangıcı
+DESCRIPTION:Bu tarihler önceden hesaplanmıştır. Ramazan'ın başlangıc
+ ı ve bitişi hilalin görülmesine ve bulunduğun ülkedeki ilana göre b
+ ir gün kayabilir.\nhttps://kacgunapp.github.io/muslimly-web/ramazan-2027.
+ html
+URL:https://kacgunapp.github.io/muslimly-web/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-tr@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270309
+SUMMARY:Ramazan 1448
+DESCRIPTION:Bu tarihler önceden hesaplanmıştır. Ramazan'ın başlangıc
+ ı ve bitişi hilalin görülmesine ve bulunduğun ülkedeki ilana göre b
+ ir gün kayabilir.\nhttps://kacgunapp.github.io/muslimly-web/ramazan-2027.
+ html
+URL:https://kacgunapp.github.io/muslimly-web/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-bayram-tr@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Ramazan Bayramı
+DESCRIPTION:Bu tarihler önceden hesaplanmıştır. Ramazan'ın başlangıc
+ ı ve bitişi hilalin görülmesine ve bulunduğun ülkedeki ilana göre b
+ ir gün kayabilir.\nhttps://kacgunapp.github.io/muslimly-web/ramazan-2027.
+ html
+URL:https://kacgunapp.github.io/muslimly-web/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

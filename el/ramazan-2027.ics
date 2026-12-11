@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Muslimly//Ramazan 2027//EL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ραμαζάνι 2027
+BEGIN:VEVENT
+UID:ramazan-1448-baslangic-el@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Αρχή του Ραμαζανιού
+DESCRIPTION:Αυτές οι ημερομηνίες έχουν υπολογ
+ ιστεί εκ των προτέρων. Η αρχή και το τέλο
+ ς του Ραμαζανιού μπορεί να μετατοπιστού
+ ν κατά μία ημέρα\, ανάλογα με την παρατήρ
+ ηση της ημισελήνου και την ανακοίνωση στ
+ η χώρα σου.\nhttps://kacgunapp.github.io/muslimly-web/el/ramazan-2
+ 027.html
+URL:https://kacgunapp.github.io/muslimly-web/el/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-el@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270309
+SUMMARY:Ραμαζάνι 1448
+DESCRIPTION:Αυτές οι ημερομηνίες έχουν υπολογ
+ ιστεί εκ των προτέρων. Η αρχή και το τέλο
+ ς του Ραμαζανιού μπορεί να μετατοπιστού
+ ν κατά μία ημέρα\, ανάλογα με την παρατήρ
+ ηση της ημισελήνου και την ανακοίνωση στ
+ η χώρα σου.\nhttps://kacgunapp.github.io/muslimly-web/el/ramazan-2
+ 027.html
+URL:https://kacgunapp.github.io/muslimly-web/el/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-bayram-el@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Ιντ αλ-Φιτρ
+DESCRIPTION:Αυτές οι ημερομηνίες έχουν υπολογ
+ ιστεί εκ των προτέρων. Η αρχή και το τέλο
+ ς του Ραμαζανιού μπορεί να μετατοπιστού
+ ν κατά μία ημέρα\, ανάλογα με την παρατήρ
+ ηση της ημισελήνου και την ανακοίνωση στ
+ η χώρα σου.\nhttps://kacgunapp.github.io/muslimly-web/el/ramazan-2
+ 027.html
+URL:https://kacgunapp.github.io/muslimly-web/el/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Muslimly//Ramazan 2027//SV
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ramadan 2027
+BEGIN:VEVENT
+UID:ramazan-1448-baslangic-sv@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Ramadans början
+DESCRIPTION:Dessa datum är beräknade i förväg. Ramadans början och slu
+ t kan förskjutas en dag beroende på när nymånen siktas och vad som til
+ lkännages i ditt land.\nhttps://kacgunapp.github.io/muslimly-web/sv/ramaz
+ an-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/sv/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-sv@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270309
+SUMMARY:Ramadan 1448
+DESCRIPTION:Dessa datum är beräknade i förväg. Ramadans början och slu
+ t kan förskjutas en dag beroende på när nymånen siktas och vad som til
+ lkännages i ditt land.\nhttps://kacgunapp.github.io/muslimly-web/sv/ramaz
+ an-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/sv/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-bayram-sv@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Eid al-Fitr
+DESCRIPTION:Dessa datum är beräknade i förväg. Ramadans början och slu
+ t kan förskjutas en dag beroende på när nymånen siktas och vad som til
+ lkännages i ditt land.\nhttps://kacgunapp.github.io/muslimly-web/sv/ramaz
+ an-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/sv/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -96,8 +96,9 @@ function dilSecici(d, sayfa, liste = diller) {
 }
 
 function son(d, sayfa) {
-  const baglar = [["index", d.nav.tanitim], ["destek", d.nav.destek], ["gizlilik", d.nav.gizlilik], ...(EK_AD[d.kod] ? EK.map((s) => [s, EK_AD[d.kod][s]]) : [])].filter(([s]) => s !== sayfa)
-    .map(([s, ad]) => `    <a href="${s === "index" ? "./" : s + ".html"}">${kacis(ad)}</a>`).join("\n");
+  const baglar = [["index", d.nav.tanitim], ["destek", d.nav.destek], ["gizlilik", d.nav.gizlilik], ...(EK_AD[d.kod] ? EK.map((s) => [s, EK_AD[d.kod][s]]) : []),
+    [RAMAZAN_SAYFA, ramazanAd(d.kod)], ...(VAKIT_S && VAKIT_S.klasor[d.kod] ? [[VAKIT_S.klasor[d.kod] + "/", VAKIT_S.hub[d.kod]]] : [])].filter(([s]) => s !== sayfa)
+    .map(([s, ad]) => `    <a href="${s === "index" ? "./" : s.endsWith("/") ? s : s + ".html"}">${kacis(ad)}</a>`).join("\n");
   const not = d.ceviriNotu ? `  <p class="ceviri-notu ic">${kacis(d.ceviriNotu)}</p>\n` : "";
   return `${not}<footer>
   <div class="ic">
@@ -270,6 +271,72 @@ ${ekr(L === "tr" ? "en" : "tr", L === "tr" ? T.dil2 : T.dil)}
 </main>
 ` + son(d, "basin");
 }
+/* ---------- G283 P-19: Ramazan 2027 (48 dil) + iCal ---------- */
+const RAMAZAN_SAYFA = "ramazan-2027";
+const RZ = JSON.parse(ekOku("ramazan.json")), RU = JSON.parse(ekOku("ramazan-uygulama.json")).dil;
+const RAKAM = { ar: "٠١٢٣٤٥٦٧٨٩", fa: "۰۱۲۳۴۵۶۷۸۹", bn: "০১২৩৪৫৬৭৮৯" };            // uygulamayla aynı: ar/fa/bn yerel rakam (G263)
+const yr = (L, x) => (RAKAM[L] ? String(x).replace(/[0-9]/g, (c) => RAKAM[L][c]) : String(x));
+const doldur = (x, o) => x.replace(/\{(\w+)\}/g, (_, k) => (k in o ? o[k] : `{${k}}`));
+const ramazanAd = (L) => `${RU[L].ramazan} ${RU[L].yil}`;
+for (const d of diller) {                                   // boş / eksik anahtar kapısı (çevrilmemiş metin yayımlanmaz)
+  const r = RZ.dil[d.kod], u = RU[d.kod];
+  if (!r || !u) throw new Error(`ramazan: ${d.kod} metni yok`);
+  for (const k of Object.keys(RZ.dil.tr)) if (!r[k] || !String(r[k]).trim()) throw new Error(`ramazan: ${d.kod}.${k} boş`);
+  if (d.kod !== "tr" && ["h1", "giris", "kayma"].some((k) => r[k] === RZ.dil.tr[k])) throw new Error(`ramazan: ${d.kod} Türkçenin kopyası`);
+}
+function ramazan(d) {
+  const L = d.kod, r = RZ.dil[L], u = RU[L], T = (x) => yr(L, x);
+  const bag = (x) => `<a href="${x}">${new URL(x).hostname}</a>`;
+  const kaynak = kacis(T(r.kaynak.replace("{u1}", "\u0001").replace("{u2}", "\u0002"))).replace("\u0001", bag(RZ.kaynak.u1)).replace("\u0002", bag(RZ.kaynak.u2)).replace("{tarih}", kacis(u.kontrol));
+  const satir = (ad, t, g) => `      <tr><th scope="row">${kacis(ad)}</th><td>${kacis(t)} <small>${kacis(g)}</small></td></tr>`;
+  return bas(d, RAMAZAN_SAYFA, `${T(r.h1)} — Muslimly`, doldur(T(r.a), { bas: u.bas, bayram: u.bayram })) + `
+<main class="ic belge ramazan">
+${dilSecici(d, RAMAZAN_SAYFA)}  <h1>${kacis(T(r.h1))}</h1>
+  <p class="giris" style="margin:0">${kacis(doldur(T(r.giris), { bas: u.bas }))}</p>
+  <div class="tablo-kap">
+  <table class="ramazan-tarih">
+    <tbody>
+${satir(u.basAd, u.bas, u.basGun)}
+${satir(T(r.son), u.son, u.sonGun)}
+${satir(u.bayramAd, u.bayram, u.bayramGun)}
+    </tbody>
+  </table>
+  </div>
+  <p class="bayat-uyari">${kacis(T(r.kayma))}</p>
+  <p><a class="rozet" href="${RAMAZAN_SAYFA}.ics" download>${kacis(r.ical)}</a></p>
+  <h2>${kacis(T(r.oz))}</h2>
+  <ul>
+${u.ozellik.map(([ad, ac]) => `    <li><strong>${kacis(ad)}</strong>${ac ? ` — ${kacis(ac)}` : ""}</li>`).join("\n")}
+  </ul>
+  <p><a class="rozet" href="${APPSTORE}">${kacis(d.kahraman.rozet)}</a></p>
+  <p class="tarih">${kaynak}</p>
+  <p class="tarih">${kacis(doldur(T(r.hazir), { tarih: u.kontrol }))}</p>
+</main>
+` + son(d, RAMAZAN_SAYFA);
+}
+/* RFC 5545: CRLF, 75 sekizli katlama (UTF-8 karakter ortasından bölünmez), metin kaçışı */
+function icsKatla(satir) {
+  const b = Buffer.from(satir, "utf8"); if (b.length <= 75) return satir;
+  const parca = []; let cur = "", n = 0, sinir = 75;
+  for (const ch of satir) { const l = Buffer.byteLength(ch); if (n + l > sinir) { parca.push(cur); cur = ""; n = 0; sinir = 74; } cur += ch; n += l; }
+  parca.push(cur); return parca.join("\r\n ");
+}
+const icsMetin = (x) => String(x).replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\n/g, "\\n");
+function ramazanIcs(d) {
+  const L = d.kod, r = RZ.dil[L], u = RU[L], t = RZ.tarih, z = (x) => x.replace(/-/g, "");
+  const ertesi = (x) => { const g = new Date(x + "T00:00:00Z"); g.setUTCDate(g.getUTCDate() + 1); return g.toISOString().slice(0, 10); };
+  const aciklama = `${yr(L, r.kayma)}\n${sayfaUrl(L, RAMAZAN_SAYFA)}`;
+  const olay = (uid, bas, bit, ozet) => ["BEGIN:VEVENT", `UID:${uid}-${L}@kacgunapp.github.io`, `DTSTAMP:${z(t.kontrol)}T000000Z`, `DTSTART;VALUE=DATE:${z(bas)}`, `DTEND;VALUE=DATE:${z(bit)}`,
+    `SUMMARY:${icsMetin(ozet)}`, `DESCRIPTION:${icsMetin(aciklama)}`, `URL:${sayfaUrl(L, RAMAZAN_SAYFA)}`, "TRANSP:TRANSPARENT", "END:VEVENT"];
+  return ["BEGIN:VCALENDAR", "VERSION:2.0", `PRODID:-//Muslimly//Ramazan 2027//${L.toUpperCase()}`, "CALSCALE:GREGORIAN", "METHOD:PUBLISH", `X-WR-CALNAME:${icsMetin(ramazanAd(L))}`,
+    ...olay("ramazan-1448-baslangic", t.bas, ertesi(t.bas), u.basAd),
+    ...olay("ramazan-1448", t.bas, t.bayram, `${u.ramazan} ${u.hicriYil}`),
+    ...olay("ramazan-1448-bayram", t.bayram, ertesi(t.bayram), u.bayramAd),
+    "END:VCALENDAR"].map(icsKatla).join("\r\n") + "\r\n";
+}
+/* G283 P-20: şehir vakit sayfaları vakit-uret.mjs'ten (aylık); burada yalnız sitemap ve altbilgi bağlantısı için listesi okunur */
+const VAKIT_S = fs.existsSync(path.join(__dirname, "ek", "vakit-sayfalar.json")) ? JSON.parse(ekOku("vakit-sayfalar.json")) : null;
+
 const EK_URET = { sss, karsilastirma, basin };
 
 let sayi = 0;
@@ -279,9 +346,12 @@ for (const d of diller) {
   fs.writeFileSync(path.join(dizin, "index.html"), index(d));
   fs.writeFileSync(path.join(dizin, "destek.html"), destek(d));
   fs.writeFileSync(path.join(dizin, "gizlilik.html"), gizlilik(d));
-  sayi += 3;
+  fs.writeFileSync(path.join(dizin, `${RAMAZAN_SAYFA}.html`), ramazan(d));
+  fs.writeFileSync(path.join(dizin, `${RAMAZAN_SAYFA}.ics`), ramazanIcs(d));
+  sayi += 4;
   if (EK_AD[d.kod]) for (const sf of EK) { fs.writeFileSync(path.join(dizin, `${sf}.html`), EK_URET[sf](d)); sayi++; }
 }
 /* sitemap: bütün diller */
-fs.writeFileSync(path.join(KOK, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${diller.flatMap((d) => ["index", "destek", "gizlilik", ...(EK_AD[d.kod] ? EK : [])].map((s) => `  <url><loc>${sayfaUrl(d.kod, s)}</loc></url>`)).join("\n")}\n</urlset>\n`);
-console.log(`→ ${diller.length} dil × 3 sayfa + ${EK.length} ek sayfa × ${Object.keys(EK_AD).length} dil = ${sayi} sayfa, sitemap.xml`);
+fs.writeFileSync(path.join(KOK, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...diller.flatMap((d) => ["index", "destek", "gizlilik", ...(EK_AD[d.kod] ? EK : []), RAMAZAN_SAYFA].map((s) => sayfaUrl(d.kod, s))),
+  ...(VAKIT_S ? [...VAKIT_S.diller.map((k) => `${SITE}${k === "tr" ? "" : k + "/"}${VAKIT_S.klasor[k]}/`), ...VAKIT_S.sehir.map((y) => SITE + y)] : [])].map((u) => `  <url><loc>${u}</loc></url>`).join("\n")}\n</urlset>\n`);
+console.log(`→ ${diller.length} dil × 4 sayfa (+ Ramazan 2027 iCal) + ${EK.length} ek sayfa × ${Object.keys(EK_AD).length} dil = ${sayi} sayfa, sitemap.xml`);

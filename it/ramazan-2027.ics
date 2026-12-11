@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Muslimly//Ramazan 2027//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ramadan 2027
+BEGIN:VEVENT
+UID:ramazan-1448-baslangic-it@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Inizio del Ramadan
+DESCRIPTION:Queste date sono calcolate in anticipo. L'inizio e la fine del 
+ Ramadan possono slittare di un giorno in base all'avvistamento della luna 
+ crescente e all'annuncio nel tuo paese.\nhttps://kacgunapp.github.io/musli
+ mly-web/it/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/it/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-it@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270309
+SUMMARY:Ramadan 1448
+DESCRIPTION:Queste date sono calcolate in anticipo. L'inizio e la fine del 
+ Ramadan possono slittare di un giorno in base all'avvistamento della luna 
+ crescente e all'annuncio nel tuo paese.\nhttps://kacgunapp.github.io/musli
+ mly-web/it/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/it/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-bayram-it@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Eid al-Fitr
+DESCRIPTION:Queste date sono calcolate in anticipo. L'inizio e la fine del 
+ Ramadan possono slittare di un giorno in base all'avvistamento della luna 
+ crescente e all'annuncio nel tuo paese.\nhttps://kacgunapp.github.io/musli
+ mly-web/it/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/it/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

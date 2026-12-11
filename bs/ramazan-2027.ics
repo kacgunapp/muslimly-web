@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Muslimly//Ramazan 2027//BS
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ramazan 2027
+BEGIN:VEVENT
+UID:ramazan-1448-baslangic-bs@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Početak ramazana
+DESCRIPTION:Ovi datumi su unaprijed izračunati. Početak i kraj ramazana m
+ ogu se pomjeriti za jedan dan\, zavisno od viđenja mladog mjeseca i objav
+ e u tvojoj zemlji.\nhttps://kacgunapp.github.io/muslimly-web/bs/ramazan-20
+ 27.html
+URL:https://kacgunapp.github.io/muslimly-web/bs/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-bs@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270309
+SUMMARY:Ramazan 1448
+DESCRIPTION:Ovi datumi su unaprijed izračunati. Početak i kraj ramazana m
+ ogu se pomjeriti za jedan dan\, zavisno od viđenja mladog mjeseca i objav
+ e u tvojoj zemlji.\nhttps://kacgunapp.github.io/muslimly-web/bs/ramazan-20
+ 27.html
+URL:https://kacgunapp.github.io/muslimly-web/bs/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-bayram-bs@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Ramazanski bajram
+DESCRIPTION:Ovi datumi su unaprijed izračunati. Početak i kraj ramazana m
+ ogu se pomjeriti za jedan dan\, zavisno od viđenja mladog mjeseca i objav
+ e u tvojoj zemlji.\nhttps://kacgunapp.github.io/muslimly-web/bs/ramazan-20
+ 27.html
+URL:https://kacgunapp.github.io/muslimly-web/bs/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

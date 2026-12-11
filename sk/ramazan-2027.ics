@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Muslimly//Ramazan 2027//SK
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ramadán 2027
+BEGIN:VEVENT
+UID:ramazan-1448-baslangic-sk@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Začiatok ramadánu
+DESCRIPTION:Tieto dátumy sú vypočítané vopred. Začiatok a koniec rama
+ dánu sa môžu posunúť o jeden deň podľa pozorovania kosáka mesiaca 
+ a oznámenia v tvojej krajine.\nhttps://kacgunapp.github.io/muslimly-web/s
+ k/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/sk/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-sk@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270309
+SUMMARY:Ramadán 1448
+DESCRIPTION:Tieto dátumy sú vypočítané vopred. Začiatok a koniec rama
+ dánu sa môžu posunúť o jeden deň podľa pozorovania kosáka mesiaca 
+ a oznámenia v tvojej krajine.\nhttps://kacgunapp.github.io/muslimly-web/s
+ k/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/sk/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-bayram-sk@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Íd al-fitr
+DESCRIPTION:Tieto dátumy sú vypočítané vopred. Začiatok a koniec rama
+ dánu sa môžu posunúť o jeden deň podľa pozorovania kosáka mesiaca 
+ a oznámenia v tvojej krajine.\nhttps://kacgunapp.github.io/muslimly-web/s
+ k/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/sk/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

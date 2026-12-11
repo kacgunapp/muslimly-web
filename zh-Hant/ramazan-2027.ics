@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Muslimly//Ramazan 2027//ZH-HANT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:萊麥丹月 2027
+BEGIN:VEVENT
+UID:ramazan-1448-baslangic-zh-Hant@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:齋月開始
+DESCRIPTION:這些日期是預先計算的。萊麥丹月的開始與結束
+ 可能因新月觀測及你所在國家的公告而相差一天。\nhttps:
+ //kacgunapp.github.io/muslimly-web/zh-Hant/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/zh-Hant/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-zh-Hant@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270309
+SUMMARY:萊麥丹月 1448
+DESCRIPTION:這些日期是預先計算的。萊麥丹月的開始與結束
+ 可能因新月觀測及你所在國家的公告而相差一天。\nhttps:
+ //kacgunapp.github.io/muslimly-web/zh-Hant/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/zh-Hant/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-bayram-zh-Hant@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:開齋節
+DESCRIPTION:這些日期是預先計算的。萊麥丹月的開始與結束
+ 可能因新月觀測及你所在國家的公告而相差一天。\nhttps:
+ //kacgunapp.github.io/muslimly-web/zh-Hant/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/zh-Hant/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

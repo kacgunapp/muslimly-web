@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Muslimly//Ramazan 2027//GU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:રમઝાન 2027
+BEGIN:VEVENT
+UID:ramazan-1448-baslangic-gu@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:રમઝાનની શરૂઆત
+DESCRIPTION:આ તારીખો અગાઉથી ગણતરી ક
+ રેલી છે. ચાંદ દેખાવા અને તમા
+ રા દેશની જાહેરાત મુજબ રમઝાન
+ ની શરૂઆત અને અંત એક દિવસ આગળ-
+ પાછળ થઈ શકે છે.\nhttps://kacgunapp.github.io/musliml
+ y-web/gu/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/gu/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-gu@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270309
+SUMMARY:રમઝાન 1448
+DESCRIPTION:આ તારીખો અગાઉથી ગણતરી ક
+ રેલી છે. ચાંદ દેખાવા અને તમા
+ રા દેશની જાહેરાત મુજબ રમઝાન
+ ની શરૂઆત અને અંત એક દિવસ આગળ-
+ પાછળ થઈ શકે છે.\nhttps://kacgunapp.github.io/musliml
+ y-web/gu/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/gu/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-bayram-gu@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:ઈદુલ ફિત્ર
+DESCRIPTION:આ તારીખો અગાઉથી ગણતરી ક
+ રેલી છે. ચાંદ દેખાવા અને તમા
+ રા દેશની જાહેરાત મુજબ રમઝાન
+ ની શરૂઆત અને અંત એક દિવસ આગળ-
+ પાછળ થઈ શકે છે.\nhttps://kacgunapp.github.io/musliml
+ y-web/gu/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/gu/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

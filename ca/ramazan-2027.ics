@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Muslimly//Ramazan 2027//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ramadà 2027
+BEGIN:VEVENT
+UID:ramazan-1448-baslangic-ca@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Inici del Ramadà
+DESCRIPTION:Aquestes dates es calculen per endavant. L'inici i el final del
+  Ramadà es poden desplaçar un dia segons l'observació de la lluna creix
+ ent i l'anunci al teu país.\nhttps://kacgunapp.github.io/muslimly-web/ca/
+ ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/ca/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-ca@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270309
+SUMMARY:Ramadà 1448
+DESCRIPTION:Aquestes dates es calculen per endavant. L'inici i el final del
+  Ramadà es poden desplaçar un dia segons l'observació de la lluna creix
+ ent i l'anunci al teu país.\nhttps://kacgunapp.github.io/muslimly-web/ca/
+ ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/ca/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-bayram-ca@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Aid al-Fitr
+DESCRIPTION:Aquestes dates es calculen per endavant. L'inici i el final del
+  Ramadà es poden desplaçar un dia segons l'observació de la lluna creix
+ ent i l'anunci al teu país.\nhttps://kacgunapp.github.io/muslimly-web/ca/
+ ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/ca/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

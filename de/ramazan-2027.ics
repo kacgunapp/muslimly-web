@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Muslimly//Ramazan 2027//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ramadan 2027
+BEGIN:VEVENT
+UID:ramazan-1448-baslangic-de@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Beginn des Ramadan
+DESCRIPTION:Diese Daten sind im Voraus berechnet. Beginn und Ende des Ramad
+ an können sich je nach Sichtung der Mondsichel und Bekanntgabe in deinem 
+ Land um einen Tag verschieben.\nhttps://kacgunapp.github.io/muslimly-web/d
+ e/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/de/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-de@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270309
+SUMMARY:Ramadan 1448
+DESCRIPTION:Diese Daten sind im Voraus berechnet. Beginn und Ende des Ramad
+ an können sich je nach Sichtung der Mondsichel und Bekanntgabe in deinem 
+ Land um einen Tag verschieben.\nhttps://kacgunapp.github.io/muslimly-web/d
+ e/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/de/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-bayram-de@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Fest des Fastenbrechens
+DESCRIPTION:Diese Daten sind im Voraus berechnet. Beginn und Ende des Ramad
+ an können sich je nach Sichtung der Mondsichel und Bekanntgabe in deinem 
+ Land um einen Tag verschieben.\nhttps://kacgunapp.github.io/muslimly-web/d
+ e/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/de/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

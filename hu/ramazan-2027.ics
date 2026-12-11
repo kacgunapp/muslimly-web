@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Muslimly//Ramazan 2027//HU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ramadán 2027
+BEGIN:VEVENT
+UID:ramazan-1448-baslangic-hu@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:A ramadán kezdete
+DESCRIPTION:Ezeket a dátumokat előre számították ki. A ramadán kezdet
+ e és vége egy nappal eltolódhat attól függően\, mikor látják meg a
+  holdsarlót\, és mit jelentenek be az országodban.\nhttps://kacgunapp.g
+ ithub.io/muslimly-web/hu/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/hu/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-hu@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270309
+SUMMARY:Ramadán 1448
+DESCRIPTION:Ezeket a dátumokat előre számították ki. A ramadán kezdet
+ e és vége egy nappal eltolódhat attól függően\, mikor látják meg a
+  holdsarlót\, és mit jelentenek be az országodban.\nhttps://kacgunapp.g
+ ithub.io/muslimly-web/hu/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/hu/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-bayram-hu@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Íd al-Fitr
+DESCRIPTION:Ezeket a dátumokat előre számították ki. A ramadán kezdet
+ e és vége egy nappal eltolódhat attól függően\, mikor látják meg a
+  holdsarlót\, és mit jelentenek be az országodban.\nhttps://kacgunapp.g
+ ithub.io/muslimly-web/hu/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/hu/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

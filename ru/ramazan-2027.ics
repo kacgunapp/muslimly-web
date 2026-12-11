@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Muslimly//Ramazan 2027//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Рамадан 2027
+BEGIN:VEVENT
+UID:ramazan-1448-baslangic-ru@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Начало Рамадана
+DESCRIPTION:Эти даты рассчитаны заранее. Начал
+ о и конец Рамадана могут сдвинуться на о
+ дин день в зависимости от наблюдения мол
+ одого месяца и объявления в вашей стране
+ .\nhttps://kacgunapp.github.io/muslimly-web/ru/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/ru/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-ru@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270309
+SUMMARY:Рамадан 1448
+DESCRIPTION:Эти даты рассчитаны заранее. Начал
+ о и конец Рамадана могут сдвинуться на о
+ дин день в зависимости от наблюдения мол
+ одого месяца и объявления в вашей стране
+ .\nhttps://kacgunapp.github.io/muslimly-web/ru/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/ru/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-bayram-ru@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Ураза-байрам
+DESCRIPTION:Эти даты рассчитаны заранее. Начал
+ о и конец Рамадана могут сдвинуться на о
+ дин день в зависимости от наблюдения мол
+ одого месяца и объявления в вашей стране
+ .\nhttps://kacgunapp.github.io/muslimly-web/ru/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/ru/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

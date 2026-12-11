@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Muslimly//Ramazan 2027//NB
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ramadan 2027
+BEGIN:VEVENT
+UID:ramazan-1448-baslangic-nb@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Ramadan begynner
+DESCRIPTION:Disse datoene er beregnet på forhånd. Starten og slutten på 
+ ramadan kan forskyves én dag avhengig av når månesigden blir sett\, og 
+ av kunngjøringen i landet ditt.\nhttps://kacgunapp.github.io/muslimly-web
+ /nb/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/nb/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-nb@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270309
+SUMMARY:Ramadan 1448
+DESCRIPTION:Disse datoene er beregnet på forhånd. Starten og slutten på 
+ ramadan kan forskyves én dag avhengig av når månesigden blir sett\, og 
+ av kunngjøringen i landet ditt.\nhttps://kacgunapp.github.io/muslimly-web
+ /nb/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/nb/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-bayram-nb@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Eid al-Fitr
+DESCRIPTION:Disse datoene er beregnet på forhånd. Starten og slutten på 
+ ramadan kan forskyves én dag avhengig av når månesigden blir sett\, og 
+ av kunngjøringen i landet ditt.\nhttps://kacgunapp.github.io/muslimly-web
+ /nb/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/nb/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

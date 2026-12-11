@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Muslimly//Ramazan 2027//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ramadan 2027
+BEGIN:VEVENT
+UID:ramazan-1448-baslangic-fi@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Ramadanin alku
+DESCRIPTION:Nämä päivämäärät on laskettu etukäteen. Ramadanin alku 
+ ja loppu voivat siirtyä päivällä sen mukaan\, milloin kuunsirppi nähd
+ ään ja mitä maassasi ilmoitetaan.\nhttps://kacgunapp.github.io/muslimly
+ -web/fi/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/fi/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-fi@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270309
+SUMMARY:Ramadan 1448
+DESCRIPTION:Nämä päivämäärät on laskettu etukäteen. Ramadanin alku 
+ ja loppu voivat siirtyä päivällä sen mukaan\, milloin kuunsirppi nähd
+ ään ja mitä maassasi ilmoitetaan.\nhttps://kacgunapp.github.io/muslimly
+ -web/fi/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/fi/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-bayram-fi@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Eid al-Fitr
+DESCRIPTION:Nämä päivämäärät on laskettu etukäteen. Ramadanin alku 
+ ja loppu voivat siirtyä päivällä sen mukaan\, milloin kuunsirppi nähd
+ ään ja mitä maassasi ilmoitetaan.\nhttps://kacgunapp.github.io/muslimly
+ -web/fi/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/fi/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,1542 @@
+{
+ "_not": "motor/ramazan-cek.mjs çıktısı — elle düzenleme. nur 769fbae4",
+ "nur": "769fbae4",
+ "dil": {
+  "tr": {
+   "ramazan": "Ramazan",
+   "basAd": "Ramazan başlangıcı",
+   "bayramAd": "Ramazan Bayramı",
+   "bas": "8 Şubat 2027",
+   "basGun": "Pazartesi",
+   "son": "8 Mart 2027",
+   "sonGun": "Pazartesi",
+   "bayram": "9 Mart 2027",
+   "bayramGun": "Salı",
+   "kontrol": "11 Aralık 2026",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "Aylık imsakiye",
+     "Bir aylık bütün vakitler tek tabloda"
+    ],
+    [
+     "Sahur",
+     "İmsaktan 45 dakika önce"
+    ],
+    [
+     "İftar",
+     "Ramazan'da akşam vaktinden 10 dakika önce"
+    ],
+    [
+     "Sahur ve iftar alarmı sesi",
+     ""
+    ]
+   ]
+  },
+  "en": {
+   "ramazan": "Ramadan",
+   "basAd": "Start of Ramadan",
+   "bayramAd": "Eid al-Fitr",
+   "bas": "8 February 2027",
+   "basGun": "Monday",
+   "son": "8 March 2027",
+   "sonGun": "Monday",
+   "bayram": "9 March 2027",
+   "bayramGun": "Tuesday",
+   "kontrol": "11 December 2026",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "Monthly timetable",
+     "A whole month of prayer times in one table"
+    ],
+    [
+     "Suhoor",
+     "45 minutes before Fajr"
+    ],
+    [
+     "Iftar",
+     "In Ramadan, 10 minutes before Maghrib"
+    ],
+    [
+     "Suhoor and iftar alarm sound",
+     ""
+    ]
+   ]
+  },
+  "ar": {
+   "ramazan": "رمضان",
+   "basAd": "بداية رمضان",
+   "bayramAd": "عيد الفطر",
+   "bas": "٨ فبراير ٢٠٢٧",
+   "basGun": "الاثنين",
+   "son": "٨ مارس ٢٠٢٧",
+   "sonGun": "الاثنين",
+   "bayram": "٩ مارس ٢٠٢٧",
+   "bayramGun": "الثلاثاء",
+   "kontrol": "١١ ديسمبر ٢٠٢٦",
+   "yil": "٢٠٢٧",
+   "hicriYil": "١٤٤٨",
+   "ozellik": [
+    [
+     "إمساكية الشهر",
+     "كل مواقيت الشهر في جدول واحد"
+    ],
+    [
+     "السحور",
+     "قبل الفجر بـ٤٥ دقيقة"
+    ],
+    [
+     "الإفطار",
+     "في رمضان، قبل المغرب بـ١٠ دقائق"
+    ],
+    [
+     "صوت منبّه السحور والإفطار",
+     ""
+    ]
+   ]
+  },
+  "de": {
+   "ramazan": "Ramadan",
+   "basAd": "Beginn des Ramadan",
+   "bayramAd": "Fest des Fastenbrechens",
+   "bas": "8. Februar 2027",
+   "basGun": "Montag",
+   "son": "8. März 2027",
+   "sonGun": "Montag",
+   "bayram": "9. März 2027",
+   "bayramGun": "Dienstag",
+   "kontrol": "11. Dezember 2026",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "Monatlicher Gebetskalender",
+     "Alle Gebetszeiten eines Monats in einer Tabelle"
+    ],
+    [
+     "Sahur",
+     "45 Minuten vor Fadschr"
+    ],
+    [
+     "Iftar",
+     "Im Ramadan 10 Minuten vor Maghrib"
+    ],
+    [
+     "Alarmton für Sahur und Iftar",
+     ""
+    ]
+   ]
+  },
+  "fr": {
+   "ramazan": "Ramadan",
+   "basAd": "Début du Ramadan",
+   "bayramAd": "Aïd al-Fitr",
+   "bas": "8 février 2027",
+   "basGun": "lundi",
+   "son": "8 mars 2027",
+   "sonGun": "lundi",
+   "bayram": "9 mars 2027",
+   "bayramGun": "mardi",
+   "kontrol": "11 décembre 2026",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "Calendrier mensuel des prières",
+     "Toutes les heures du mois dans un seul tableau"
+    ],
+    [
+     "Suhoor",
+     "45 minutes avant le Fajr"
+    ],
+    [
+     "Iftar",
+     "Pendant le Ramadan, 10 minutes avant le Maghrib"
+    ],
+    [
+     "Son de l'alarme du suhoor et de l'iftar",
+     ""
+    ]
+   ]
+  },
+  "id": {
+   "ramazan": "Ramadan",
+   "basAd": "Awal Ramadan",
+   "bayramAd": "Idulfitri",
+   "bas": "8 Februari 2027",
+   "basGun": "Senin",
+   "son": "8 Maret 2027",
+   "sonGun": "Senin",
+   "bayram": "9 Maret 2027",
+   "bayramGun": "Selasa",
+   "kontrol": "11 Desember 2026",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "Jadwal salat bulanan",
+     "Semua waktu salat sebulan dalam satu tabel"
+    ],
+    [
+     "Sahur",
+     "45 menit sebelum Subuh"
+    ],
+    [
+     "Berbuka",
+     "Saat Ramadan, 10 menit sebelum Magrib"
+    ],
+    [
+     "Suara alarm sahur dan berbuka",
+     ""
+    ]
+   ]
+  },
+  "ms": {
+   "ramazan": "Ramadan",
+   "basAd": "Awal Ramadan",
+   "bayramAd": "Hari Raya Aidilfitri",
+   "bas": "8 Februari 2027",
+   "basGun": "Isnin",
+   "son": "8 Mac 2027",
+   "sonGun": "Isnin",
+   "bayram": "9 Mac 2027",
+   "bayramGun": "Selasa",
+   "kontrol": "11 Disember 2026",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "Jadual solat bulanan",
+     "Semua waktu sebulan dalam satu jadual"
+    ],
+    [
+     "Sahur",
+     "45 minit sebelum Subuh"
+    ],
+    [
+     "Berbuka puasa",
+     "Pada bulan Ramadan, 10 minit sebelum waktu Maghrib"
+    ],
+    [
+     "Bunyi penggera sahur dan berbuka",
+     ""
+    ]
+   ]
+  },
+  "ur": {
+   "ramazan": "رمضان",
+   "basAd": "رمضان کا آغاز",
+   "bayramAd": "عید الفطر",
+   "bas": "8 فروری، 2027",
+   "basGun": "پیر",
+   "son": "8 مارچ، 2027",
+   "sonGun": "پیر",
+   "bayram": "9 مارچ، 2027",
+   "bayramGun": "منگل",
+   "kontrol": "11 دسمبر، 2026",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "ماہانہ اوقاتِ نماز",
+     "پورے مہینے کے سارے اوقات ایک جدول میں"
+    ],
+    [
+     "سحری",
+     "فجر سے 45 منٹ پہلے"
+    ],
+    [
+     "افطار",
+     "رمضان میں مغرب سے 10 منٹ پہلے"
+    ],
+    [
+     "سحری اور افطار کے الارم کی آواز",
+     ""
+    ]
+   ]
+  },
+  "fa": {
+   "ramazan": "رمضان",
+   "basAd": "آغاز رمضان",
+   "bayramAd": "عید فطر",
+   "bas": "۸ فوریهٔ ۲۰۲۷",
+   "basGun": "دوشنبه",
+   "son": "۸ مارس ۲۰۲۷",
+   "sonGun": "دوشنبه",
+   "bayram": "۹ مارس ۲۰۲۷",
+   "bayramGun": "سه‌شنبه",
+   "kontrol": "۱۱ دسامبر ۲۰۲۶",
+   "yil": "۲۰۲۷",
+   "hicriYil": "۱۴۴۸",
+   "ozellik": [
+    [
+     "اوقات شرعی ماهانه",
+     "همهٔ اوقات یک ماه در یک جدول"
+    ],
+    [
+     "سحری",
+     "۴۵ دقیقه قبل از اذان صبح"
+    ],
+    [
+     "افطار",
+     "در ماه رمضان، ۱۰ دقیقه پیش از وقت مغرب"
+    ],
+    [
+     "صدای هشدار سحر و افطار",
+     ""
+    ]
+   ]
+  },
+  "ru": {
+   "ramazan": "Рамадан",
+   "basAd": "Начало Рамадана",
+   "bayramAd": "Ураза-байрам",
+   "bas": "8 февраля 2027 г.",
+   "basGun": "понедельник",
+   "son": "8 марта 2027 г.",
+   "sonGun": "понедельник",
+   "bayram": "9 марта 2027 г.",
+   "bayramGun": "вторник",
+   "kontrol": "11 декабря 2026 г.",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "Расписание на месяц",
+     "Все времена намазов за месяц в одной таблице"
+    ],
+    [
+     "Сухур",
+     "За 45 минут до фаджра"
+    ],
+    [
+     "Ифтар",
+     "В Рамадан за 10 минут до магриба"
+    ],
+    [
+     "Звук будильника на сухур и ифтар",
+     ""
+    ]
+   ]
+  },
+  "bs": {
+   "ramazan": "Ramazan",
+   "basAd": "Početak ramazana",
+   "bayramAd": "Ramazanski bajram",
+   "bas": "8. februar 2027.",
+   "basGun": "ponedjeljak",
+   "son": "8. mart 2027.",
+   "sonGun": "ponedjeljak",
+   "bayram": "9. mart 2027.",
+   "bayramGun": "utorak",
+   "kontrol": "11. decembar 2026.",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "Mjesečna vaktija",
+     "Svi vaktovi za cijeli mjesec u jednoj tabeli"
+    ],
+    [
+     "Sehur",
+     "45 minuta prije zore"
+    ],
+    [
+     "Iftar",
+     "U ramazanu 10 minuta prije akšama"
+    ],
+    [
+     "Zvuk alarma za sehur i iftar",
+     ""
+    ]
+   ]
+  },
+  "az": {
+   "ramazan": "Ramazan",
+   "basAd": "Ramazanın başlanğıcı",
+   "bayramAd": "Ramazan bayramı",
+   "bas": "8 fevral 2027",
+   "basGun": "bazar ertəsi",
+   "son": "8 mart 2027",
+   "sonGun": "bazar ertəsi",
+   "bayram": "9 mart 2027",
+   "bayramGun": "çərşənbə axşamı",
+   "kontrol": "11 dekabr 2026",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "Aylıq namaz cədvəli",
+     "Bir aylıq bütün vaxtlar bir cədvəldə"
+    ],
+    [
+     "Səhur",
+     "İmsakdan 45 dəqiqə əvvəl"
+    ],
+    [
+     "İftar",
+     "Ramazanda məğrib vaxtından 10 dəqiqə əvvəl"
+    ],
+    [
+     "Səhur və iftar siqnalının səsi",
+     ""
+    ]
+   ]
+  },
+  "es": {
+   "ramazan": "Ramadán",
+   "basAd": "Inicio de Ramadán",
+   "bayramAd": "Eid al-Fitr",
+   "bas": "8 de febrero de 2027",
+   "basGun": "lunes",
+   "son": "8 de marzo de 2027",
+   "sonGun": "lunes",
+   "bayram": "9 de marzo de 2027",
+   "bayramGun": "martes",
+   "kontrol": "11 de diciembre de 2026",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "Horario mensual",
+     "Todos los horarios de un mes en una tabla"
+    ],
+    [
+     "Suhur",
+     "45 minutos antes del Fajr"
+    ],
+    [
+     "Iftar",
+     "En Ramadán, 10 minutos antes del Maghrib"
+    ],
+    [
+     "Sonido de la alarma de suhur e iftar",
+     ""
+    ]
+   ]
+  },
+  "it": {
+   "ramazan": "Ramadan",
+   "basAd": "Inizio del Ramadan",
+   "bayramAd": "Eid al-Fitr",
+   "bas": "8 febbraio 2027",
+   "basGun": "lunedì",
+   "son": "8 marzo 2027",
+   "sonGun": "lunedì",
+   "bayram": "9 marzo 2027",
+   "bayramGun": "martedì",
+   "kontrol": "11 dicembre 2026",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "Calendario mensile",
+     "Tutti gli orari del mese in un'unica tabella"
+    ],
+    [
+     "Suhur",
+     "45 minuti prima del Fajr"
+    ],
+    [
+     "Iftar",
+     "Durante il Ramadan, 10 minuti prima del Maghrib"
+    ],
+    [
+     "Suono della sveglia per suhur e iftar",
+     ""
+    ]
+   ]
+  },
+  "pt-BR": {
+   "ramazan": "Ramadã",
+   "basAd": "Início do Ramadã",
+   "bayramAd": "Eid al-Fitr",
+   "bas": "8 de fevereiro de 2027",
+   "basGun": "segunda-feira",
+   "son": "8 de março de 2027",
+   "sonGun": "segunda-feira",
+   "bayram": "9 de março de 2027",
+   "bayramGun": "terça-feira",
+   "kontrol": "11 de dezembro de 2026",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "Calendário mensal",
+     "Um mês inteiro de horários numa só tabela"
+    ],
+    [
+     "Suhur",
+     "45 minutos antes do Fajr"
+    ],
+    [
+     "Iftar",
+     "No Ramadã, 10 minutos antes do Maghrib"
+    ],
+    [
+     "Som do alarme do suhur e do iftar",
+     ""
+    ]
+   ]
+  },
+  "pt-PT": {
+   "ramazan": "Ramadão",
+   "basAd": "Início do Ramadão",
+   "bayramAd": "Eid al-Fitr",
+   "bas": "8 de fevereiro de 2027",
+   "basGun": "segunda-feira",
+   "son": "8 de março de 2027",
+   "sonGun": "segunda-feira",
+   "bayram": "9 de março de 2027",
+   "bayramGun": "terça-feira",
+   "kontrol": "11 de dezembro de 2026",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "Calendário mensal",
+     "Um mês inteiro de horários numa só tabela"
+    ],
+    [
+     "Suhur",
+     "45 minutos antes do Fajr"
+    ],
+    [
+     "Iftar",
+     "No Ramadão, 10 minutos antes do Maghrib"
+    ],
+    [
+     "Som do alarme do suhur e do iftar",
+     ""
+    ]
+   ]
+  },
+  "nl": {
+   "ramazan": "Ramadan",
+   "basAd": "Begin van de ramadan",
+   "bayramAd": "Suikerfeest",
+   "bas": "8 februari 2027",
+   "basGun": "maandag",
+   "son": "8 maart 2027",
+   "sonGun": "maandag",
+   "bayram": "9 maart 2027",
+   "bayramGun": "dinsdag",
+   "kontrol": "11 december 2026",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "Maandrooster",
+     "Alle gebedstijden van een maand in één tabel"
+    ],
+    [
+     "Suhoor",
+     "45 minuten voor Fajr"
+    ],
+    [
+     "Iftar",
+     "Tijdens de ramadan, 10 minuten voor Maghrib"
+    ],
+    [
+     "Alarmgeluid voor suhoor en iftar",
+     ""
+    ]
+   ]
+  },
+  "ca": {
+   "ramazan": "Ramadà",
+   "basAd": "Inici del Ramadà",
+   "bayramAd": "Aid al-Fitr",
+   "bas": "8 de febrer del 2027",
+   "basGun": "dilluns",
+   "son": "8 de març del 2027",
+   "sonGun": "dilluns",
+   "bayram": "9 de març del 2027",
+   "bayramGun": "dimarts",
+   "kontrol": "11 de desembre del 2026",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "Horari mensual",
+     "Tots els horaris d'un mes en una sola taula"
+    ],
+    [
+     "Suhur",
+     "45 minuts abans del Fajr"
+    ],
+    [
+     "Iftar",
+     "Durant el Ramadà, 10 minuts abans del Maghrib"
+    ],
+    [
+     "So de l'alarma del suhur i de l'iftar",
+     ""
+    ]
+   ]
+  },
+  "ro": {
+   "ramazan": "Ramadan",
+   "basAd": "Începutul Ramadanului",
+   "bayramAd": "Ramazan Bayram (Eid al-Fitr)",
+   "bas": "8 februarie 2027",
+   "basGun": "luni",
+   "son": "8 martie 2027",
+   "sonGun": "luni",
+   "bayram": "9 martie 2027",
+   "bayramGun": "marți",
+   "kontrol": "11 decembrie 2026",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "Orarul lunar",
+     "Toate orele rugăciunilor dintr-o lună într-un singur tabel"
+    ],
+    [
+     "Suhur",
+     "Cu 45 de minute înainte de Fajr"
+    ],
+    [
+     "Iftar",
+     "În Ramadan, cu 10 minute înainte de Maghrib"
+    ],
+    [
+     "Sunetul alarmei de suhur și iftar",
+     ""
+    ]
+   ]
+  },
+  "da": {
+   "ramazan": "Ramadan",
+   "basAd": "Ramadanens begyndelse",
+   "bayramAd": "Eid al-Fitr",
+   "bas": "8. februar 2027",
+   "basGun": "mandag",
+   "son": "8. marts 2027",
+   "sonGun": "mandag",
+   "bayram": "9. marts 2027",
+   "bayramGun": "tirsdag",
+   "kontrol": "11. december 2026",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "Månedlig bønnetabel",
+     "En hel måneds bønnetider i én tabel"
+    ],
+    [
+     "Suhur",
+     "45 minutter før Fajr"
+    ],
+    [
+     "Iftar",
+     "I ramadanen, 10 minutter før Maghrib"
+    ],
+    [
+     "Alarmlyd til suhur og iftar",
+     ""
+    ]
+   ]
+  },
+  "sv": {
+   "ramazan": "Ramadan",
+   "basAd": "Ramadans början",
+   "bayramAd": "Eid al-Fitr",
+   "bas": "8 februari 2027",
+   "basGun": "måndag",
+   "son": "8 mars 2027",
+   "sonGun": "måndag",
+   "bayram": "9 mars 2027",
+   "bayramGun": "tisdag",
+   "kontrol": "11 december 2026",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "Månadsschema",
+     "En hel månads bönetider i en tabell"
+    ],
+    [
+     "Suhur",
+     "45 minuter före fajr"
+    ],
+    [
+     "Iftar",
+     "Under ramadan, 10 minuter före maghrib"
+    ],
+    [
+     "Ljud för suhur- och iftarlarm",
+     ""
+    ]
+   ]
+  },
+  "nb": {
+   "ramazan": "Ramadan",
+   "basAd": "Ramadan begynner",
+   "bayramAd": "Eid al-Fitr",
+   "bas": "8. februar 2027",
+   "basGun": "mandag",
+   "son": "8. mars 2027",
+   "sonGun": "mandag",
+   "bayram": "9. mars 2027",
+   "bayramGun": "tirsdag",
+   "kontrol": "11. desember 2026",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "Månedlig bønnetabell",
+     "En hel måneds bønnetider i én tabell"
+    ],
+    [
+     "Suhur",
+     "45 minutter før fajr"
+    ],
+    [
+     "Iftar",
+     "I ramadan, 10 minutter før maghrib"
+    ],
+    [
+     "Alarmlyd for suhur og iftar",
+     ""
+    ]
+   ]
+  },
+  "fi": {
+   "ramazan": "Ramadan",
+   "basAd": "Ramadanin alku",
+   "bayramAd": "Eid al-Fitr",
+   "bas": "8. helmikuuta 2027",
+   "basGun": "maanantai",
+   "son": "8. maaliskuuta 2027",
+   "sonGun": "maanantai",
+   "bayram": "9. maaliskuuta 2027",
+   "bayramGun": "tiistai",
+   "kontrol": "11. joulukuuta 2026",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "Kuukauden aikataulu",
+     "Kuukauden kaikki rukousajat yhdessä taulukossa"
+    ],
+    [
+     "Suhur",
+     "45 minuuttia ennen Fajria"
+    ],
+    [
+     "Iftar",
+     "Ramadanina 10 minuuttia ennen Maghribia"
+    ],
+    [
+     "Suhur- ja iftar-hälytyksen ääni",
+     ""
+    ]
+   ]
+  },
+  "pl": {
+   "ramazan": "Ramadan",
+   "basAd": "Początek Ramadanu",
+   "bayramAd": "Id al-Fitr",
+   "bas": "8 lutego 2027",
+   "basGun": "poniedziałek",
+   "son": "8 marca 2027",
+   "sonGun": "poniedziałek",
+   "bayram": "9 marca 2027",
+   "bayramGun": "wtorek",
+   "kontrol": "11 grudnia 2026",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "Miesięczny grafik modlitw",
+     "Wszystkie pory modlitw z całego miesiąca w jednej tabeli"
+    ],
+    [
+     "Suhur",
+     "45 minut przed fadżr"
+    ],
+    [
+     "Iftar",
+     "W ramadanie, 10 minut przed maghrib"
+    ],
+    [
+     "Dźwięk alarmu suhuru i iftaru",
+     ""
+    ]
+   ]
+  },
+  "cs": {
+   "ramazan": "Ramadán",
+   "basAd": "Začátek ramadánu",
+   "bayramAd": "Íd al-fitr",
+   "bas": "8. února 2027",
+   "basGun": "pondělí",
+   "son": "8. března 2027",
+   "sonGun": "pondělí",
+   "bayram": "9. března 2027",
+   "bayramGun": "úterý",
+   "kontrol": "11. prosince 2026",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "Měsíční rozpis",
+     "Všechny časy modliteb za měsíc v jedné tabulce"
+    ],
+    [
+     "Suhúr",
+     "45 minut před fadžrem"
+    ],
+    [
+     "Iftár",
+     "V ramadánu 10 minut před maghribem"
+    ],
+    [
+     "Zvuk budíku pro suhúr a iftár",
+     ""
+    ]
+   ]
+  },
+  "sk": {
+   "ramazan": "Ramadán",
+   "basAd": "Začiatok ramadánu",
+   "bayramAd": "Íd al-fitr",
+   "bas": "8. februára 2027",
+   "basGun": "pondelok",
+   "son": "8. marca 2027",
+   "sonGun": "pondelok",
+   "bayram": "9. marca 2027",
+   "bayramGun": "utorok",
+   "kontrol": "11. decembra 2026",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "Mesačný rozpis",
+     "Všetky časy modlitieb za mesiac v jednej tabuľke"
+    ],
+    [
+     "Suhúr",
+     "45 minút pred Fadžrom"
+    ],
+    [
+     "Iftar",
+     "Počas ramadánu 10 minút pred Magribom"
+    ],
+    [
+     "Zvuk budíka na suhúr a iftar",
+     ""
+    ]
+   ]
+  },
+  "sl": {
+   "ramazan": "Ramazan",
+   "basAd": "Začetek ramazana",
+   "bayramAd": "Ramazanski bajram",
+   "bas": "8. februar 2027",
+   "basGun": "ponedeljek",
+   "son": "8. marec 2027",
+   "sonGun": "ponedeljek",
+   "bayram": "9. marec 2027",
+   "bayramGun": "torek",
+   "kontrol": "11. december 2026",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "Mesečna vaktija",
+     "Vsi časi namaza za cel mesec v eni tabeli"
+    ],
+    [
+     "Sehur",
+     "45 minut pred zoro"
+    ],
+    [
+     "Iftar",
+     "V ramazanu, 10 minut pred akšamom"
+    ],
+    [
+     "Zvok alarma za sehur in iftar",
+     ""
+    ]
+   ]
+  },
+  "hr": {
+   "ramazan": "Ramazan",
+   "basAd": "Početak ramazana",
+   "bayramAd": "Ramazanski bajram",
+   "bas": "8. veljače 2027.",
+   "basGun": "ponedjeljak",
+   "son": "8. ožujka 2027.",
+   "sonGun": "ponedjeljak",
+   "bayram": "9. ožujka 2027.",
+   "bayramGun": "utorak",
+   "kontrol": "11. prosinca 2026.",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "Mjesečna vaktija",
+     "Sva vremena namaza za cijeli mjesec u jednoj tablici"
+    ],
+    [
+     "Sehur",
+     "45 minuta prije zore"
+    ],
+    [
+     "Iftar",
+     "U ramazanu, 10 minuta prije akšama"
+    ],
+    [
+     "Zvuk alarma za sehur i iftar",
+     ""
+    ]
+   ]
+  },
+  "hu": {
+   "ramazan": "Ramadán",
+   "basAd": "A ramadán kezdete",
+   "bayramAd": "Íd al-Fitr",
+   "bas": "2027. február 8.",
+   "basGun": "hétfő",
+   "son": "2027. március 8.",
+   "sonGun": "hétfő",
+   "bayram": "2027. március 9.",
+   "bayramGun": "kedd",
+   "kontrol": "2026. december 11.",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "Havi imarend",
+     "Egy teljes hónap imaidői egy táblázatban"
+    ],
+    [
+     "Szahúr",
+     "45 perccel a Fadzsr előtt"
+    ],
+    [
+     "Iftár",
+     "Ramadánban, 10 perccel a Magrib előtt"
+    ],
+    [
+     "Szahúr és iftár: riasztás hangja",
+     ""
+    ]
+   ]
+  },
+  "el": {
+   "ramazan": "Ραμαζάνι",
+   "basAd": "Αρχή του Ραμαζανιού",
+   "bayramAd": "Ιντ αλ-Φιτρ",
+   "bas": "8 Φεβρουαρίου 2027",
+   "basGun": "Δευτέρα",
+   "son": "8 Μαρτίου 2027",
+   "sonGun": "Δευτέρα",
+   "bayram": "9 Μαρτίου 2027",
+   "bayramGun": "Τρίτη",
+   "kontrol": "11 Δεκεμβρίου 2026",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "Μηνιαίο ωρολόγιο",
+     "Όλες οι ώρες προσευχής ενός μήνα σε έναν πίνακα"
+    ],
+    [
+     "Σουχούρ",
+     "45 λεπτά πριν από το Φατζρ"
+    ],
+    [
+     "Ιφτάρ",
+     "Το Ραμαζάνι, 10 λεπτά πριν από το Μαγκρίμπ"
+    ],
+    [
+     "Ήχος ξυπνητηριού για σουχούρ και ιφτάρ",
+     ""
+    ]
+   ]
+  },
+  "uk": {
+   "ramazan": "Рамадан",
+   "basAd": "Початок Рамадану",
+   "bayramAd": "Ураза-байрам",
+   "bas": "8 лютого 2027 р.",
+   "basGun": "понеділок",
+   "son": "8 березня 2027 р.",
+   "sonGun": "понеділок",
+   "bayram": "9 березня 2027 р.",
+   "bayramGun": "вівторок",
+   "kontrol": "11 грудня 2026 р.",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "Розклад на місяць",
+     "Увесь час намазів за місяць в одній таблиці"
+    ],
+    [
+     "Сухур",
+     "За 45 хвилин до фаджру"
+    ],
+    [
+     "Іфтар",
+     "У Рамадан за 10 хвилин до магрибу"
+    ],
+    [
+     "Звук будильника на сухур та іфтар",
+     ""
+    ]
+   ]
+  },
+  "he": {
+   "ramazan": "רמדאן",
+   "basAd": "תחילת הרמדאן",
+   "bayramAd": "עיד אל-פיטר",
+   "bas": "8 בפברואר 2027",
+   "basGun": "יום שני",
+   "son": "8 במרץ 2027",
+   "sonGun": "יום שני",
+   "bayram": "9 במרץ 2027",
+   "bayramGun": "יום שלישי",
+   "kontrol": "11 בדצמבר 2026",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "לוח זמנים חודשי",
+     "כל זמני התפילה של חודש שלם בטבלה אחת"
+    ],
+    [
+     "סחור",
+     "45 דקות לפני פג'ר"
+    ],
+    [
+     "אפטאר",
+     "ברמדאן, 10 דקות לפני מגרב"
+    ],
+    [
+     "צליל ההתראה לסחור ולאפטאר",
+     ""
+    ]
+   ]
+  },
+  "vi": {
+   "ramazan": "Ramadan",
+   "basAd": "Bắt đầu Ramadan",
+   "bayramAd": "Eid al-Fitr",
+   "bas": "8 tháng 2, 2027",
+   "basGun": "Thứ Hai",
+   "son": "8 tháng 3, 2027",
+   "sonGun": "Thứ Hai",
+   "bayram": "9 tháng 3, 2027",
+   "bayramGun": "Thứ Ba",
+   "kontrol": "11 tháng 12, 2026",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "Lịch giờ Salah hằng tháng",
+     "Toàn bộ giờ Salah của một tháng trong một bảng"
+    ],
+    [
+     "Suhur",
+     "45 phút trước Fajr"
+    ],
+    [
+     "Iftar",
+     "Trong Ramadan, 10 phút trước Maghrib"
+    ],
+    [
+     "Âm báo Suhur và Iftar",
+     ""
+    ]
+   ]
+  },
+  "th": {
+   "ramazan": "เราะมะฎอน",
+   "basAd": "เริ่มเดือนเราะมะฎอน",
+   "bayramAd": "อีดิลฟิฏริ",
+   "bas": "8 กุมภาพันธ์ 2027",
+   "basGun": "วันจันทร์",
+   "son": "8 มีนาคม 2027",
+   "sonGun": "วันจันทร์",
+   "bayram": "9 มีนาคม 2027",
+   "bayramGun": "วันอังคาร",
+   "kontrol": "11 ธันวาคม 2026",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "ตารางเวลารายเดือน",
+     "เวลาละหมาดทั้งเดือนในตารางเดียว"
+    ],
+    [
+     "สะฮูร",
+     "ก่อนซุบฮิ 45 นาที"
+    ],
+    [
+     "อิฟฏอร์",
+     "ในเดือนเราะมะฎอน ก่อนมัฆริบ 10 นาที"
+    ],
+    [
+     "เสียงปลุกสะฮูรและอิฟฏอร์",
+     ""
+    ]
+   ]
+  },
+  "ja": {
+   "ramazan": "ラマダーン",
+   "basAd": "ラマダーンの始まり",
+   "bayramAd": "イード・アル＝フィトル",
+   "bas": "2027年2月8日",
+   "basGun": "月曜日",
+   "son": "2027年3月8日",
+   "sonGun": "月曜日",
+   "bayram": "2027年3月9日",
+   "bayramGun": "火曜日",
+   "kontrol": "2026年12月11日",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "月間礼拝時刻表",
+     "1か月分の礼拝時刻をひとつの表に"
+    ],
+    [
+     "スフール",
+     "ファジュルの45分前"
+    ],
+    [
+     "イフタール",
+     "ラマダーン中、マグリブの10分前"
+    ],
+    [
+     "スフールとイフタールのアラーム音",
+     ""
+    ]
+   ]
+  },
+  "ko": {
+   "ramazan": "라마단",
+   "basAd": "라마단 시작",
+   "bayramAd": "이드 알피트르",
+   "bas": "2027년 2월 8일",
+   "basGun": "월요일",
+   "son": "2027년 3월 8일",
+   "sonGun": "월요일",
+   "bayram": "2027년 3월 9일",
+   "bayramGun": "화요일",
+   "kontrol": "2026년 12월 11일",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "월간 예배 시간표",
+     "한 달의 모든 예배 시간을 한 표에"
+    ],
+    [
+     "수후르",
+     "파즈르 45분 전"
+    ],
+    [
+     "이프타르",
+     "라마단 중 마그립 10분 전"
+    ],
+    [
+     "수후르·이프타르 알람 소리",
+     ""
+    ]
+   ]
+  },
+  "zh-Hans": {
+   "ramazan": "赖麦丹月",
+   "basAd": "赖麦丹月开始",
+   "bayramAd": "开斋节",
+   "bas": "2027年2月8日",
+   "basGun": "星期一",
+   "son": "2027年3月8日",
+   "sonGun": "星期一",
+   "bayram": "2027年3月9日",
+   "bayramGun": "星期二",
+   "kontrol": "2026年12月11日",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "每月礼拜时间表",
+     "整月的礼拜时间汇于一表"
+    ],
+    [
+     "封斋饭",
+     "晨礼前 45 分钟"
+    ],
+    [
+     "开斋",
+     "赖麦丹月昏礼时间前 10 分钟"
+    ],
+    [
+     "封斋饭和开斋闹钟声音",
+     ""
+    ]
+   ]
+  },
+  "zh-Hant": {
+   "ramazan": "萊麥丹月",
+   "basAd": "齋月開始",
+   "bayramAd": "開齋節",
+   "bas": "2027年2月8日",
+   "basGun": "星期一",
+   "son": "2027年3月8日",
+   "sonGun": "星期一",
+   "bayram": "2027年3月9日",
+   "bayramGun": "星期二",
+   "kontrol": "2026年12月11日",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "每月時間表",
+     "一整個月的禮拜時間，盡在一張表"
+    ],
+    [
+     "封齋飯",
+     "晨禮前45分鐘"
+    ],
+    [
+     "開齋",
+     "齋月期間昏禮時間前 10 分鐘"
+    ],
+    [
+     "封齋飯與開齋鬧鐘音效",
+     ""
+    ]
+   ]
+  },
+  "hi": {
+   "ramazan": "रमज़ान",
+   "basAd": "रमज़ान की शुरुआत",
+   "bayramAd": "ईद-उल-फ़ित्र",
+   "bas": "8 फ़रवरी 2027",
+   "basGun": "सोमवार",
+   "son": "8 मार्च 2027",
+   "sonGun": "सोमवार",
+   "bayram": "9 मार्च 2027",
+   "bayramGun": "मंगलवार",
+   "kontrol": "11 दिसंबर 2026",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "मासिक समय-सारणी",
+     "पूरे महीने के नमाज़ के वक़्त एक ही तालिका में"
+    ],
+    [
+     "सेहरी",
+     "फ़ज्र से 45 मिनट पहले"
+    ],
+    [
+     "इफ़्तार",
+     "रमज़ान में मग़रिब के वक़्त से 10 मिनट पहले"
+    ],
+    [
+     "सेहरी और इफ़्तार अलार्म की आवाज़",
+     ""
+    ]
+   ]
+  },
+  "bn": {
+   "ramazan": "রমজান",
+   "basAd": "রমজানের শুরু",
+   "bayramAd": "ঈদুল ফিতর",
+   "bas": "৮ ফেব্রুয়ারি, ২০২৭",
+   "basGun": "সোমবার",
+   "son": "৮ মার্চ, ২০২৭",
+   "sonGun": "সোমবার",
+   "bayram": "৯ মার্চ, ২০২৭",
+   "bayramGun": "মঙ্গলবার",
+   "kontrol": "১১ ডিসেম্বর, ২০২৬",
+   "yil": "২০২৭",
+   "hicriYil": "১৪৪৮",
+   "ozellik": [
+    [
+     "মাসিক সময়সূচি",
+     "পুরো মাসের সব ওয়াক্ত এক টেবিলে"
+    ],
+    [
+     "সেহরি",
+     "ফজরের ৪৫ মিনিট আগে"
+    ],
+    [
+     "ইফতার",
+     "রমজানে মাগরিবের ১০ মিনিট আগে"
+    ],
+    [
+     "সেহরি ও ইফতারের অ্যালার্মের শব্দ",
+     ""
+    ]
+   ]
+  },
+  "mr": {
+   "ramazan": "रमजान",
+   "basAd": "रमजानची सुरुवात",
+   "bayramAd": "ईद-उल-फित्र",
+   "bas": "8 फेब्रुवारी, 2027",
+   "basGun": "सोमवार",
+   "son": "8 मार्च, 2027",
+   "sonGun": "सोमवार",
+   "bayram": "9 मार्च, 2027",
+   "bayramGun": "मंगळवार",
+   "kontrol": "11 डिसेंबर, 2026",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "मासिक वेळापत्रक",
+     "संपूर्ण महिन्याच्या नमाजच्या वेळा एकाच तक्त्यात"
+    ],
+    [
+     "सेहरी",
+     "फजरच्या 45 मिनिटे आधी"
+    ],
+    [
+     "इफ्तार",
+     "रमजानमध्ये मगरिबच्या 10 मिनिटे आधी"
+    ],
+    [
+     "सेहरी आणि इफ्तार अलार्मचा आवाज",
+     ""
+    ]
+   ]
+  },
+  "gu": {
+   "ramazan": "રમઝાન",
+   "basAd": "રમઝાનની શરૂઆત",
+   "bayramAd": "ઈદુલ ફિત્ર",
+   "bas": "8 ફેબ્રુઆરી, 2027",
+   "basGun": "સોમવાર",
+   "son": "8 માર્ચ, 2027",
+   "sonGun": "સોમવાર",
+   "bayram": "9 માર્ચ, 2027",
+   "bayramGun": "મંગળવાર",
+   "kontrol": "11 ડિસેમ્બર, 2026",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "માસિક સમયપત્રક",
+     "આખા મહિનાના નમાઝના સમય એક કોષ્ટકમાં"
+    ],
+    [
+     "સેહરી",
+     "ફજરથી 45 મિનિટ પહેલાં"
+    ],
+    [
+     "ઇફ્તાર",
+     "રમઝાનમાં મગરિબથી 10 મિનિટ પહેલાં"
+    ],
+    [
+     "સેહરી અને ઇફ્તારના અલાર્મનો અવાજ",
+     ""
+    ]
+   ]
+  },
+  "pa": {
+   "ramazan": "ਰਮਜ਼ਾਨ",
+   "basAd": "ਰਮਜ਼ਾਨ ਦੀ ਸ਼ੁਰੂਆਤ",
+   "bayramAd": "ਈਦ-ਉਲ-ਫ਼ਿਤਰ",
+   "bas": "8 ਫ਼ਰਵਰੀ 2027",
+   "basGun": "ਸੋਮਵਾਰ",
+   "son": "8 ਮਾਰਚ 2027",
+   "sonGun": "ਸੋਮਵਾਰ",
+   "bayram": "9 ਮਾਰਚ 2027",
+   "bayramGun": "ਮੰਗਲਵਾਰ",
+   "kontrol": "11 ਦਸੰਬਰ 2026",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "ਮਹੀਨੇ ਦੀ ਸਮਾਂ-ਸਾਰਣੀ",
+     "ਪੂਰੇ ਮਹੀਨੇ ਦੇ ਨਮਾਜ਼ ਵਕਤ ਇੱਕੋ ਸਾਰਣੀ ਵਿੱਚ"
+    ],
+    [
+     "ਸਹਿਰੀ",
+     "ਫ਼ਜਰ ਤੋਂ 45 ਮਿੰਟ ਪਹਿਲਾਂ"
+    ],
+    [
+     "ਇਫ਼ਤਾਰ",
+     "ਰਮਜ਼ਾਨ ਵਿੱਚ ਮਗ਼ਰਿਬ ਤੋਂ 10 ਮਿੰਟ ਪਹਿਲਾਂ"
+    ],
+    [
+     "ਸਹਿਰੀ ਅਤੇ ਇਫ਼ਤਾਰ ਦੇ ਅਲਾਰਮ ਦੀ ਆਵਾਜ਼",
+     ""
+    ]
+   ]
+  },
+  "or": {
+   "ramazan": "ରମଜାନ",
+   "basAd": "ରମଜାନ ଆରମ୍ଭ",
+   "bayramAd": "ଈଦ-ଉଲ-ଫିତର",
+   "bas": "ଫେବୃଆରୀ 8, 2027",
+   "basGun": "ସୋମବାର",
+   "son": "ମାର୍ଚ୍ଚ 8, 2027",
+   "sonGun": "ସୋମବାର",
+   "bayram": "ମାର୍ଚ୍ଚ 9, 2027",
+   "bayramGun": "ମଙ୍ଗଳବାର",
+   "kontrol": "ଡିସେମ୍ବର 11, 2026",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "ମାସିକ ସମୟ ସାରଣୀ",
+     "ପୂରା ମାସର ନମାଜ ସମୟ ଗୋଟିଏ ସାରଣୀରେ"
+    ],
+    [
+     "ସେହେରି",
+     "ଫଜରର 45 ମିନିଟ ଆଗରୁ"
+    ],
+    [
+     "ଇଫତାର",
+     "ରମଜାନରେ ମଗରିବର 10 ମିନିଟ ଆଗରୁ"
+    ],
+    [
+     "ସେହେରି ଓ ଇଫତାର ଆଲାର୍ମ ଶବ୍ଦ",
+     ""
+    ]
+   ]
+  },
+  "ta": {
+   "ramazan": "ரமலான்",
+   "basAd": "ரமலான் தொடக்கம்",
+   "bayramAd": "நோன்புப் பெருநாள்",
+   "bas": "8 பிப்ரவரி, 2027",
+   "basGun": "திங்கள்",
+   "son": "8 மார்ச், 2027",
+   "sonGun": "திங்கள்",
+   "bayram": "9 மார்ச், 2027",
+   "bayramGun": "செவ்வாய்",
+   "kontrol": "11 டிசம்பர், 2026",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "மாதாந்திர நேர அட்டவணை",
+     "ஒரு மாதத்தின் எல்லாத் தொழுகை நேரங்களும் ஒரே அட்டவணையில்"
+    ],
+    [
+     "ஸஹர்",
+     "ஃபஜ்ருக்கு 45 நிமிடம் முன்"
+    ],
+    [
+     "இஃப்தார்",
+     "ரமலானில், மஃரிபுக்கு 10 நிமிடம் முன்"
+    ],
+    [
+     "ஸஹர், இஃப்தார் அலாரம் ஒலி",
+     ""
+    ]
+   ]
+  },
+  "te": {
+   "ramazan": "రంజాన్",
+   "basAd": "రంజాన్ ప్రారంభం",
+   "bayramAd": "ఈదుల్ ఫిత్ర్",
+   "bas": "8 ఫిబ్రవరి, 2027",
+   "basGun": "సోమవారం",
+   "son": "8 మార్చి, 2027",
+   "sonGun": "సోమవారం",
+   "bayram": "9 మార్చి, 2027",
+   "bayramGun": "మంగళవారం",
+   "kontrol": "11 డిసెంబర్, 2026",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "నెలవారీ టైమ్‌టేబుల్",
+     "నెల మొత్తం నమాజ్ సమయాలు ఒకే పట్టికలో"
+    ],
+    [
+     "సహరీ",
+     "ఫజర్‌కు 45 నిమిషాల ముందు"
+    ],
+    [
+     "ఇఫ్తార్",
+     "రంజాన్‌లో మగ్రిబ్ సమయానికి 10 నిమిషాల ముందు"
+    ],
+    [
+     "సహరీ, ఇఫ్తార్ అలారం ధ్వని",
+     ""
+    ]
+   ]
+  },
+  "kn": {
+   "ramazan": "ರಮಝಾನ್",
+   "basAd": "ರಮಝಾನ್ ಆರಂಭ",
+   "bayramAd": "ಈದುಲ್ ಫಿತ್ರ್",
+   "bas": "ಫೆಬ್ರವರಿ 8, 2027",
+   "basGun": "ಸೋಮವಾರ",
+   "son": "ಮಾರ್ಚ್ 8, 2027",
+   "sonGun": "ಸೋಮವಾರ",
+   "bayram": "ಮಾರ್ಚ್ 9, 2027",
+   "bayramGun": "ಮಂಗಳವಾರ",
+   "kontrol": "ಡಿಸೆಂಬರ್ 11, 2026",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "ಮಾಸಿಕ ಸಮಯಪಟ್ಟಿ",
+     "ಇಡೀ ತಿಂಗಳ ನಮಾಝ್ ಸಮಯಗಳು ಒಂದೇ ಪಟ್ಟಿಯಲ್ಲಿ"
+    ],
+    [
+     "ಸಹ್ರಿ",
+     "ಫಜ್ರ್‌ಗಿಂತ 45 ನಿಮಿಷ ಮೊದಲು"
+    ],
+    [
+     "ಇಫ್ತಾರ್",
+     "ರಮಝಾನ್‌ನಲ್ಲಿ ಮಗ್ರಿಬ್‌ಗಿಂತ 10 ನಿಮಿಷ ಮೊದಲು"
+    ],
+    [
+     "ಸಹ್ರಿ ಮತ್ತು ಇಫ್ತಾರ್ ಅಲಾರಾಂ ಧ್ವನಿ",
+     ""
+    ]
+   ]
+  },
+  "ml": {
+   "ramazan": "റമദാൻ",
+   "basAd": "റമദാൻ ആരംഭം",
+   "bayramAd": "ചെറിയ പെരുന്നാൾ",
+   "bas": "2027 ഫെബ്രുവരി 8",
+   "basGun": "തിങ്കളാഴ്‌ച",
+   "son": "2027 മാർച്ച് 8",
+   "sonGun": "തിങ്കളാഴ്‌ച",
+   "bayram": "2027 മാർച്ച് 9",
+   "bayramGun": "ചൊവ്വാഴ്‌ച",
+   "kontrol": "2026 ഡിസംബർ 11",
+   "yil": "2027",
+   "hicriYil": "1448",
+   "ozellik": [
+    [
+     "മാസത്തെ സമയപ്പട്ടിക",
+     "ഒരു മാസത്തെ എല്ലാ സമയങ്ങളും ഒരു പട്ടികയിൽ"
+    ],
+    [
+     "അത്താഴം",
+     "സുബ്ഹിന് 45 മിനിറ്റ് മുമ്പ്"
+    ],
+    [
+     "നോമ്പുതുറ",
+     "റമദാനിൽ മഗ്‌രിബ് സമയത്തിന് 10 മിനിറ്റ് മുമ്പ്"
+    ],
+    [
+     "അത്താഴ, നോമ്പുതുറ അലാറം ശബ്ദം",
+     ""
+    ]
+   ]
+  }
+ }
+}

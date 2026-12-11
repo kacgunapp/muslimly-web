@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Muslimly//Ramazan 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ramadan 2027
+BEGIN:VEVENT
+UID:ramazan-1448-baslangic-en@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Start of Ramadan
+DESCRIPTION:These dates are calculated in advance. The start and end of Ram
+ adan can shift by one day depending on the sighting of the crescent moon a
+ nd the announcement in your country.\nhttps://kacgunapp.github.io/muslimly
+ -web/en/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/en/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-en@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270309
+SUMMARY:Ramadan 1448
+DESCRIPTION:These dates are calculated in advance. The start and end of Ram
+ adan can shift by one day depending on the sighting of the crescent moon a
+ nd the announcement in your country.\nhttps://kacgunapp.github.io/muslimly
+ -web/en/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/en/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-bayram-en@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Eid al-Fitr
+DESCRIPTION:These dates are calculated in advance. The start and end of Ram
+ adan can shift by one day depending on the sighting of the crescent moon a
+ nd the announcement in your country.\nhttps://kacgunapp.github.io/muslimly
+ -web/en/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/en/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

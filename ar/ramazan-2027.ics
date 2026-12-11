@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Muslimly//Ramazan 2027//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:رمضان ٢٠٢٧
+BEGIN:VEVENT
+UID:ramazan-1448-baslangic-ar@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:بداية رمضان
+DESCRIPTION:هذه التواريخ محسوبة مسبقًا. قد تتق
+ دم بداية رمضان أو نهايته أو تتأخر يومًا و
+ احدًا بحسب رؤية الهلال والإعلان الرسمي ف
+ ي بلدك.\nhttps://kacgunapp.github.io/muslimly-web/ar/ramazan-2027.htm
+ l
+URL:https://kacgunapp.github.io/muslimly-web/ar/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-ar@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270309
+SUMMARY:رمضان ١٤٤٨
+DESCRIPTION:هذه التواريخ محسوبة مسبقًا. قد تتق
+ دم بداية رمضان أو نهايته أو تتأخر يومًا و
+ احدًا بحسب رؤية الهلال والإعلان الرسمي ف
+ ي بلدك.\nhttps://kacgunapp.github.io/muslimly-web/ar/ramazan-2027.htm
+ l
+URL:https://kacgunapp.github.io/muslimly-web/ar/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-bayram-ar@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:عيد الفطر
+DESCRIPTION:هذه التواريخ محسوبة مسبقًا. قد تتق
+ دم بداية رمضان أو نهايته أو تتأخر يومًا و
+ احدًا بحسب رؤية الهلال والإعلان الرسمي ف
+ ي بلدك.\nhttps://kacgunapp.github.io/muslimly-web/ar/ramazan-2027.htm
+ l
+URL:https://kacgunapp.github.io/muslimly-web/ar/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

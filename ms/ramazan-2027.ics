@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Muslimly//Ramazan 2027//MS
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ramadan 2027
+BEGIN:VEVENT
+UID:ramazan-1448-baslangic-ms@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Awal Ramadan
+DESCRIPTION:Tarikh ini dikira lebih awal. Permulaan dan penghujung Ramadan 
+ boleh beranjak satu hari bergantung pada rukyah hilal dan pengumuman di ne
+ gara anda.\nhttps://kacgunapp.github.io/muslimly-web/ms/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/ms/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-ms@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270309
+SUMMARY:Ramadan 1448
+DESCRIPTION:Tarikh ini dikira lebih awal. Permulaan dan penghujung Ramadan 
+ boleh beranjak satu hari bergantung pada rukyah hilal dan pengumuman di ne
+ gara anda.\nhttps://kacgunapp.github.io/muslimly-web/ms/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/ms/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-bayram-ms@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Hari Raya Aidilfitri
+DESCRIPTION:Tarikh ini dikira lebih awal. Permulaan dan penghujung Ramadan 
+ boleh beranjak satu hari bergantung pada rukyah hilal dan pengumuman di ne
+ gara anda.\nhttps://kacgunapp.github.io/muslimly-web/ms/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/ms/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

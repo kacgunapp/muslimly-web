@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Muslimly//Ramazan 2027//TA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ரமலான் 2027
+BEGIN:VEVENT
+UID:ramazan-1448-baslangic-ta@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:ரமலான் தொடக்கம்
+DESCRIPTION:இந்தத் தேதிகள் முன்கூட
+ ்டியே கணக்கிடப்பட்டவை. பிற
+ ை பார்ப்பதையும் உங்கள் நாட
+ ்டின் அறிவிப்பையும் பொறுத்
+ து ரமலானின் தொடக்கமும் முட
+ ிவும் ஒரு நாள் முன்பின் மாற
+ லாம்.\nhttps://kacgunapp.github.io/muslimly-web/ta/ramazan-2027.ht
+ ml
+URL:https://kacgunapp.github.io/muslimly-web/ta/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-ta@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270309
+SUMMARY:ரமலான் 1448
+DESCRIPTION:இந்தத் தேதிகள் முன்கூட
+ ்டியே கணக்கிடப்பட்டவை. பிற
+ ை பார்ப்பதையும் உங்கள் நாட
+ ்டின் அறிவிப்பையும் பொறுத்
+ து ரமலானின் தொடக்கமும் முட
+ ிவும் ஒரு நாள் முன்பின் மாற
+ லாம்.\nhttps://kacgunapp.github.io/muslimly-web/ta/ramazan-2027.ht
+ ml
+URL:https://kacgunapp.github.io/muslimly-web/ta/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-bayram-ta@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:நோன்புப் பெருநாள்
+DESCRIPTION:இந்தத் தேதிகள் முன்கூட
+ ்டியே கணக்கிடப்பட்டவை. பிற
+ ை பார்ப்பதையும் உங்கள் நாட
+ ்டின் அறிவிப்பையும் பொறுத்
+ து ரமலானின் தொடக்கமும் முட
+ ிவும் ஒரு நாள் முன்பின் மாற
+ லாம்.\nhttps://kacgunapp.github.io/muslimly-web/ta/ramazan-2027.ht
+ ml
+URL:https://kacgunapp.github.io/muslimly-web/ta/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

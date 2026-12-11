@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Muslimly//Ramazan 2027//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ラマダーン 2027
+BEGIN:VEVENT
+UID:ramazan-1448-baslangic-ja@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:ラマダーンの始まり
+DESCRIPTION:これらの日付は事前に計算されたものです。ラ
+ マダーンの開始と終了は、新月の目視やお住まいの国
+ での発表によって1日ずれることがあります。\nhttps://kac
+ gunapp.github.io/muslimly-web/ja/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/ja/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-ja@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270309
+SUMMARY:ラマダーン 1448
+DESCRIPTION:これらの日付は事前に計算されたものです。ラ
+ マダーンの開始と終了は、新月の目視やお住まいの国
+ での発表によって1日ずれることがあります。\nhttps://kac
+ gunapp.github.io/muslimly-web/ja/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/ja/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-bayram-ja@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:イード・アル＝フィトル
+DESCRIPTION:これらの日付は事前に計算されたものです。ラ
+ マダーンの開始と終了は、新月の目視やお住まいの国
+ での発表によって1日ずれることがあります。\nhttps://kac
+ gunapp.github.io/muslimly-web/ja/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/ja/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

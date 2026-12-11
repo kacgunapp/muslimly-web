@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Muslimly//Ramazan 2027//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:라마단 2027
+BEGIN:VEVENT
+UID:ramazan-1448-baslangic-ko@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:라마단 시작
+DESCRIPTION:이 날짜는 미리 계산한 것입니다. 라마단의 시
+ 작과 끝은 초승달 관측과 거주 국가의 발표에 따라 하루
+  달라질 수 있습니다.\nhttps://kacgunapp.github.io/muslimly-web/ko/
+ ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/ko/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-ko@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270309
+SUMMARY:라마단 1448
+DESCRIPTION:이 날짜는 미리 계산한 것입니다. 라마단의 시
+ 작과 끝은 초승달 관측과 거주 국가의 발표에 따라 하루
+  달라질 수 있습니다.\nhttps://kacgunapp.github.io/muslimly-web/ko/
+ ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/ko/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-bayram-ko@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:이드 알피트르
+DESCRIPTION:이 날짜는 미리 계산한 것입니다. 라마단의 시
+ 작과 끝은 초승달 관측과 거주 국가의 발표에 따라 하루
+  달라질 수 있습니다.\nhttps://kacgunapp.github.io/muslimly-web/ko/
+ ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/ko/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

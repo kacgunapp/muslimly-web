@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Muslimly//Ramazan 2027//ML
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:റമദാൻ 2027
+BEGIN:VEVENT
+UID:ramazan-1448-baslangic-ml@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:റമദാൻ ആരംഭം
+DESCRIPTION:ഈ തീയതികൾ മുൻകൂട്ടി കണക
+ ്കാക്കിയതാണ്. ചന്ദ്രപ്പിറ 
+ കാണുന്നതും നിങ്ങളുടെ രാജ്യ
+ ത്തെ പ്രഖ്യാപനവും അനുസരിച്
+ ച് റമദാന്റെ ആരംഭവും അവസാനവ
+ ും ഒരു ദിവസം മുന്നോട്ടോ പിന
+ ്നോട്ടോ മാറാം.\nhttps://kacgunapp.github.io/muslim
+ ly-web/ml/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/ml/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-ml@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270309
+SUMMARY:റമദാൻ 1448
+DESCRIPTION:ഈ തീയതികൾ മുൻകൂട്ടി കണക
+ ്കാക്കിയതാണ്. ചന്ദ്രപ്പിറ 
+ കാണുന്നതും നിങ്ങളുടെ രാജ്യ
+ ത്തെ പ്രഖ്യാപനവും അനുസരിച്
+ ച് റമദാന്റെ ആരംഭവും അവസാനവ
+ ും ഒരു ദിവസം മുന്നോട്ടോ പിന
+ ്നോട്ടോ മാറാം.\nhttps://kacgunapp.github.io/muslim
+ ly-web/ml/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/ml/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-bayram-ml@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:ചെറിയ പെരുന്നാൾ
+DESCRIPTION:ഈ തീയതികൾ മുൻകൂട്ടി കണക
+ ്കാക്കിയതാണ്. ചന്ദ്രപ്പിറ 
+ കാണുന്നതും നിങ്ങളുടെ രാജ്യ
+ ത്തെ പ്രഖ്യാപനവും അനുസരിച്
+ ച് റമദാന്റെ ആരംഭവും അവസാനവ
+ ും ഒരു ദിവസം മുന്നോട്ടോ പിന
+ ്നോട്ടോ മാറാം.\nhttps://kacgunapp.github.io/muslim
+ ly-web/ml/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/ml/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

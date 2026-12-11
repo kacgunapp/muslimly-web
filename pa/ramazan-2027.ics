@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Muslimly//Ramazan 2027//PA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ਰਮਜ਼ਾਨ 2027
+BEGIN:VEVENT
+UID:ramazan-1448-baslangic-pa@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:ਰਮਜ਼ਾਨ ਦੀ ਸ਼ੁਰੂਆਤ
+DESCRIPTION:ਇਹ ਤਾਰੀਖਾਂ ਪਹਿਲਾਂ ਤੋਂ ਗ
+ ਿਣੀਆਂ ਗਈਆਂ ਹਨ। ਚੰਨ ਦਿਸਣ ਅਤੇ 
+ ਤੁਹਾਡੇ ਦੇਸ਼ ਦੇ ਐਲਾਨ ਅਨੁਸਾਰ ਰ
+ ਮਜ਼ਾਨ ਦੀ ਸ਼ੁਰੂਆਤ ਅਤੇ ਅੰਤ ਇੱਕ
+  ਦਿਨ ਅੱਗੇ-ਪਿੱਛੇ ਹੋ ਸਕਦਾ ਹੈ।\nhtt
+ ps://kacgunapp.github.io/muslimly-web/pa/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/pa/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-pa@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270309
+SUMMARY:ਰਮਜ਼ਾਨ 1448
+DESCRIPTION:ਇਹ ਤਾਰੀਖਾਂ ਪਹਿਲਾਂ ਤੋਂ ਗ
+ ਿਣੀਆਂ ਗਈਆਂ ਹਨ। ਚੰਨ ਦਿਸਣ ਅਤੇ 
+ ਤੁਹਾਡੇ ਦੇਸ਼ ਦੇ ਐਲਾਨ ਅਨੁਸਾਰ ਰ
+ ਮਜ਼ਾਨ ਦੀ ਸ਼ੁਰੂਆਤ ਅਤੇ ਅੰਤ ਇੱਕ
+  ਦਿਨ ਅੱਗੇ-ਪਿੱਛੇ ਹੋ ਸਕਦਾ ਹੈ।\nhtt
+ ps://kacgunapp.github.io/muslimly-web/pa/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/pa/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-bayram-pa@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:ਈਦ-ਉਲ-ਫ਼ਿਤਰ
+DESCRIPTION:ਇਹ ਤਾਰੀਖਾਂ ਪਹਿਲਾਂ ਤੋਂ ਗ
+ ਿਣੀਆਂ ਗਈਆਂ ਹਨ। ਚੰਨ ਦਿਸਣ ਅਤੇ 
+ ਤੁਹਾਡੇ ਦੇਸ਼ ਦੇ ਐਲਾਨ ਅਨੁਸਾਰ ਰ
+ ਮਜ਼ਾਨ ਦੀ ਸ਼ੁਰੂਆਤ ਅਤੇ ਅੰਤ ਇੱਕ
+  ਦਿਨ ਅੱਗੇ-ਪਿੱਛੇ ਹੋ ਸਕਦਾ ਹੈ।\nhtt
+ ps://kacgunapp.github.io/muslimly-web/pa/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/pa/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

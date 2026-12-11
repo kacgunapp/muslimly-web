@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Muslimly//Ramazan 2027//ZH-HANS
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:赖麦丹月 2027
+BEGIN:VEVENT
+UID:ramazan-1448-baslangic-zh-Hans@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:赖麦丹月开始
+DESCRIPTION:这些日期是预先计算的。赖麦丹月的开始和结束
+ 可能因新月观测和你所在国家的公告而相差一天。\nhttps:
+ //kacgunapp.github.io/muslimly-web/zh-Hans/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/zh-Hans/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-zh-Hans@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270309
+SUMMARY:赖麦丹月 1448
+DESCRIPTION:这些日期是预先计算的。赖麦丹月的开始和结束
+ 可能因新月观测和你所在国家的公告而相差一天。\nhttps:
+ //kacgunapp.github.io/muslimly-web/zh-Hans/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/zh-Hans/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-bayram-zh-Hans@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:开斋节
+DESCRIPTION:这些日期是预先计算的。赖麦丹月的开始和结束
+ 可能因新月观测和你所在国家的公告而相差一天。\nhttps:
+ //kacgunapp.github.io/muslimly-web/zh-Hans/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/zh-Hans/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

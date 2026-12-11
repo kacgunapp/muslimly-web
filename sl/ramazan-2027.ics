@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Muslimly//Ramazan 2027//SL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ramazan 2027
+BEGIN:VEVENT
+UID:ramazan-1448-baslangic-sl@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Začetek ramazana
+DESCRIPTION:Ti datumi so izračunani vnaprej. Začetek in konec ramazana se
+  lahko premakneta za en dan\, odvisno od opazovanja luninega krajca in raz
+ glasitve v tvoji državi.\nhttps://kacgunapp.github.io/muslimly-web/sl/ram
+ azan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/sl/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-sl@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270309
+SUMMARY:Ramazan 1448
+DESCRIPTION:Ti datumi so izračunani vnaprej. Začetek in konec ramazana se
+  lahko premakneta za en dan\, odvisno od opazovanja luninega krajca in raz
+ glasitve v tvoji državi.\nhttps://kacgunapp.github.io/muslimly-web/sl/ram
+ azan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/sl/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-bayram-sl@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Ramazanski bajram
+DESCRIPTION:Ti datumi so izračunani vnaprej. Začetek in konec ramazana se
+  lahko premakneta za en dan\, odvisno od opazovanja luninega krajca in raz
+ glasitve v tvoji državi.\nhttps://kacgunapp.github.io/muslimly-web/sl/ram
+ azan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/sl/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

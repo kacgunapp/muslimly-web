@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Muslimly//Ramazan 2027//TH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:เราะมะฎอน 2027
+BEGIN:VEVENT
+UID:ramazan-1448-baslangic-th@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:เริ่มเดือนเราะมะฎอน
+DESCRIPTION:วันที่เหล่านี้คำนวณไว
+ ้ล่วงหน้า วันเริ่มต้นและว
+ ันสิ้นสุดของเราะมะฎอนอาจ
+ เลื่อนไปหนึ่งวัน ขึ้นอยู่
+ กับการเห็นจันทร์เสี้ยวแล
+ ะการประกาศในประเทศของคุณ\n
+ https://kacgunapp.github.io/muslimly-web/th/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/th/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-th@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270309
+SUMMARY:เราะมะฎอน 1448
+DESCRIPTION:วันที่เหล่านี้คำนวณไว
+ ้ล่วงหน้า วันเริ่มต้นและว
+ ันสิ้นสุดของเราะมะฎอนอาจ
+ เลื่อนไปหนึ่งวัน ขึ้นอยู่
+ กับการเห็นจันทร์เสี้ยวแล
+ ะการประกาศในประเทศของคุณ\n
+ https://kacgunapp.github.io/muslimly-web/th/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/th/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramazan-1448-bayram-th@kacgunapp.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:อีดิลฟิฏริ
+DESCRIPTION:วันที่เหล่านี้คำนวณไว
+ ้ล่วงหน้า วันเริ่มต้นและว
+ ันสิ้นสุดของเราะมะฎอนอาจ
+ เลื่อนไปหนึ่งวัน ขึ้นอยู่
+ กับการเห็นจันทร์เสี้ยวแล
+ ะการประกาศในประเทศของคุณ\n
+ https://kacgunapp.github.io/muslimly-web/th/ramazan-2027.html
+URL:https://kacgunapp.github.io/muslimly-web/th/ramazan-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
