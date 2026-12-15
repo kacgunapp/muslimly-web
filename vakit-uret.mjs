@@ -37,15 +37,12 @@ const yerelOgle = (s) => { const [y, a, g] = s.split("-").map(Number); return ne
 const iso = (y, a, g) => `${y}-${String(a).padStart(2, "0")}-${String(g).padStart(2, "0")}`;
 
 /* Şehirler: uygulamanın SEHIRLER listesinden (konum, saat dilimi, önerilen yöntem); listede olmayan 6 şehir için koordinat + saat dilimi
-   ek/vakit-metin.json'da, yöntem uygulamada o ülkenin şehirlerine atanmış yöntem (Endonezya → endonezya, Pakistan → karaci, Birleşik Krallık → mwl). */
+   ek/vakit-metin.json'da, yöntem uygulamanın ülke → yöntem tablosundan (ulkeYontemi; Endonezya → endonezya, Pakistan → karaci, Birleşik Krallık → mwl). */
 const SEHIR = T.sehirler.map((s) => {
   const k = m.SEHIRLER.find((x) => x[0] === s.ad);
   const konum = k ? { ad: k[0], ulke: k[1], lat: k[2], lng: k[3], tz: k[4], metot: k[5] }
     : { ad: s.ad, ulke: s.ulke, lat: s.lat, lng: s.lng, tz: s.tz };
-  if (!k) {                                    // ülkenin uygulamadaki yöntemi (o ülkenin listedeki şehirlerinde tek yöntem); yoksa GPS yolu (en yakın şehir)
-    const ulkeMetot = [...new Set(m.SEHIRLER.filter((x) => x[1] === konum.ulke).map((x) => x[5]))];
-    konum.metot = ulkeMetot.length === 1 ? ulkeMetot[0] : m.onerilenMetot(konum);
-  }
+  if (!k) konum.metot = m.ulkeYontemi(konum.ulke) || m.onerilenMetot(konum);   // G312: ülke → yöntem tablosu (nur src/data/ulkeYontem.json); tabloda yoksa GPS yolu
   return { ...s, listede: !!k, konum };
 });
 if (SEHIR.length !== 30) throw new Error(`30 şehir bekleniyor: ${SEHIR.length}`);

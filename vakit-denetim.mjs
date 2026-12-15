@@ -22,7 +22,7 @@ for (const y of S.sehir) {
   const html = fs.readFileSync(path.join(KOK, y), "utf8"); sayfa++;
   const k = m.SEHIRLER.find((x) => x[0] === tanim.ad);
   const konum = k ? { ad: k[0], ulke: k[1], lat: k[2], lng: k[3], tz: k[4], metot: k[5] } : { ad: tanim.ad, ulke: tanim.ulke, lat: tanim.lat, lng: tanim.lng, tz: tanim.tz };
-  if (!k) { const u = [...new Set(m.SEHIRLER.filter((x) => x[1] === konum.ulke).map((x) => x[5]))]; konum.metot = u.length === 1 ? u[0] : m.onerilenMetot(konum); }
+  if (!k) konum.metot = m.ulkeYontemi(konum.ulke) || m.onerilenMetot(konum);
   const s = m.bosDurum(); m.konumUygula(s, konum);
   /* şehre özgü veri */
   for (const [ad, rx] of [["yöntem", /<dt>[^<]+<\/dt><dd>[^<]+ <small>/], ["saat dilimi", new RegExp(konum.tz.replace("/", "\\/"))], ["koordinat", /<span dir="ltr">[^<]*\d[^<]*, [^<]*<\/span><\/dd>\s*<dt>/], ["kıble", /<dt>[^<]+<\/dt><dd>[^<]*°/]])

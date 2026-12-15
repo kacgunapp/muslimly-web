@@ -1,5 +1,7 @@
 /* nur'un vakit motorunu Node için paketler. Kullanım: node motor/paketle.mjs  (NUR=~/apps/nur varsayılan: ../nur)
-   Çıktı: motor/.paket/motor.mjs + motor/.paket/kaynak.json (nur commit'i). Kopya formül yazılmaz: kaynak nur/src. */
+   NUR_REF=<commit> verilirse kaynak çalışma ağacı değil o commit'in src + test/mocks içeriğidir (G312: yayınlanmış sürümle üret;
+   git archive → motor/.paket/nur-<sha>/, node_modules yine NUR'dan). Vakit, yöntem ve ülke → yöntem tablosu (src/data/ulkeYontem.json)
+   aynı commit'ten gelir. Çıktı: motor/.paket/motor.mjs + motor/.paket/kaynak.json (nur commit'i). Kopya formül yazılmaz: kaynak nur/src. */
 import path from "node:path";
 import fs from "node:fs";
 import { execSync } from "node:child_process";
@@ -8,7 +10,22 @@ const BURA = path.dirname(fileURLToPath(import.meta.url));
 const NUR = path.resolve(process.env.NUR || path.join(BURA, "..", "..", "nur"));
 if (!fs.existsSync(path.join(NUR, "src/lib/vakit.js"))) throw new Error(`nur bulunamadı: ${NUR} (NUR=… ile ver)`);
 const { default: esbuild } = await import(pathToFileURL(path.join(NUR, "node_modules/esbuild/lib/main.js")).href);
-const M = path.join(NUR, "test/mocks");
+const REF = process.env.NUR_REF || "";
+let KOK = NUR, sha, kirli = false;
+if (REF) {
+  sha = execSync(`git rev-parse --short ${JSON.stringify(REF + "^{commit}")}`, { cwd: NUR }).toString().trim();
+  KOK = path.join(BURA, ".paket", `nur-${sha}`);
+  fs.rmSync(KOK, { recursive: true, force: true }); fs.mkdirSync(KOK, { recursive: true });
+  execSync(`git archive ${sha} src test/mocks | tar -x -C ${JSON.stringify(KOK)}`, { cwd: NUR });
+} else {
+  sha = execSync("git rev-parse --short HEAD", { cwd: NUR }).toString().trim();
+  kirli = execSync("git status --porcelain -- src", { cwd: NUR }).toString().trim() !== "";
+}
+/* giris.js "../../nur/src/…" yollarını seçilen kaynağa (çalışma ağacı ya da NUR_REF dışa aktarımı) bağlar */
+const kaynakEklentisi = { name: "nur-kaynak", setup(b) {
+  b.onResolve({ filter: /^\.\.\/\.\.\/nur\// }, (a) => ({ path: path.join(KOK, a.path.replace(/^\.\.\/\.\.\/nur\//, "")) }));
+} };
+const M = path.join(KOK, "test/mocks");
 const mock = (f) => path.join(M, f);
 const alias = {
   "react-native": mock("react-native.js"), expo: mock("expo.js"), "expo-localization": mock("expo.js"), "expo-notifications": mock("expo.js"),
@@ -26,9 +43,7 @@ await esbuild.build({
   entryPoints: [path.join(BURA, "giris.js")], bundle: true, format: "esm", platform: "node",
   outfile: path.join(BURA, ".paket/motor.mjs"), nodePaths: [path.join(NUR, "node_modules")],
   loader: { ".js": "jsx", ".m4a": "empty", ".wav": "empty", ".png": "empty", ".ttf": "empty", ".jpg": "empty", ".mp3": "empty", ".glb": "empty", ".json": "json" },
-  jsx: "automatic", define: { __DEV__: "false" }, alias, logLevel: "error",
+  jsx: "automatic", define: { __DEV__: "false" }, alias, plugins: [kaynakEklentisi], logLevel: "error",
 });
-const sha = execSync("git rev-parse --short HEAD", { cwd: NUR }).toString().trim();
-const kirli = execSync("git status --porcelain -- src", { cwd: NUR }).toString().trim() !== "";
-fs.writeFileSync(path.join(BURA, ".paket/kaynak.json"), JSON.stringify({ nur: sha, srcDegisik: kirli }, null, 1));
-console.log(`motor paketlendi: nur ${sha}${kirli ? " (src'de commit'lenmemiş değişiklik var)" : ""}`);
+fs.writeFileSync(path.join(BURA, ".paket/kaynak.json"), JSON.stringify({ nur: sha, srcDegisik: kirli, ...(REF ? { ref: REF } : {}) }, null, 1));
+console.log(`motor paketlendi: nur ${sha}${REF ? " (NUR_REF, commit içeriği)" : ""}${kirli ? " (src'de commit'lenmemiş değişiklik var)" : ""}`);
