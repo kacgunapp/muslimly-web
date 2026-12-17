@@ -197,7 +197,7 @@
         "h2": "购买",
         "p": [
           "Muslimly 提供可选的 Premium 订阅和一次性终身购买。",
-          "购买和付款由 Apple 处理；Muslimly 看不到付款信息。为了验证你的订阅是否有效，会使用 RevenueCat（RevenueCat, Inc.）服务。发送给该服务的是一个随机生成、不与你的姓名或 Apple 账户关联的用户编号、购买记录（产品、日期、价格、货币、国家）以及应用和 iOS 的版本。RevenueCat 还会收到供应商标识符（IDFV）；它不是广告标识符，也不会用于跟踪。这些信息不会用于广告或跟踪，也不会为此目的与第三方共享。如果因网络错误无法连接 RevenueCat 的主地址，应用会向 apple.com、api.revenuecat.com 以及 RevenueCat 的官方备用地址 api.rc-backup.com 发送一个不含任何内容的简短请求，以测试连接；如果备用地址可以访问，订阅验证将通过该地址进行。这些请求不会发送上述以外的任何信息。RevenueCat 隐私政策：revenuecat.com/privacy。",
+          "购买和付款由 Apple 处理；Muslimly 看不到付款信息。为了验证你的订阅是否有效，会使用 RevenueCat（RevenueCat, Inc.）服务。发送给该服务的是一个随机生成、不与你的姓名或 Apple 账户关联的用户编号、购买记录（产品、日期、价格、货币、国家）以及应用和 iOS 的版本。RevenueCat 还会收到供应商标识符（IDFV）；它不是广告标识符，也不会用于跟踪。这些信息不会用于广告定向或跟踪，也不会为此目的与第三方共享；与广告相关的唯一用途是衡量我们自己广告的效果，详见下文的“Apple Ads 衡量”。如果因网络错误无法连接 RevenueCat 的主地址，应用会向 apple.com、api.revenuecat.com 以及 RevenueCat 的官方备用地址 api.rc-backup.com 发送一个不含任何内容的简短请求，以测试连接；如果备用地址可以访问，订阅验证将通过该地址进行。这些请求不会发送上述以外的任何信息。RevenueCat 隐私政策：revenuecat.com/privacy。",
           "你可以在 App Store 账户设置中管理或取消订阅；退款申请通过 Apple 提出。",
           "Apple Ads 衡量。如果你是在 App Store 中轻点 Apple Ads 广告后安装的 Muslimly，App 会从 Apple 的 AdServices 获取一个一次性归因令牌，并将其发送给 RevenueCat。RevenueCat 凭此令牌仅从 Apple 获取广告系列、广告组、搜索关键词和国家或地区，并将其与你的随机用户编号关联，该编号与你的姓名或 Apple 账户无关。这样我们就能衡量自己的哪些广告带来了试用和订阅。不使用广告标识符（IDFA），不显示权限请求，不与其他公司的数据合并，也不进行跟踪。如果你不是通过广告而来，Apple 不会返回任何归因记录。Apple 最多保留归因数据 21 天；RevenueCat 将这四项信息与订阅记录一起存储。"
         ]

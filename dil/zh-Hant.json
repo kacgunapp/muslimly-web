@@ -197,7 +197,7 @@
         "h2": "購買",
         "p": [
           "Muslimly 提供選用的 Premium 訂閱和一次性終身購買。",
-          "購買和付款由 Apple 處理；Muslimly 看不到付款資訊。為了確認你的訂閱是否有效，會使用 RevenueCat（RevenueCat, Inc.）服務。傳送給該服務的是一個隨機產生、不與你的姓名或 Apple 帳號連結的使用者編號、購買紀錄（產品、日期、價格、幣別、國家）以及 App 和 iOS 的版本。RevenueCat 也會收到供應商識別碼（IDFV）；它不是廣告識別碼，也不會用於追蹤。這些資訊不會用於廣告或追蹤，也不會為此目的與第三方分享。如果因網路錯誤無法連線到 RevenueCat 的主要位址，App 會向 apple.com、api.revenuecat.com 以及 RevenueCat 的官方備用位址 api.rc-backup.com 傳送一個不含任何內容的簡短請求，以測試連線；如果備用位址可以連線，訂閱驗證會透過該位址進行。這些請求不會傳送上述以外的任何資訊。RevenueCat 隱私權政策：revenuecat.com/privacy。",
+          "購買和付款由 Apple 處理；Muslimly 看不到付款資訊。為了確認你的訂閱是否有效，會使用 RevenueCat（RevenueCat, Inc.）服務。傳送給該服務的是一個隨機產生、不與你的姓名或 Apple 帳號連結的使用者編號、購買紀錄（產品、日期、價格、幣別、國家）以及 App 和 iOS 的版本。RevenueCat 也會收到供應商識別碼（IDFV）；它不是廣告識別碼，也不會用於追蹤。這些資訊不會用於廣告鎖定或追蹤，也不會為此目的與第三方分享；與廣告相關的唯一用途是衡量我們自己廣告的成效，詳見下文的「Apple Ads 成效衡量」。如果因網路錯誤無法連線到 RevenueCat 的主要位址，App 會向 apple.com、api.revenuecat.com 以及 RevenueCat 的官方備用位址 api.rc-backup.com 傳送一個不含任何內容的簡短請求，以測試連線；如果備用位址可以連線，訂閱驗證會透過該位址進行。這些請求不會傳送上述以外的任何資訊。RevenueCat 隱私權政策：revenuecat.com/privacy。",
           "你可以在 App Store 帳號設定中管理或取消訂閱；退款申請透過 Apple 提出。",
           "Apple Ads 成效衡量。如果你是在 App Store 中點一下 Apple Ads 廣告後安裝 Muslimly，App 會從 Apple 的 AdServices 取得一次性歸因權杖，並將其傳送給 RevenueCat。RevenueCat 憑此權杖只會從 Apple 取得廣告活動、廣告群組、搜尋關鍵字和國家或地區，並將其與你的隨機使用者編號連結，該編號與你的姓名或 Apple 帳號無關。這樣我們就能衡量自己的哪些廣告帶來了試用和訂閱。不使用廣告識別碼（IDFA），不顯示權限請求，不與其他公司的資料合併，也不進行追蹤。如果你不是透過廣告而來，Apple 不會傳回任何歸因記錄。Apple 最多保留歸因資料 21 天；RevenueCat 會將這四項資訊與訂閱記錄一併儲存。"
         ]

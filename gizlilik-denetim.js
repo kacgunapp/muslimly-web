@@ -41,6 +41,12 @@ for (const kod of ACIK) {
   const sa = d.gizlilik.bolumler[11].p;
   if (!ek109 || sa[sa.length - 1] !== ek109 || !(html.includes(kacis(ek109)) || html.includes(ek109))) h.push("Apple Ads ölçümü paragrafı yok (nur G331)");
   else for (const z of ["Apple Ads", "AdServices", "RevenueCat", "IDFA", "21|۲۱"]) if (!z.split("|").some((y) => ek109.includes(y))) h.push(`Apple Ads paragrafında ${z} yok (nur G331)`);
+  /* nur G333 (1.0.9): Satın almalar p[1]'deki eski "reklam ya da izleme için kullanılmaz" cümlesi yerine Apple Ads ölçümüyle tutarlı cümle
+     (reklam hedefleme ve izleme yok; reklamla ilgili tek kullanım aşağıdaki Apple Ads ölçümü); dil/gizlilik-cumle-109.json */
+  const c109 = JSON.parse(fs.readFileSync(path.join(KOK, "dil", "gizlilik-cumle-109.json"), "utf8"))[kod];
+  if (!c109 || !sa[1].includes(c109.yeni) || !(html.includes(kacis(c109.yeni)) || html.includes(c109.yeni))) h.push("Satın almalar: Apple Ads ile tutarlı reklam cümlesi yok (nur G333)");
+  else if (sa[1].includes(c109.eski) || html.includes(c109.eski) || html.includes(kacis(c109.eski))) h.push("Satın almalar: eski \"reklam ya da izleme için kullanılmaz\" cümlesi duruyor (nur G333)");
+  else if (!c109.yeni.includes("Apple Ads")) h.push("Satın almalar: yeni cümlede Apple Ads atfı yok (nur G333)");
   /* G282 (P-06): mağaza App Privacy beyanıyla çelişen eski özet cümleleri ("kişisel veri toplamaz" eşdeğerleri) hiçbir sayfada yok;
      meta, giriş ve gizlilik girişi anonim kullanım ölçümü + çökme raporu özetini (gizlilikOzet.maddeler[1]) taşır */
   const eskiOzet = JSON.parse(fs.readFileSync(path.join(KOK, "dil", "gizlilik-eski-ozet.json"), "utf8")).eski[kod] || [];
