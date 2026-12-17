@@ -117,7 +117,7 @@
   },
   "gizlilik": {
     "h1": "Datenschutzerklärung",
-    "tarih": "Gültig ab: 11. November 2026",
+    "tarih": "Gültig ab: 17. Dezember 2026",
     "giris": "Diese Erklärung beschreibt, welche Informationen die iOS-App Muslimly: Gebetszeiten & Koran („Muslimly“) verwendet und wie. Keine Werbung und kein Tracking; nur anonyme Nutzungsmessung (PostHog, EU-Server) und Absturzberichte. Einige Funktionen senden für ihren Betrieb Anfragen an die unten einzeln aufgeführten Dienste Dritter.",
     "bolumler": [
       {
@@ -198,7 +198,8 @@
         "p": [
           "Muslimly bietet ein optionales Premium-Abo und einen einmaligen lebenslangen Kauf an.",
           "Kauf und Zahlung werden von Apple abgewickelt; Muslimly sieht deine Zahlungsdaten nicht. Um zu prüfen, ob dein Abo gültig ist, wird der Dienst RevenueCat (RevenueCat, Inc.) verwendet. An diesen Dienst gehen eine zufällig erzeugte Nutzernummer, die nicht mit deinem Namen oder deinem Apple Account verknüpft ist, der Kaufverlauf (Produkt, Datum, Preis, Währung, Land) sowie die Versionen der App und von iOS. RevenueCat erhält außerdem die Anbieter-ID (IDFV); sie ist keine Werbe-ID und wird nicht für Tracking verwendet. Diese Informationen werden nicht für Werbung oder Tracking verwendet und nicht zu diesem Zweck an Dritte weitergegeben. Ist die Hauptadresse von RevenueCat wegen eines Netzwerkfehlers nicht erreichbar, sendet die App zur Prüfung der Verbindung eine kurze Anfrage ohne Inhalt an apple.com, api.revenuecat.com und die offizielle Ausweichadresse von RevenueCat, api.rc-backup.com; ist die Ausweichadresse erreichbar, erfolgt die Abo-Prüfung über diese Adresse. Mit diesen Anfragen werden keine anderen Informationen als die oben genannten gesendet. Datenschutzrichtlinie von RevenueCat: revenuecat.com/privacy.",
-          "Du kannst dein Abo in den Einstellungen deines App-Store-Kontos verwalten oder kündigen; Erstattungsanträge laufen über Apple."
+          "Du kannst dein Abo in den Einstellungen deines App-Store-Kontos verwalten oder kündigen; Erstattungsanträge laufen über Apple.",
+          "Messung von Apple Ads. Wenn du Muslimly installiert hast, nachdem du im App Store auf eine Anzeige von Apple Ads getippt hast, erhält die App von Apples AdServices ein einmal verwendbares Attributions-Token und sendet es an RevenueCat. RevenueCat erfährt damit von Apple nur die Anzeigenkampagne, die Anzeigengruppe, das Suchwort und das Land und verknüpft dies mit deiner zufälligen Nutzernummer, die nicht mit deinem Namen oder deiner Apple-ID verbunden ist. So messen wir, welche unserer eigenen Anzeigen zu Testzeiträumen und Abos führen. Es wird keine Werbe-ID (IDFA) verwendet, keine Berechtigungsabfrage angezeigt, nichts mit Daten anderer Unternehmen zusammengeführt und kein Tracking betrieben. Wenn du nicht über eine Anzeige gekommen bist, liefert Apple keinen Attributionsdatensatz. Apple speichert Attributionsdaten höchstens 21 Tage; RevenueCat speichert diese vier Angaben zusammen mit dem Abo-Datensatz."
         ]
       },
       {

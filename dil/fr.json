@@ -117,7 +117,7 @@
   },
   "gizlilik": {
     "h1": "Politique de confidentialité",
-    "tarih": "Date d'entrée en vigueur : 11 novembre 2026",
+    "tarih": "Date d'entrée en vigueur : 17 décembre 2026",
     "giris": "Cette politique explique quelles informations l'app iOS Muslimly: Horaires de prière (« Muslimly ») utilise et comment. Ni publicité ni pistage ; seulement une mesure d'utilisation anonyme (PostHog, serveurs dans l'UE) et des rapports de plantage. Pour fonctionner, certaines fonctionnalités envoient des requêtes aux services tiers listés un par un ci-dessous.",
     "bolumler": [
       {
@@ -198,7 +198,8 @@
         "p": [
           "Muslimly propose un abonnement Premium facultatif et un achat unique à vie.",
           "L'achat et le paiement sont traités par Apple ; Muslimly ne voit pas tes informations de paiement. Le service RevenueCat (RevenueCat, Inc.) est utilisé pour vérifier si ton abonnement est valide. Ce service reçoit un numéro d'utilisateur généré aléatoirement, non associé à ton nom ni à ton compte Apple, l'historique d'achat (produit, date, prix, devise, pays) ainsi que les versions de l'app et d'iOS. RevenueCat reçoit également l'identifiant fournisseur (IDFV) ; il ne s'agit pas d'un identifiant publicitaire et il n'est pas utilisé pour le pistage. Ces informations ne sont pas utilisées pour la publicité ou le pistage et ne sont pas partagées avec des tiers à cette fin. Si l'adresse principale de RevenueCat est injoignable à cause d'une erreur réseau, l'app envoie, pour tester la connexion, une courte requête sans contenu à apple.com, api.revenuecat.com et à l'adresse de secours officielle de RevenueCat, api.rc-backup.com ; si l'adresse de secours est joignable, la vérification de l'abonnement passe par elle. Aucune autre information que celles indiquées ci-dessus n'est envoyée avec ces requêtes. Politique de confidentialité de RevenueCat : revenuecat.com/privacy.",
-          "Tu peux gérer ou résilier ton abonnement dans les réglages de ton compte App Store ; les demandes de remboursement se font auprès d'Apple."
+          "Tu peux gérer ou résilier ton abonnement dans les réglages de ton compte App Store ; les demandes de remboursement se font auprès d'Apple.",
+          "Mesure Apple Ads. Si tu as installé Muslimly après avoir touché une publicité Apple Ads sur l'App Store, l'app obtient un jeton d'attribution à usage unique auprès du service AdServices d'Apple et l'envoie à RevenueCat. Grâce à ce jeton, RevenueCat obtient d'Apple uniquement la campagne publicitaire, le groupe d'annonces, le mot-clé de recherche et le pays, et les associe à ton numéro d'utilisateur aléatoire, qui n'est lié ni à ton nom ni à ton identifiant Apple. Cela nous permet de mesurer lesquelles de nos propres publicités mènent à des essais et à des abonnements. Aucun identifiant publicitaire (IDFA) n'est utilisé, aucune demande d'autorisation n'est affichée, rien n'est combiné avec les données d'autres entreprises et il n'y a aucun suivi. Si tu n'es pas venu par une publicité, Apple ne renvoie aucun enregistrement d'attribution. Apple conserve les données d'attribution au maximum 21 jours ; RevenueCat conserve ces quatre informations avec l'enregistrement de l'abonnement."
         ]
       },
       {

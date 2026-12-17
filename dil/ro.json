@@ -117,7 +117,7 @@
   },
   "gizlilik": {
     "h1": "Politica de confidențialitate",
-    "tarih": "Data intrării în vigoare: 11 noiembrie 2026",
+    "tarih": "Data intrării în vigoare: 17 decembrie 2026",
     "giris": "Această politică explică ce informații folosește aplicația Muslimly: Ore de rugăciune pentru iOS („Muslimly”) și cum le folosește. Fără reclame și fără urmărire; doar măsurare anonimă a utilizării (PostHog, servere în UE) și rapoarte de blocare. Unele funcții trimit, pentru a funcționa, cereri către servicii terțe enumerate una câte una mai jos.",
     "bolumler": [
       {
@@ -198,7 +198,8 @@
         "p": [
           "Muslimly oferă un abonament Premium opțional și o achiziție unică pe viață.",
           "Achiziția și plata sunt procesate de Apple; Muslimly nu vede datele de plată. Pentru a verifica dacă abonamentul tău este valabil se folosește serviciul RevenueCat (RevenueCat, Inc.). Către acest serviciu se trimit un număr de utilizator generat aleatoriu, care nu este asociat cu numele tău sau cu ID-ul Apple, istoricul achizițiilor (produs, dată, preț, monedă, țară) și versiunea aplicației și a iOS. RevenueCat primește și identificatorul pentru furnizor (IDFV); acesta nu este un identificator de publicitate și nu este folosit pentru urmărire. Aceste informații nu sunt folosite pentru publicitate sau urmărire și nu sunt partajate cu terți în acest scop. Dacă adresa principală RevenueCat nu poate fi accesată din cauza unei erori de rețea, aplicația trimite, pentru a testa conexiunea, o cerere scurtă fără conținut către apple.com, api.revenuecat.com și adresa de rezervă oficială RevenueCat, api.rc-backup.com; dacă adresa de rezervă este accesibilă, verificarea abonamentului se face prin ea. Odată cu aceste cereri nu se trimite nicio altă informație în afară de cele de mai sus. Politica de confidențialitate RevenueCat: revenuecat.com/privacy.",
-          "Îți poți gestiona sau anula abonamentul din setările contului App Store; cererile de rambursare se fac prin Apple."
+          "Îți poți gestiona sau anula abonamentul din setările contului App Store; cererile de rambursare se fac prin Apple.",
+          "Măsurarea Apple Ads. Dacă ai instalat Muslimly după ce ai atins o reclamă Apple Ads în App Store, aplicația obține un token de atribuire de unică folosință de la serviciul AdServices al Apple și îl trimite către RevenueCat. Cu acest token, RevenueCat află de la Apple doar campania publicitară, grupul de reclame, cuvântul cheie de căutare și țara și le asociază cu numărul tău de utilizator aleatoriu, care nu este legat de numele tău sau de ID-ul tău Apple. Astfel măsurăm care dintre propriile noastre reclame duc la perioade de probă și abonamente. Nu se folosește identificatorul de publicitate (IDFA), nu se afișează nicio cerere de permisiune, datele nu sunt combinate cu date ale altor companii și nu există urmărire. Dacă nu ai venit dintr-o reclamă, Apple nu returnează nicio înregistrare de atribuire. Apple păstrează datele de atribuire cel mult 21 de zile; RevenueCat păstrează aceste patru informații împreună cu înregistrarea abonamentului."
         ]
       },
       {

@@ -117,7 +117,7 @@
   },
   "gizlilik": {
     "h1": "Privacy Policy",
-    "tarih": "Effective date: 11 November 2026",
+    "tarih": "Effective date: 17 December 2026",
     "giris": "This policy explains what information the Muslimly: Prayer Times & Quran app for iOS (“Muslimly”) uses and how. No ads and no tracking; only anonymous usage measurement (PostHog, EU servers) and crash reports. To work, some features send requests to the third-party services listed one by one below.",
     "bolumler": [
       {
@@ -198,7 +198,8 @@
         "p": [
           "Muslimly offers an optional Premium subscription and a one-time lifetime purchase.",
           "Purchases and payment are processed by Apple; Muslimly does not see your payment information. The RevenueCat (RevenueCat, Inc.) service is used to verify whether your subscription is valid. This service receives a randomly generated user number that is not linked to your name or Apple Account, your purchase history (product, date, price, currency, country) and the versions of the app and of iOS. RevenueCat also receives the identifier for vendors (IDFV); this is not an advertising identifier and is not used for tracking. This information is not used for advertising or tracking and is not shared with third parties for that purpose. If RevenueCat's main address cannot be reached because of a network error, the app sends a short request carrying no content to apple.com, api.revenuecat.com and RevenueCat's official backup address api.rc-backup.com to test the connection; if the backup address is reachable, subscription verification is done through it. No information other than the above is sent with these requests. RevenueCat's privacy policy: revenuecat.com/privacy.",
-          "You can manage or cancel your subscription in your App Store account settings; refund requests are made through Apple."
+          "You can manage or cancel your subscription in your App Store account settings; refund requests are made through Apple.",
+          "Apple Ads measurement. If you installed Muslimly after tapping an Apple Ads ad on the App Store, the app gets a one-time attribution token from Apple's AdServices and sends it to RevenueCat. RevenueCat uses it to learn from Apple only the ad campaign, ad group, search keyword and country, and links this to your random user number, which is not tied to your name or Apple ID. This lets us measure which of our own ads lead to trials and subscriptions. No advertising identifier (IDFA) is used, no permission prompt is shown, it is not combined with other companies' data and there is no tracking. If you did not come from an ad, Apple returns no attribution record. Apple keeps attribution data for up to 21 days; RevenueCat stores these four fields with the subscription record."
         ]
       },
       {

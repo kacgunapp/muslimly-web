@@ -117,7 +117,7 @@
   },
   "gizlilik": {
     "h1": "Política de privacidad",
-    "tarih": "Fecha de entrada en vigor: 11 de noviembre de 2026",
+    "tarih": "Fecha de entrada en vigor: 17 de diciembre de 2026",
     "giris": "Esta política explica qué información usa la app para iOS Muslimly: Oración y Corán (“Muslimly”) y cómo. Sin anuncios ni rastreo; solo medición de uso anónima (PostHog, servidores en la UE) e informes de fallos. Para funcionar, algunas funciones envían solicitudes a los servicios de terceros que se indican uno por uno a continuación.",
     "bolumler": [
       {
@@ -198,7 +198,8 @@
         "p": [
           "Muslimly ofrece una suscripción Premium opcional y una compra única de por vida.",
           "La compra y el pago los procesa Apple; Muslimly no ve tus datos de pago. Para comprobar si tu suscripción es válida se usa el servicio RevenueCat (RevenueCat, Inc.). A este servicio se envían un número de usuario generado aleatoriamente, no vinculado a tu nombre ni a tu cuenta de Apple, el historial de compras (producto, fecha, precio, moneda, país) y las versiones de la app y de iOS. RevenueCat también recibe el identificador de proveedor (IDFV); no es un identificador publicitario y no se usa para rastreo. Esta información no se usa para publicidad ni rastreo y no se comparte con terceros con ese fin. Si no se puede llegar a la dirección principal de RevenueCat por un error de red, la app envía una solicitud breve sin contenido a apple.com, api.revenuecat.com y a la dirección de respaldo oficial de RevenueCat, api.rc-backup.com, para comprobar la conexión; si la dirección de respaldo es accesible, la verificación de la suscripción se hace a través de ella. Con estas solicitudes no se envía ninguna información aparte de la indicada arriba. Política de privacidad de RevenueCat: revenuecat.com/privacy.",
-          "Puedes gestionar o cancelar tu suscripción en los ajustes de tu cuenta del App Store; las solicitudes de reembolso se hacen a través de Apple."
+          "Puedes gestionar o cancelar tu suscripción en los ajustes de tu cuenta del App Store; las solicitudes de reembolso se hacen a través de Apple.",
+          "Medición de Apple Ads. Si instalaste Muslimly después de tocar un anuncio de Apple Ads en el App Store, la app obtiene un token de atribución de un solo uso del servicio AdServices de Apple y lo envía a RevenueCat. Con este token, RevenueCat obtiene de Apple solo la campaña publicitaria, el grupo de anuncios, la palabra clave de búsqueda y el país, y los asocia con tu número de usuario aleatorio, que no está vinculado a tu nombre ni a tu ID de Apple. Así medimos cuáles de nuestros propios anuncios llevan a pruebas y suscripciones. No se usa el identificador de publicidad (IDFA), no se muestra ninguna solicitud de permiso, no se combina con datos de otras empresas y no hay seguimiento. Si no llegaste desde un anuncio, Apple no devuelve ningún registro de atribución. Apple conserva los datos de atribución un máximo de 21 días; RevenueCat guarda estos cuatro datos junto con el registro de la suscripción."
         ]
       },
       {

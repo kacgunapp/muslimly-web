@@ -36,6 +36,11 @@ for (const kod of ACIK) {
   for (const z of ["u.expo.dev", "EAS-Client-ID", "expo.dev/privacy", "api.rc-backup.com", "api.revenuecat.com"]) if (!html.includes(z)) h.push(`${z} yok (Expo güncelleme / RevenueCat yedek adres, nur Görev 168)`);
   const ek104 = JSON.parse(fs.readFileSync(path.join(KOK, "dil", "gizlilik-ek-104.json"), "utf8"))[kod];
   if (!ek104 || !p1.includes(ek104) || !(html.includes(kacis(ek104)) || html.includes(ek104))) h.push("p[1]: 1.0.4 geniş kullanım ölçümü cümlesi yok (nur G214, docs/gizlilik/104-analitik.md §3)");
+  /* nur G331 (1.0.9): Satın almalar bölümünün son paragrafı Apple Ads ölçümü (AdServices → RevenueCat; IDFA yok, izleme yok, 21 gün) */
+  const ek109 = JSON.parse(fs.readFileSync(path.join(KOK, "dil", "gizlilik-ek-109.json"), "utf8"))[kod];
+  const sa = d.gizlilik.bolumler[11].p;
+  if (!ek109 || sa[sa.length - 1] !== ek109 || !(html.includes(kacis(ek109)) || html.includes(ek109))) h.push("Apple Ads ölçümü paragrafı yok (nur G331)");
+  else for (const z of ["Apple Ads", "AdServices", "RevenueCat", "IDFA", "21|۲۱"]) if (!z.split("|").some((y) => ek109.includes(y))) h.push(`Apple Ads paragrafında ${z} yok (nur G331)`);
   /* G282 (P-06): mağaza App Privacy beyanıyla çelişen eski özet cümleleri ("kişisel veri toplamaz" eşdeğerleri) hiçbir sayfada yok;
      meta, giriş ve gizlilik girişi anonim kullanım ölçümü + çökme raporu özetini (gizlilikOzet.maddeler[1]) taşır */
   const eskiOzet = JSON.parse(fs.readFileSync(path.join(KOK, "dil", "gizlilik-eski-ozet.json"), "utf8")).eski[kod] || [];

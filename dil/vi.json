@@ -117,7 +117,7 @@
   },
   "gizlilik": {
     "h1": "Chính sách quyền riêng tư",
-    "tarih": "Ngày có hiệu lực: 11 tháng 11 năm 2026",
+    "tarih": "Ngày có hiệu lực: 17 tháng 12 năm 2026",
     "giris": "Chính sách này giải thích ứng dụng Muslimly: Giờ Salah & Qur'an dành cho iOS (“Muslimly”) sử dụng những thông tin nào và như thế nào. Không quảng cáo, không theo dõi; chỉ có đo lường sử dụng ẩn danh (PostHog, máy chủ tại EU) và báo cáo sự cố. Một số tính năng, để hoạt động, sẽ gửi yêu cầu đến các dịch vụ bên thứ ba được liệt kê từng mục bên dưới.",
     "bolumler": [
       {
@@ -198,7 +198,8 @@
         "p": [
           "Muslimly cung cấp gói đăng ký Premium tùy chọn và giao dịch mua một lần trọn đời.",
           "Việc mua và thanh toán do Apple xử lý; Muslimly không thấy thông tin thanh toán. Để xác minh gói đăng ký của bạn còn hiệu lực hay không, dịch vụ RevenueCat (RevenueCat, Inc.) được sử dụng. Dịch vụ này nhận một mã người dùng được tạo ngẫu nhiên, không liên kết với tên hay Apple ID của bạn, lịch sử mua hàng (sản phẩm, ngày, giá, loại tiền, quốc gia) và phiên bản của ứng dụng và iOS. RevenueCat cũng nhận mã định danh nhà cung cấp (IDFV); đây không phải là mã định danh quảng cáo và không được dùng để theo dõi. Những thông tin này không được dùng cho quảng cáo hay theo dõi và không được chia sẻ với bên thứ ba cho mục đích đó. Nếu không thể kết nối đến địa chỉ chính của RevenueCat do lỗi mạng, ứng dụng sẽ gửi một yêu cầu ngắn không mang nội dung đến apple.com, api.revenuecat.com và địa chỉ dự phòng chính thức của RevenueCat là api.rc-backup.com để kiểm tra kết nối; nếu địa chỉ dự phòng truy cập được, việc xác minh gói đăng ký sẽ được thực hiện qua địa chỉ này. Các yêu cầu này không gửi thông tin nào khác ngoài những thông tin nêu trên. Chính sách quyền riêng tư của RevenueCat: revenuecat.com/privacy.",
-          "Bạn có thể quản lý hoặc hủy gói đăng ký trong phần cài đặt tài khoản App Store; yêu cầu hoàn tiền được thực hiện qua Apple."
+          "Bạn có thể quản lý hoặc hủy gói đăng ký trong phần cài đặt tài khoản App Store; yêu cầu hoàn tiền được thực hiện qua Apple.",
+          "Đo lường Apple Ads. Nếu bạn cài Muslimly sau khi chạm vào một quảng cáo Apple Ads trên App Store, ứng dụng nhận một mã phân bổ dùng một lần từ dịch vụ AdServices của Apple và gửi mã đó đến RevenueCat. Với mã này, RevenueCat chỉ biết được từ Apple chiến dịch quảng cáo, nhóm quảng cáo, từ khóa tìm kiếm và quốc gia, rồi liên kết chúng với số người dùng ngẫu nhiên của bạn, vốn không gắn với tên hay Apple ID của bạn. Nhờ vậy chúng tôi đo được quảng cáo nào của chính mình dẫn đến dùng thử và đăng ký. Không sử dụng mã định danh quảng cáo (IDFA), không hiển thị yêu cầu cấp quyền, không kết hợp với dữ liệu của công ty khác và không theo dõi. Nếu bạn không đến từ quảng cáo, Apple không trả về bản ghi phân bổ nào. Apple lưu dữ liệu phân bổ tối đa 21 ngày; RevenueCat lưu bốn thông tin này cùng với bản ghi đăng ký."
         ]
       },
       {

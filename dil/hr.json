@@ -117,7 +117,7 @@
   },
   "gizlilik": {
     "h1": "Pravila o privatnosti",
-    "tarih": "Datum stupanja na snagu: 11. studenoga 2026.",
+    "tarih": "Datum stupanja na snagu: 17. prosinca 2026.",
     "giris": "Ova pravila objašnjavaju koje podatke i na koji način koristi aplikacija Muslimly: Vaktija i Kur'an za iOS („Muslimly”). Nema oglasa ni praćenja; samo anonimno mjerenje korištenja (PostHog, poslužitelji u EU-u) i izvješća o rušenju. Neke funkcije za svoj rad šalju zahtjeve uslugama trećih strana, koje su u nastavku navedene pojedinačno.",
     "bolumler": [
       {
@@ -198,7 +198,8 @@
         "p": [
           "Muslimly nudi neobaveznu pretplatu Premium i jednokratnu doživotnu kupnju.",
           "Kupnju i plaćanje obrađuje Apple; Muslimly ne vidi podatke o plaćanju. Za provjeru je li tvoja pretplata valjana koristi se usluga RevenueCat (RevenueCat, Inc.). Toj se usluzi šalju nasumično generirani korisnički broj koji nije povezan s tvojim imenom ni Apple ID-jem, povijest kupnji (proizvod, datum, cijena, valuta, zemlja) te verzije aplikacije i iOS-a. RevenueCat prima i identifikator dobavljača (IDFV); to nije oglašivački identifikator i ne koristi se za praćenje. Ti se podaci ne koriste za oglašavanje ni praćenje i u tu se svrhu ne dijele s trećim stranama. Ako glavna adresa RevenueCata zbog mrežne pogreške nije dostupna, aplikacija radi provjere veze šalje kratak zahtjev bez sadržaja na apple.com, api.revenuecat.com i službenu rezervnu adresu RevenueCata api.rc-backup.com; ako je rezervna adresa dostupna, provjera pretplate obavlja se preko nje. Uz ove se zahtjeve ne šalje nikakav podatak osim gore navedenih. Pravila o privatnosti RevenueCata: revenuecat.com/privacy.",
-          "Pretplatom možeš upravljati ili je otkazati u postavkama računa App Storea; zahtjevi za povrat novca podnose se putem Applea."
+          "Pretplatom možeš upravljati ili je otkazati u postavkama računa App Storea; zahtjevi za povrat novca podnose se putem Applea.",
+          "Mjerenje Apple Ads oglasa. Ako si instalirao Muslimly nakon što si dodirnuo Apple Ads oglas u App Storeu, aplikacija od Appleove usluge AdServices dobiva jednokratni token atribucije i šalje ga RevenueCatu. Pomoću tog tokena RevenueCat od Applea saznaje samo oglasnu kampanju, grupu oglasa, ključnu riječ pretraživanja i državu te ih povezuje s tvojim nasumičnim korisničkim brojem, koji nije povezan s tvojim imenom ni Apple ID-om. Tako mjerimo koji od naših vlastitih oglasa vode do probnih razdoblja i pretplata. Ne koristi se oglasni identifikator (IDFA), ne prikazuje se zahtjev za dopuštenje, podaci se ne spajaju s podacima drugih tvrtki i nema praćenja. Ako nisi došao preko oglasa, Apple ne vraća zapis atribucije. Apple čuva podatke atribucije najviše 21 dan; RevenueCat čuva ova četiri podatka zajedno sa zapisom pretplate."
         ]
       },
       {
